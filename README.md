@@ -6,10 +6,11 @@ Kho lưu trữ chuẩn hóa Design System, kiến trúc luồng ứng dụng và
 
 | Vai trò | Bắt đầu tại đâu | Mục tiêu |
 |---|---|---|
-| **Owner · PM · Designer · Dev** | [`docs/OWNER-WALKTHROUGH.md`](docs/OWNER-WALKTHROUGH.md) | Walkthrough từng bước từ **Step 0 → Step 8**: cài đặt, đọc Figma, tra cứu Ontology, sửa token/màn hình, kiểm định và giao việc cho AI |
+| **Owner · PM · Designer · Dev** | [`docs/OWNER-WALKTHROUGH.md`](docs/OWNER-WALKTHROUGH.md) | Walkthrough từng bước từ **Step 0 → Step 9**: cài đặt, đọc Figma, tra cứu Ontology, sửa token/màn hình, kiểm định, tái hiện toolchain và giao việc cho AI |
 | **AI Agents (Claude · Codex · Cursor · Antigravity)** | [`CLAUDE.md`](CLAUDE.md) & [`docs/AI-AGENT-GUIDE.md`](docs/AI-AGENT-GUIDE.md) | Boot sequence bắt buộc, thứ tự ưu tiên luật Brand 3.0 + BCT/BCA, bảng Source vs Derived, Playbooks A–E và gates |
 | **Kiến trúc sư Hệ thống** | [`docs/ontology-map.md`](docs/ontology-map.md) | Sơ đồ Mermaid & ảnh chụp đồ thị tri thức `377` nodes · `1,061` links (`0` unresolved) |
 | **Danh mục Thành phần UI** | [`docs/components.md`](docs/components.md) & [`docs/figma-component-registry.md`](docs/figma-component-registry.md) | Đặc tả `60` Figma components đã niêm phong & đối chiếu token sử dụng |
+| **Toolchain `design:os` & Skills mở rộng** | [`docs/TOOLCHAIN-AND-SKILLS.md`](docs/TOOLCHAIN-AND-SKILLS.md) | Kiểm kê toàn bộ CLI/plugin/script tái hiện repo từ con số 0, kèm gợi ý [`gstack`](https://github.com/garrytan/gstack) & Mobile Design Skills (React Native/Expo, SwiftUI, Flutter) |
 
 ## Chỉ số hệ thống đã niêm phong
 
@@ -42,8 +43,9 @@ ui ontology query "Lái xe hộ" --dir .
 ├── CONTEXT.md                       # 14 thuật ngữ miền GOCheap (Domain Glossary)
 ├── CONVENTIONS.md                   # Quy ước đo từ Figma canvas (23% tokenized, 59% auto-layout)
 ├── docs/
-│   ├── OWNER-WALKTHROUGH.md         # Hướng dẫn toàn tập Step 0 -> Step 8 cho người & team
+│   ├── OWNER-WALKTHROUGH.md         # Hướng dẫn toàn tập Step 0 -> Step 9 cho người & team
 │   ├── AI-AGENT-GUIDE.md            # Runbook kỹ thuật & Playbooks cho AI của Owner
+│   ├── TOOLCHAIN-AND-SKILLS.md      # Tái hiện toolchain design:os & gợi ý gstack / Mobile Skills
 │   ├── ontology-map.md              # Bản đồ kiến trúc Ontology (Mermaid + bảng số liệu)
 │   ├── components.md                # Tài liệu 60 components (từ `ui ds docs`)
 │   └── figma-component-registry.md  # Quy chuẩn phân loại master trên Figma

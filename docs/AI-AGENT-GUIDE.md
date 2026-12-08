@@ -1,7 +1,7 @@
 # AI Agent Execution Runbook — GOCheap (`design:os`)
 
 > This is the canonical operational runbook for AI agents (Claude Code, Codex, Cursor, Antigravity) working inside the GOCheap repository.
-> Pair this guide with [`.project-agent.md`](../.project-agent.md), [`design/soul.md`](../design/soul.md), and [`AGENTS.md`](../AGENTS.md).
+> Pair this guide with [`.project-agent.md`](../.project-agent.md), [`design/soul.md`](../design/soul.md), [`AGENTS.md`](../AGENTS.md), and [`docs/TOOLCHAIN-AND-SKILLS.md`](./TOOLCHAIN-AND-SKILLS.md) (complete toolchain reproducibility & external skill recommendations).
 > Human stakeholders should read [`docs/OWNER-WALKTHROUGH.md`](./OWNER-WALKTHROUGH.md).
 
 ---
@@ -33,9 +33,9 @@ Before proposing UI changes, generating code, auditing screens, or editing Figma
 
 ## 2. Precedence & Non-Negotiable Law
 
-When rules collide, resolve in strict order:
+When rules collide (including when external skills such as `gstack`, `impeccable`, Expo/RN, SwiftUI, or Flutter skill packs are installed), resolve in strict order:
 
-`User Brief` > `design/soul.md` > `design/knowledge/rulings.json` > `design/principles.md` > `design/design.tokens.json` > `design/component-registry.json` > `CONVENTIONS.md`
+`User Brief` > `design/soul.md` > `design/knowledge/rulings.json` > `design/principles.md` > `design/design.tokens.json` > `design/component-registry.json` > `CONVENTIONS.md` > external skill defaults
 
 ### Brand Book 3.0 Visual & Contrast Table
 
@@ -120,7 +120,7 @@ Run sequentially from repository root:
 ```bash
 # 1. Read Figma DS & frames/bindings
 figma-agent scan-design-system --read-only --file "GOCheap - Audit by JANG" --out design/ds.raw.json
-figma-agent exec-js --file "GOCheap - Audit by JANG" --file-path plans/02-screen-migration/scripts/19-sense-post-migration.js > plans/02-screen-migration/sensed-raw.json
+figma-agent exec-js plans/02-screen-migration/scripts/19-sense-post-migration.js --file "GOCheap - Audit by JANG" > plans/02-screen-migration/sensed-raw.json
 
 # 2. Enrich design/ds.json (emits boundVariables as array of VariableIDs, excludes Icon/Icon fill cleanly)
 node scripts/enrich_ds_ontology.mjs

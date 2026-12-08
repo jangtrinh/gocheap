@@ -1,4 +1,4 @@
-# Hướng dẫn Vận hành Toàn diện GOCheap Design System (Từ Step 0 → Step 8)
+# Hướng dẫn Vận hành Toàn diện GOCheap Design System (Từ Step 0 → Step 9)
 
 > Tài liệu này dành cho **Owner, PM, Designer và Kỹ sư của GOCheap** — đi từng bước từ cài đặt lần đầu cho tới quy trình thiết kế, code giao diện, kiểm định tuân thủ Brand Book 3.0 · BCT · BCA và giao việc cho AI.
 >
@@ -80,9 +80,9 @@ Mở file Figma: [`GOCheap - Audit by JANG`](https://www.figma.com/design/QarTND
 
 | Page Figma | Node ID | Nội dung & Quy tắc sử dụng |
 |---|---:|---|
-| **`Design System`** | `42:31292` | **Trang DS duy nhất** chứa toàn bộ `50` masters chia thành 6 section (`00` → `05`) |
+| **`Design System`** | `42:31292` | **Trang DS duy nhất** chứa toàn bộ `62` masters (`60` components đã đăng ký + `2` icon masters `Icon`, `Icon fill`) chia thành 6 section (`00` → `05`) |
 | `T3.2025` | `410:16684` | `13` màn hình luồng mới (đã migrate sang Brand 3.0 & `Be Vietnam Pro`) |
-| `Design` | `0:1` | `98` màn hình chính của Customer & Driver App (đã migrate sang Brand 3.0) |
+| `Design` | `0:1` | `111` màn hình chính của Customer & Driver App (đã migrate sang Brand 3.0, gồm `20` màn `Đăng nhập` component-driven) |
 | `Archive` | `22:12497` | `22` màn hình lưu trữ tham khảo lịch sử (không dùng làm nguồn thiết kế mới) |
 | `Cover` | `58:33893` | Ảnh bìa tài liệu Figma |
 
@@ -90,7 +90,7 @@ Mở file Figma: [`GOCheap - Audit by JANG`](https://www.figma.com/design/QarTND
 
 1. **`00 · Cover & AI Manifest`**: Thẻ `_AI MANIFEST` (`5009:16568`) ghi quy tắc Brand 3.0 + BCT/BCA ngay trên canvas để cả Designer lẫn AI đọc tức thì.
 2. **`01 · Foundations (Tokens & Typography)`**: Swatch màu gắn Variable, 14 Text Styles `100% Be Vietnam Pro`, thang Spacing (`4px`) & Radius (`4` bước).
-3. **`02 · Brand 3.0 & Compliance UI Kit`**: Component chuẩn mới — `Brand 3.0 / Button` (4 variants), `Brand 3.0 / Consent Checkbox` (4 variants, mặc định `Checked=False`), `Button/Primary Orange`, `Button/Secondary Indigo`, `Compliance/Sensitive Data Banner`, `Compliance/Verified Driver Badge`, `Compliance/Legal Entity Strip`, `Nav/App Header`, `Nav/Bottom Customer`, `Nav/Bottom Driver`.
+3. **`02 · Brand 3.0 & Compliance UI Kit`**: Component chuẩn mới — `Brand 3.0 / Button` (`9` variants), `Brand 3.0 / Consent Checkbox` (`5` variants, mặc định `Checked=False`), `Brand 3.0 / Text Field` (`10` variants), nhóm `Auth/*` (`Language Switcher`, `Back Bar`, `Benefit Row`, `OTP Digit Box`, `OTP Input Group`, `Gender Option`, `Illustration`, `Feedback Banner`, `Modal Dialog`), nhóm `System/*` (`Home Indicator iOS`, `iOS Numeric Keyboard`), `Compliance/Sensitive Data Banner`, `Compliance/Verified Driver Badge`, `Compliance/Legal Entity Strip`, `Nav/*`.
 4. **`03 · Icons`**: Bộ icon (`Icons`, `Icons / T3.2025`, `Icon`, `Icon fill`, `Back`, `Menu icon`).
 5. **`04 · Core Components (Active Library)`**: `29` active components/sets (`Dịch vụ`, `Loại dịch vụ`, `Pick up location`, `Airport`, `Finding-Driver`, `Driver`, `Method`, `Method logo`, `Status`, `History`, `Popup`, v.v.).
 6. **`05 · Legacy & Archive (Reference Only)`**: Các master cũ (`Color`, `Typography`, `Kit Header`, `Membership`, `Component 1/Mess`) giữ lại để tham chiếu không làm gãy lịch sử.
@@ -107,7 +107,7 @@ Mở file Figma: [`GOCheap - Audit by JANG`](https://www.figma.com/design/QarTND
 
 Chỉ cần bước này nếu bạn muốn cho AI agent thao tác trực tiếp lên canvas Figma qua bridge:
 
-1. Cài CLI & Figma plugin từ repo [`design-os-figma-plugin`](https://github.com/jangtrinh/design-os-figma-plugin) (cung cấp lệnh `figma-agent`).
+1. Clone & build CLI + Figma plugin từ repo [`design-os-figma-plugin`](https://github.com/jangtrinh/design-os-figma-plugin) (cung cấp lệnh `figma-agent`; lưu ý cài từ GitHub source chứ không qua npm — xem chi tiết tại [`docs/TOOLCHAIN-AND-SKILLS.md`](./TOOLCHAIN-AND-SKILLS.md#step-a--cài-đặt-đủ-cả-hai-cli-trên-máy-mới-macos--linux)).
 2. Mở Figma Desktop → mở file `GOCheap - Audit by JANG` → chạy plugin kết nối broker.
 3. Kiểm tra kết nối:
    ```bash
@@ -148,7 +148,7 @@ ui ds context --strict --with-theme --dir .
 | Nếu bạn đang làm việc với... | Hãy mở tài liệu tương ứng |
 |---|---|
 | Bức tranh tổng thể liên kết App ↔ Feature ↔ Flow ↔ Screen ↔ Component ↔ Token | [`docs/ontology-map.md`](./ontology-map.md) |
-| Danh sách đủ 111 màn hình (Figma ID, Page, App, Feature, trạng thái tuân thủ) | [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json) |
+| Danh sách đủ 124 màn hình (Figma ID, Page, App, Feature, trạng thái tuân thủ) | [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json) |
 | Luồng chuyển màn & entry point của Customer/Driver app | [`design/flow.json`](../design/flow.json) & [`design/knowledge/flow-screen-map.json`](../design/knowledge/flow-screen-map.json) |
 | Mẫu thiết kế tái sử dụng (Booking, Service Card, Payment Picker, Compliance Consent, Driver Trip Lifecycle) | [`design/patterns/`](../design/patterns/) |
 | 7 Nguyên tắc kiểm chứng được (`P1..P7`) & 9 Quyết định chủ sở hữu (`R-001..R-009`) | [`design/principles.md`](../design/principles.md) & [`design/knowledge/rulings.json`](../design/knowledge/rulings.json) |
@@ -189,8 +189,8 @@ ui ontology build --dir . --json
 # Quét DS thô từ Figma (read-only)
 figma-agent scan-design-system --read-only --file "GOCheap - Audit by JANG" --out design/ds.raw.json
 
-# Thu thập bindings & instance trên 111+ frames màn hình (cập nhật script 19 nếu đổi trang)
-figma-agent exec-js --file "GOCheap - Audit by JANG" --file-path plans/02-screen-migration/scripts/19-sense-post-migration.js > plans/02-screen-migration/sensed-raw.json
+# Thu thập bindings & instance trên 124 frames màn hình (cập nhật script 19 nếu đổi trang)
+figma-agent exec-js plans/02-screen-migration/scripts/19-sense-post-migration.js --file "GOCheap - Audit by JANG" > plans/02-screen-migration/sensed-raw.json
 
 # Làm giàu design/ds.json (boundVariables là mảng VariableID, frames sạch unresolved)
 node scripts/enrich_ds_ontology.mjs
@@ -257,7 +257,7 @@ ui ds guidelines check --dir . --json
 
 | Cổng kiểm tra | Kết quả kỳ vọng | Ghi chú baseline hiện tại (không chặn release) |
 |---|---|---|
-| `ui ontology lint --dir .` | `errors: 0`, `0` unresolved trên `belongs-to`, `uses-component`, `consumes-token`, `governs`, `constrains` | Có `6` cảnh báo `orphan`: `2` legacy components (`Component 1/Mess`, `Membership`), `14` terms trong `CONTEXT.md` (cố ý tránh trùng tên node), `78` tokens hệ thống/spacing/typography chưa bind trực tiếp qua biến màu |
+| `ui ontology lint --dir .` | `errors: 0`, `0` unresolved trên `belongs-to`, `uses-component`, `consumes-token`, `governs`, `constrains` | Có `6` cảnh báo `orphan`: `2` legacy components (`Component 1/Mess`, `Membership`), `14` terms trong `CONTEXT.md` (cố ý tránh trùng tên node), `74` tokens hệ thống/spacing/typography chưa bind trực tiếp qua biến màu |
 | `ui flow lint design/flow.json` | `errorCount: 0, warningCount: 0` | `12` flow screens gắn đủ `artifact` & `source` |
 | `ui design principles-index --check` | `status: in-sync`, `principles: 7` | Khớp `P1..P7` |
 | `ui knowledge lint rulings.json` | `errorCount: 0, warningCount: 0` | `9` rulings `R-001..R-009` |
@@ -278,6 +278,9 @@ Mọi thay đổi trên Figma đều có script idempotent chạy lại được
 - **Giai đoạn 2 — [`plans/02-screen-migration/`](../plans/02-screen-migration/):**
   - `scripts/10..19`: kiểm kê `111` màn hình (`screen-inventory.json`), migrate `50` masters, `13` màn `T3.2025`, `98` màn `Design` (theo 3 batch), xác minh `nonBvp: 0`, `whiteOnYellow: 0`, `forbiddenHits: 0`, `brokenInstances: 0`.
   - `verify-pngs/`: 7 ảnh chụp hậu kiểm cho cả `T3.2025` và `Design` (`after-t3-*.png`, `after-design-*.png`).
+- **Giai đoạn 3 — [`plans/03-auth-component-rebuild/`](../plans/03-auth-component-rebuild/):**
+  - `scripts/20..26`: backup 7 màn `Đăng nhập` gốc lên Version History & `Archive`, nâng cấp `Brand 3.0 / Button` (`4 → 9` variants) & `Consent Checkbox` (`4 → 5` variants), đúc mới `12` local masters (`System/*`, `Brand 3.0 / Text Field`, `Auth/*`), dựng lại toàn bộ `20` màn `Đăng nhập` qua 5 family với đầy đủ happy path & edge cases (`226/226` local instances, `0` tràn khung).
+  - `verify-pngs/`: `21` ảnh chụp PNG kiểm chứng DS components & 20 màn `Đăng nhập`.
 
 ---
 
@@ -324,3 +327,14 @@ Designer vừa cập nhật Figma file `GOCheap - Audit by JANG`. Hãy làm đú
 3) Chạy `scripts/enrich_ds_ontology.mjs` -> `ui ingest-figma-ds` -> `--patch-registry` -> `ui ds import --force --reset-registry` -> `ui ontology build --dir .`.
 4) Chạy toàn bộ cổng verification ở Step 6 và báo cáo diff trước/sau.
 ```
+
+---
+
+## Step 9 · Tái hiện Toolchain `design:os` & Hệ sinh thái `gstack` + Mobile Skills
+
+Nếu Owner muốn **tự cài lại toàn bộ toolchain đã tạo nên repo này** hoặc **trang bị thêm workflow review/QA/mobile cho đội Product & Engineering**, xem tài liệu chuyên đề [`docs/TOOLCHAIN-AND-SKILLS.md`](./TOOLCHAIN-AND-SKILLS.md):
+
+1. **Tái hiện toàn bộ hệ thống `design:os` từ con số 0:** `ease-design` (`ui` CLI `0.8.0`), `design-os-figma-plugin` (`figma-agent` CLI `0.1.0` + Figma Desktop plugin cài từ GitHub source), `scripts/build_gocheap_ds.mjs`, `scripts/enrich_ds_ontology.mjs`, `plans/01` → `03`, kèm bộ companion [`design-os-vietnamese`](https://github.com/jangtrinh/design-os-vietnamese) & [`design-os-apple`](https://github.com/jangtrinh/design-os-apple).
+2. **Gợi ý Repo & Skills mở rộng cho team Mobile GOCheap:**
+   - **[`garrytan/gstack`](https://github.com/garrytan/gstack)** (`--pack design,ios,release`): `/office-hours`, `/plan-ceo-review`, `/plan-design-review`, `/design-review`, `/ios-design-review`, `/ios-qa`, `/ios-fix`, `/review`, `/gstack-ship`.
+   - **Mobile Design & Stack Skills:** [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable), [`nextlevelbuilder/ui-ux-pro-max-skill`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [`awesome-skills/mobile-app-design`](https://github.com/awesome-skills/mobile-app-design), [`expo/skills`](https://github.com/expo/skills), [`software-mansion-labs/skills`](https://github.com/software-mansion-labs/skills), [`callstackincubator/agent-skills`](https://github.com/callstackincubator/agent-skills), [`Dimillian/Skills`](https://github.com/Dimillian/Skills), [`flutter/skills`](https://github.com/flutter/skills), [`obra/superpowers`](https://github.com/obra/superpowers) — kèm quy tắc thứ tự ưu tiên để mọi skill ngoài luôn tuân thủ Brand 3.0 & BCT · BCA.

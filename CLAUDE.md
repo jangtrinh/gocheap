@@ -4,7 +4,7 @@ You are working in the **GOCheap (`design:os`)** repository — the single local
 
 ## Mandatory Session Boot (Read First)
 1. Read [`.project-agent.md`](.project-agent.md), [`design/soul.md`](design/soul.md), [`docs/ontology-map.md`](docs/ontology-map.md), and [`docs/AI-AGENT-GUIDE.md`](docs/AI-AGENT-GUIDE.md).
-2. Also follow the `ease-design` routing instructions in [`AGENTS.md`](AGENTS.md) and Figma rules in [`.claude/skills/figma-gocheap/SKILL.md`](.claude/skills/figma-gocheap/SKILL.md).
+2. Also follow the `ease-design` routing instructions in [`AGENTS.md`](AGENTS.md), Figma rules in [`.claude/skills/figma-gocheap/SKILL.md`](.claude/skills/figma-gocheap/SKILL.md), and toolchain / external skill precedence in [`docs/TOOLCHAIN-AND-SKILLS.md`](docs/TOOLCHAIN-AND-SKILLS.md) (`design/soul.md` always overrides generic defaults from `gstack` or mobile skill packs).
 3. Load task context dynamically via CLI before proposing or writing UI code:
    ```bash
    ui ds status --dir .
