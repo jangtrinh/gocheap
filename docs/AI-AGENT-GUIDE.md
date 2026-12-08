@@ -13,7 +13,7 @@ Before proposing UI changes, generating code, auditing screens, or editing Figma
 1. **Read core contracts:**
    - [`.project-agent.md`](../.project-agent.md) — Figma identity & safety guards
    - [`design/soul.md`](../design/soul.md) — Ratified `Never`, `Always`, `Voice` rules
-   - [`docs/ontology-map.md`](./ontology-map.md) — Graph architecture (`352` nodes / `797` links)
+   - [`docs/ontology-map.md`](./ontology-map.md) — Graph architecture (`377` nodes / `1,061` links)
 2. **Load machine-verified DS & ontology context for the task:**
    ```bash
    ui ds status --dir .
@@ -23,7 +23,7 @@ Before proposing UI changes, generating code, auditing screens, or editing Figma
    ui registry lookup "<exact component name>" --json
    ```
 3. **Read applicable governance files:**
-   - Flows & 111-screen mapping: [`design/flow.json`](../design/flow.json), [`design/knowledge/flow-screen-map.json`](../design/knowledge/flow-screen-map.json), [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json)
+   - Flows & 124-screen mapping: [`design/flow.json`](../design/flow.json), [`design/knowledge/flow-screen-map.json`](../design/knowledge/flow-screen-map.json), [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json)
    - Principles (`P1..P7`) & Rulings (`R-001..R-009`): [`design/principles.md`](../design/principles.md), [`design/knowledge/rulings.json`](../design/knowledge/rulings.json)
    - UX Patterns: [`design/patterns/*.md`](../design/patterns/)
    - Domain Glossary & Avoid list (`14` terms): [`CONTEXT.md`](../CONTEXT.md)
@@ -170,7 +170,7 @@ ui ds guidelines check --dir . --json
 
 ### Expected Passing Thresholds (Verified Baseline)
 
-- `ui ontology lint`: `errors: 0`, `unresolved: 0` on `belongs-to` (`128`), `uses-component` (`346`), `consumes-token` (`175`), `governs` (`132`), `constrains` (`16`).
+- `ui ontology lint`: `errors: 0`, `unresolved: 0` on `belongs-to` (`141`), `uses-component` (`489`), `consumes-token` (`283`), `governs` (`132`), `constrains` (`16`).
 - `ui flow lint`: `errorCount: 0, warningCount: 0`.
 - `ui design principles-index --check`: `status: "in-sync"`, `principles: 7`, exit `0`.
 - `ui knowledge lint`: `errorCount: 0, warningCount: 0`.
@@ -186,6 +186,6 @@ ui ds guidelines check --dir . --json
 1. **`ui ontology lint` (`warnings: 6`):**
    - `component:Component 1/Mess` and `component:Membership` are legacy archive masters without screen instances — keep in `05 · Legacy & Archive` so historical integrity holds.
    - `14` `CONTEXT.md` terms intentionally use distinct Vietnamese domain phrases so they do not trigger false `inferred-links` collisions during `ui ontology build`.
-   - `78` typography/spacing/utility/mode tokens are not directly bound to Figma color/radius variables on component masters (`39` variable tokens ARE bound via `175` `consumes-token` edges).
+   - `74` typography/spacing/utility/mode tokens are not directly bound to Figma color/radius variables on component masters (`43` variable tokens ARE bound via `283` `consumes-token` edges).
 2. **`ui ds guidelines check` (`warnings: 9`):** `OPEN_QUESTION` slots in `design/guidelines/anti-patterns.md` (7) and `design/guidelines/components.md` (2) await owner wording — answer them using real `token:` and `component:` names instead of deleting the prompt blocks.
 3. **`ui design lint .` (`errorCount: 7`):** Reports missing single `design/tokens.json` (project intentionally generates `design/tokens.source.json` → sealed `design/design.tokens.json`), 3 archived `plans/*/tokens.json` captures, and `jsonl` log rules — report verbatim if asked, do not delete `plans/` evidence.

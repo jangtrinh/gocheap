@@ -1,0 +1,19 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: Topic(Location,Notification,Welcome)",
+  "markup": "",
+  "name": "Auth / Illustration",
+  "scope": "local",
+  "tokensUsed": [
+    "color.background",
+    "color.input",
+    "color.service-airport",
+    "color.surface-gold-tint",
+    "radius.md"
+  ],
+  "variants": [
+    "Topic=Location",
+    "Topic=Notification",
+    "Topic=Welcome"
+  ]
+}

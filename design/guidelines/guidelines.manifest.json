@@ -33,6 +33,7 @@
     },
     {
       "blocks": [
+        "components.auth",
         "components.brand",
         "components.brand-3-0",
         "components.button",
@@ -47,9 +48,9 @@
         "components.system",
         "components.confusables"
       ],
-      "bytes": 11135,
+      "bytes": 13344,
       "path": "components.md",
-      "sha": "9eabca68ac1805b9f73c062e01e6641c315c22eb91a63107a5ff7104536370d0"
+      "sha": "f10f6c1dfa2e8caf9d6f8fdc993adcd99615607c38fe775216ab8b65a6493320"
     },
     {
       "blocks": [
@@ -72,7 +73,7 @@
       ],
       "bytes": 5839,
       "path": "overview.md",
-      "sha": "a4a8d5727f48dfece6ce7c73396d65fb2b9c22a11b64a27999ebb938755d8b51"
+      "sha": "9587edc2c3444d593228ed1b6966a443af7d40018ea273939a7e1c0e5209fab3"
     },
     {
       "blocks": [
@@ -103,10 +104,10 @@
     }
   ],
   "gaps": [],
-  "generatedAt": "2026-12-08T13:20:58.755Z",
+  "generatedAt": "2026-12-08T13:56:32.731Z",
   "openQuestions": 9,
   "orphanedAnswers": 0,
-  "ruleCount": 134,
+  "ruleCount": 146,
   "rules": [
     {
       "file": "apps/customer.md",
@@ -170,6 +171,96 @@
     },
     {
       "file": "components.md",
+      "id": "components.auth-back-bar",
+      "sources": [
+        {
+          "component": "Auth / Back Bar",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-benefit-row",
+      "sources": [
+        {
+          "component": "Auth / Benefit Row",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-feedback-banner",
+      "sources": [
+        {
+          "component": "Auth / Feedback Banner",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-gender-option",
+      "sources": [
+        {
+          "component": "Auth / Gender Option",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-illustration",
+      "sources": [
+        {
+          "component": "Auth / Illustration",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-language-switcher",
+      "sources": [
+        {
+          "component": "Auth / Language Switcher",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-modal-dialog",
+      "sources": [
+        {
+          "component": "Auth / Modal Dialog",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-otp-digit-box",
+      "sources": [
+        {
+          "component": "Auth / OTP Digit Box",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.auth-otp-input-group",
+      "sources": [
+        {
+          "component": "Auth / OTP Input Group",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
       "id": "components.brand-logo-gocheap",
       "sources": [
         {
@@ -194,6 +285,16 @@
       "sources": [
         {
           "component": "Brand 3.0 / Consent Checkbox",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.brand-3-0-text-field",
+      "sources": [
+        {
+          "component": "Brand 3.0 / Text Field",
           "path": "design/component-registry.json"
         }
       ]
@@ -634,6 +735,26 @@
       "sources": [
         {
           "component": "News / T3.2025",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.system-home-indicator-ios",
+      "sources": [
+        {
+          "component": "System / Home Indicator iOS",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.system-ios-numeric-keyboard",
+      "sources": [
+        {
+          "component": "System / iOS Numeric Keyboard",
           "path": "design/component-registry.json"
         }
       ]
@@ -1645,7 +1766,7 @@
     },
     {
       "path": "design/component-registry.json",
-      "sha": "sha256-7d1TbSuPIkRfz_HdUr-eWwBTPXtzMZMqLZiAdKzli8Q"
+      "sha": "sha256-8s7stI9ELNy6x6RBE6S_YIBDEF_urFk-CwrH3r88acE"
     },
     {
       "path": "design/design.tokens.json",
@@ -1657,7 +1778,7 @@
     },
     {
       "path": "design/soul.md",
-      "sha": "bf6e7913c1eac48b20fd0d943db859274bcf3061b7ca22564fc1bcb1556686c1"
+      "sha": "a280cd051b5052d5fcda2beafbb657279db4f5996952fe516ccdb5707a3c5922"
     }
   ],
   "staleFiles": [],

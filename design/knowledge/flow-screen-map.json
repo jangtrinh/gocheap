@@ -1,6 +1,6 @@
 {
   "schema": "gocheap-flow-screen-map/1",
-  "totalScreens": 111,
+  "totalScreens": 124,
   "screens": [
     {
       "figmaId": "488:24398",
@@ -498,69 +498,6 @@
       "flowScreenId": "service-xehopdong"
     },
     {
-      "figmaId": "2:18594",
-      "name": "On boarding",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:18887",
-      "name": "On boarding",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:19026",
-      "name": "Đăng nhập",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:19040",
-      "name": "OTP",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:19062",
-      "name": "OTP",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:19086",
-      "name": "Welcome",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
-      "figmaId": "2:19224",
-      "name": "Welcome",
-      "page": "Design",
-      "section": "Đăng nhập",
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "flowScreenId": "auth-login"
-    },
-    {
       "figmaId": "2:19363",
       "name": "Home",
       "page": "Design",
@@ -1000,6 +937,186 @@
       "app": "customer",
       "feature": "Gói Hội viên",
       "flowScreenId": "membership-packages"
+    },
+    {
+      "figmaId": "7002:31493",
+      "name": "01.1 Quyền vị trí · Default",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:31790",
+      "name": "01.2 Quyền vị trí · Denied (Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:31817",
+      "name": "02.1 Quyền thông báo · Default",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32054",
+      "name": "02.2 Quyền thông báo · Denied Notice (Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32268",
+      "name": "03.1 Đăng nhập · Empty (Default)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32316",
+      "name": "03.2 Đăng nhập · Typing + Consent Checked",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32405",
+      "name": "03.3 Đăng nhập · Invalid Phone (Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32455",
+      "name": "03.4 Đăng nhập · Unchecked Consent Attempt (BCA Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32504",
+      "name": "03.5 Đăng nhập · Sending OTP Loading (Async Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32554",
+      "name": "03.6 Đăng nhập · Rate-Limit / Network Error (Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32894",
+      "name": "04.1 Nhập mã OTP · Typing & Countdown",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:32981",
+      "name": "04.2 Nhập mã OTP · SMS AutoFill",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33071",
+      "name": "04.3 Nhập mã OTP · Verifying Loading (Async Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33118",
+      "name": "04.4 Nhập mã OTP · Wrong Code (Validation Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33207",
+      "name": "04.5 Nhập mã OTP · Expired / Resend (Timeout Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33255",
+      "name": "04.6 Nhập mã OTP · Locked Out 5x (Security Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33280",
+      "name": "05.1 Hoàn tất hồ sơ · Empty (Default)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33468",
+      "name": "05.2 Hoàn tất hồ sơ · Filled (Happy Path)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33656",
+      "name": "05.3 Hoàn tất hồ sơ · Validation Errors (Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
+    },
+    {
+      "figmaId": "7002:33847",
+      "name": "05.4 Hoàn tất hồ sơ · Long Name & Saving (Async + Overflow Edge Case)",
+      "page": "Design",
+      "section": "Đăng nhập",
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "flowScreenId": "auth-login"
     }
   ]
 }

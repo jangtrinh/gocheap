@@ -1,0 +1,12 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT",
+  "markup": "",
+  "name": "Auth / Benefit Row",
+  "scope": "local",
+  "tokensUsed": [
+    "color.foreground",
+    "color.surface-gold-tint",
+    "radius.md"
+  ]
+}

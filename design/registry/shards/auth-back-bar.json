@@ -1,0 +1,11 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT",
+  "markup": "",
+  "name": "Auth / Back Bar",
+  "scope": "local",
+  "tokensUsed": [
+    "color.foreground-strong",
+    "color.primary"
+  ]
+}

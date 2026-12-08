@@ -17,12 +17,12 @@ Hệ thống Design System của GOCheap vận hành theo mô hình **hai đầu
 
 | Lớp dữ liệu | Số lượng thực tế | Tệp nguồn chân lý |
 |---|---:|---|
-| **Màn hình Figma đã migrate** | **111** (`T3.2025`: 13 · `Design`: 98) | [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json) |
-| **Ứng dụng & Miền tính năng** | **2 apps** (`customer`: 103 · `driver`: 8) · **15 features** | [`docs/ontology-map.md`](./ontology-map.md) |
-| **IA Flow màn hình** | **12** flow screens · **3** entry points (ánh xạ 1:1 đủ 111 màn) | [`design/flow.json`](../design/flow.json), [`design/knowledge/flow-screen-map.json`](../design/knowledge/flow-screen-map.json) |
-| **Component đã đăng ký** | **48** components (`40` gắn variable tokens) + **2** icon masters (`Icon`, `Icon fill`) | [`design/component-registry.json`](../design/component-registry.json), [`docs/components.md`](./components.md) |
+| **Màn hình Figma Brand 3.0** | **124** (`T3.2025`: 13 · `Design`: 111, gồm `20` màn `Đăng nhập`) | [`design/knowledge/screens.meta.json`](../design/knowledge/screens.meta.json) |
+| **Ứng dụng & Miền tính năng** | **2 apps** (`customer`: 116 · `driver`: 8) · **15 features** | [`docs/ontology-map.md`](./ontology-map.md) |
+| **IA Flow màn hình** | **12** flow screens · **3** entry points (ánh xạ 1:1 đủ 124 màn) | [`design/flow.json`](../design/flow.json), [`design/knowledge/flow-screen-map.json`](../design/knowledge/flow-screen-map.json) |
+| **Component đã đăng ký** | **60** components (`52` gắn variable tokens) + **2** icon masters (`Icon`, `Icon fill`) | [`design/component-registry.json`](../design/component-registry.json), [`docs/components.md`](./components.md) |
 | **Design Tokens (DTCG)** | **117** tokens (`44` semantic roles, `0` role gaps) | [`design/design.tokens.json`](../design/design.tokens.json) |
-| **Ontology Graph** | **352** nodes · **797** links (`0` unresolved trên 5 cạnh hoạt động) | [`design/knowledge/ontology.json`](../design/knowledge/ontology.json) |
+| **Ontology Graph** | **377** nodes · **1,061** links (`0` unresolved trên 5 cạnh hoạt động) | [`design/knowledge/ontology.json`](../design/knowledge/ontology.json) |
 | **Quản trị & Quy tắc** | **1** Soul · **7** Principles · **9** Rulings · **5** Patterns · **14** Terms | [`design/soul.md`](../design/soul.md), [`design/principles.md`](../design/principles.md), [`design/knowledge/rulings.json`](../design/knowledge/rulings.json) |
 
 ### 6 Quy tắc sống còn (Brand Book 3.0 + Luật BCT · BCA)
@@ -68,7 +68,7 @@ ui ds soul check --dir .
 ui ontology lint --dir .
 ```
 
-Kết quả mong đợi: tất cả exit `0`, `onboard` báo `ready: true`, `ds status` hiện `117 tokens · 48 components`, `ds a11y` báo `11 pairs + 1 state pair PASS`.
+Kết quả mong đợi: tất cả exit `0`, `onboard` báo `ready: true`, `ds status` hiện `117 tokens · 60 components`, `ds a11y` báo `11 pairs + 1 state pair PASS`.
 
 ---
 

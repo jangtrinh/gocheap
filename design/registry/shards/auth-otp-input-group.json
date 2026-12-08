@@ -1,0 +1,30 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: State(Empty,Typing,Filled,Error,Expired,Verifying)",
+  "markup": "",
+  "name": "Auth / OTP Input Group",
+  "scope": "local",
+  "tokensUsed": [
+    "color.background-subtle",
+    "color.border",
+    "color.border-subtle",
+    "color.card",
+    "color.destructive",
+    "color.destructive-surface",
+    "color.foreground-strong",
+    "color.muted-foreground",
+    "color.primary",
+    "color.secondary",
+    "color.service-airport",
+    "color.surface-gold-tint",
+    "radius.md"
+  ],
+  "variants": [
+    "State=Empty",
+    "State=Error",
+    "State=Expired",
+    "State=Filled",
+    "State=Typing",
+    "State=Verifying"
+  ]
+}

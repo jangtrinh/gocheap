@@ -1,7 +1,7 @@
 {
   "changelog": [],
   "compiledHash": "sha256-3LUdR9bgie5KlvQKcyI_0rVrMJm2s21QzCfXFhxuMAk",
-  "createdAt": "2026-12-08T13:20:58.388Z",
+  "createdAt": "2026-12-08T13:56:32.376Z",
   "generation": 1,
   "intent": "imported from design/tokens.source.json",
   "name": "gocheap",
@@ -9,6 +9,6 @@
     "family": "imported",
     "slug": "imported"
   },
-  "registryHash": "sha256-7d1TbSuPIkRfz_HdUr-eWwBTPXtzMZMqLZiAdKzli8Q",
+  "registryHash": "sha256-8s7stI9ELNy6x6RBE6S_YIBDEF_urFk-CwrH3r88acE",
   "version": "1.0.0"
 }

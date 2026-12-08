@@ -496,69 +496,6 @@
       "kind": "screen",
       "purpose": "Màn hình thiết lập yêu cầu riêng cho chuyến Xe hợp đồng."
     },
-    "customer-dang-nhap-on-boarding-2-18594": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:18594",
-      "name": "On boarding",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình giới thiệu tổng quan 3 dịch vụ chính thức khi mở ứng dụng lần đầu."
-    },
-    "customer-dang-nhap-on-boarding-2-18887": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:18887",
-      "name": "On boarding",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình giới thiệu tính năng và cam kết an toàn dịch vụ GOCheap bước tiếp theo."
-    },
-    "customer-dang-nhap-dang-nhap-2-19026": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:19026",
-      "name": "Đăng nhập",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình nhập số điện thoại đăng nhập kèm chọn ngôn ngữ và đồng ý BCA PDPL."
-    },
-    "customer-dang-nhap-otp-2-19040": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:19040",
-      "name": "OTP",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình nhập mã xác thực OTP gửi về số điện thoại đăng ký."
-    },
-    "customer-dang-nhap-otp-2-19062": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:19062",
-      "name": "OTP",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình nhập mã xác thực OTP đã điền đủ ký tự để kích hoạt đăng nhập."
-    },
-    "customer-dang-nhap-welcome-2-19086": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:19086",
-      "name": "Welcome",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình chào mừng sau xác thực OTP để hoàn thiện hồ sơ người dùng mới."
-    },
-    "customer-dang-nhap-welcome-2-19224": {
-      "app": "customer",
-      "feature": "Đăng nhập",
-      "figmaId": "2:19224",
-      "name": "Welcome",
-      "page": "Design",
-      "kind": "screen",
-      "purpose": "Màn hình hoàn tất cập nhật họ tên và thông tin chào mừng tài khoản mới."
-    },
     "customer-trang-chu-home-2-19363": {
       "app": "customer",
       "feature": "Trang chủ",
@@ -999,6 +936,186 @@
       "page": "Design",
       "kind": "screen",
       "purpose": "Màn hình Trang chủ hiển thị điểm chạm quảng bá Gói Hội viên cho khách hàng."
+    },
+    "customer-dang-nhap-01-1-quyen-vi-tri-default-7002-31493": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:31493",
+      "name": "01.1 Quyền vị trí · Default",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hỏi quyền truy cập vị trí lần đầu kèm banner dữ liệu GPS thô xóa sau 90 ngày (Luật BVDLCN 91/2025)."
+    },
+    "customer-dang-nhap-01-2-quyen-vi-tri-denied-edge-case-7002-31790": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:31790",
+      "name": "01.2 Quyền vị trí · Denied (Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hộp thoại hướng dẫn mở Cài đặt hoặc nhập địa chỉ thủ công khi người dùng từ chối quyền vị trí."
+    },
+    "customer-dang-nhap-02-1-quyen-thong-bao-default-7002-31817": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:31817",
+      "name": "02.1 Quyền thông báo · Default",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Xin quyền gửi thông báo theo dõi trạng thái tài xế và ưu đãi chính thức của GOCheap."
+    },
+    "customer-dang-nhap-02-2-quyen-thong-bao-denied-notice-edge-case-7002-32054": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32054",
+      "name": "02.2 Quyền thông báo · Denied Notice (Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Thông báo trạng thái tắt thông báo kèm banner cho phép tiếp tục đặt chuyến bình thường."
+    },
+    "customer-dang-nhap-03-1-dang-nhap-empty-default-7002-32268": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32268",
+      "name": "03.1 Đăng nhập · Empty (Default)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn đăng nhập mặc định với checkbox đồng ý DLCN chưa tích sẵn (Checked=False) và dải pháp nhân BCT."
+    },
+    "customer-dang-nhap-03-2-dang-nhap-typing-consent-checked-7002-32316": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32316",
+      "name": "03.2 Đăng nhập · Typing + Consent Checked",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Trạng thái đang nhập số điện thoại hợp lệ kèm bàn phím số iOS và đã tích đồng ý chính sách DLCN."
+    },
+    "customer-dang-nhap-03-3-dang-nhap-invalid-phone-edge-case-7002-32405": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32405",
+      "name": "03.3 Đăng nhập · Invalid Phone (Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hiển thị lỗi định dạng số điện thoại Việt Nam và khóa nút Đăng nhập."
+    },
+    "customer-dang-nhap-03-4-dang-nhap-unchecked-consent-attempt-bca-edge-case-7002-32455": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32455",
+      "name": "03.4 Đăng nhập · Unchecked Consent Attempt (BCA Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Cảnh báo lỗi bắt buộc phải đồng ý Chính sách bảo vệ DLCN (BCA PDPL) trước khi gửi OTP."
+    },
+    "customer-dang-nhap-03-5-dang-nhap-sending-otp-loading-async-edge-case-7002-32504": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32504",
+      "name": "03.5 Đăng nhập · Sending OTP Loading (Async Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Trạng thái đang gọi API gửi mã OTP với toàn bộ trường nhập liệu tạm khóa."
+    },
+    "customer-dang-nhap-03-6-dang-nhap-rate-limit-network-error-edge-case-7002-32554": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32554",
+      "name": "03.6 Đăng nhập · Rate-Limit / Network Error (Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Banner lỗi gửi OTP quá giới hạn kèm nút Thử lại và gọi hỗ trợ 024 7300 0636."
+    },
+    "customer-dang-nhap-04-1-nhap-ma-otp-typing-countdown-7002-32894": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32894",
+      "name": "04.1 Nhập mã OTP · Typing & Countdown",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn nhập mã OTP 6 số gửi tới số điện thoại che giữa 09xx xxx 141 kèm đồng hồ đếm ngược."
+    },
+    "customer-dang-nhap-04-2-nhap-ma-otp-sms-autofill-7002-32981": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:32981",
+      "name": "04.2 Nhập mã OTP · SMS AutoFill",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Gợi ý điền nhanh mã OTP 6 số từ Tin nhắn trên bàn phím iOS Numeric Keyboard."
+    },
+    "customer-dang-nhap-04-3-nhap-ma-otp-verifying-loading-async-edge-case-7002-33071": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33071",
+      "name": "04.3 Nhập mã OTP · Verifying Loading (Async Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Trạng thái đang xác thực mã OTP trên máy chủ và khóa thao tác nhập liệu."
+    },
+    "customer-dang-nhap-04-4-nhap-ma-otp-wrong-code-validation-edge-case-7002-33118": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33118",
+      "name": "04.4 Nhập mã OTP · Wrong Code (Validation Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Báo lỗi nhập sai mã OTP và số lượt thử còn lại trước khi tạm khóa."
+    },
+    "customer-dang-nhap-04-5-nhap-ma-otp-expired-resend-timeout-edge-case-7002-33207": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33207",
+      "name": "04.5 Nhập mã OTP · Expired / Resend (Timeout Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Trạng thái mã OTP hết hiệu lực sau 120 giây kèm lựa chọn Gửi lại mã OTP hoặc Đổi số điện thoại."
+    },
+    "customer-dang-nhap-04-6-nhap-ma-otp-locked-out-5x-security-edge-case-7002-33255": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33255",
+      "name": "04.6 Nhập mã OTP · Locked Out 5x (Security Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hộp thoại khóa bảo mật 15 phút sau 5 lần nhập sai OTP liên tiếp kèm nút gọi tổng đài 024 7300 0636."
+    },
+    "customer-dang-nhap-05-1-hoan-tat-ho-so-empty-default-7002-33280": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33280",
+      "name": "05.1 Hoàn tất hồ sơ · Empty (Default)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn chào mừng hoàn tất hồ sơ người dùng mới với tùy chọn giới tính Nam/Nữ tách biệt."
+    },
+    "customer-dang-nhap-05-2-hoan-tat-ho-so-filled-happy-path-7002-33468": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33468",
+      "name": "05.2 Hoàn tất hồ sơ · Filled (Happy Path)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hồ sơ người dùng mới đã điền đầy đủ họ tên, email và giới tính sẵn sàng hoàn tất."
+    },
+    "customer-dang-nhap-05-3-hoan-tat-ho-so-validation-errors-edge-case-7002-33656": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33656",
+      "name": "05.3 Hoàn tất hồ sơ · Validation Errors (Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Hiển thị đồng thời lỗi nhập họ tên, định dạng email và yêu cầu chọn giới tính."
+    },
+    "customer-dang-nhap-05-4-hoan-tat-ho-so-long-name-saving-async-overflow-edge-case-7002-33847": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "7002:33847",
+      "name": "05.4 Hoàn tất hồ sơ · Long Name & Saving (Async + Overflow Edge Case)",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Kiểm tra tràn chữ với họ tên dài tiếng Việt có dấu kèm banner bảo vệ dữ liệu và trạng thái Đang lưu hồ sơ."
     }
   }
 }

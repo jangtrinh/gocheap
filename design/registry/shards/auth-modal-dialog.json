@@ -1,0 +1,33 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: Tone(Warning,Destructive,Info)",
+  "markup": "",
+  "name": "Auth / Modal Dialog",
+  "scope": "local",
+  "tokensUsed": [
+    "color.border",
+    "color.card",
+    "color.destructive",
+    "color.destructive-surface",
+    "color.foreground-strong",
+    "color.info",
+    "color.info-surface",
+    "color.input",
+    "color.muted-foreground",
+    "color.primary",
+    "color.primary-foreground",
+    "color.secondary",
+    "color.secondary-foreground",
+    "color.service-airport",
+    "color.warning",
+    "color.warning-surface",
+    "radius.lg",
+    "radius.md",
+    "radius.pill"
+  ],
+  "variants": [
+    "Tone=Destructive",
+    "Tone=Info",
+    "Tone=Warning"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "System",
+  "description": "Figma COMPONENT_SET · props: Autofill(None,Code)",
+  "markup": "",
+  "name": "System / iOS Numeric Keyboard",
+  "scope": "local",
+  "tokensUsed": [
+    "color.background-subtle",
+    "color.border",
+    "color.card",
+    "color.foreground-strong",
+    "color.muted-foreground",
+    "color.service-airport",
+    "radius.md",
+    "radius.pill",
+    "radius.sm"
+  ],
+  "variants": [
+    "Autofill=Code",
+    "Autofill=None"
+  ]
+}

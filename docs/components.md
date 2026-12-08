@@ -1,6 +1,171 @@
 # Component documentation
 
-_48 component(s), regenerated from the registry._
+_60 component(s), regenerated from the registry._
+
+## Auth
+
+### Auth / Back Bar
+
+Figma COMPONENT
+
+- **Variants:** —
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+
+### Auth / Benefit Row
+
+Figma COMPONENT
+
+- **Variants:** —
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.foreground` → #1A1A1A
+  - `color.surface-gold-tint` → #FEECD1
+  - `radius.md` → 8px
+
+### Auth / Feedback Banner
+
+Figma COMPONENT_SET · props: Tone(Error,Warning,Info,Success)
+
+- **Variants:** Tone=Error, Tone=Info, Tone=Success, Tone=Warning
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground` → #1A1A1A
+  - `color.info` → #1D4ED8
+  - `color.info-surface` → #DBEAFE
+  - `color.service-airport` → #9968D8
+  - `color.success` → #15803D
+  - `color.success-surface` → #DCFCE7
+  - `color.warning` → #B45309
+  - `color.warning-surface` → #FEF3C7
+  - `radius.md` → 8px
+
+### Auth / Gender Option
+
+Figma COMPONENT_SET · props: Gender(Male,Female), State(Default,Selected,Error)
+
+- **Variants:** Gender=Female, Gender=Male, State=Default, State=Error, State=Selected
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border` → #D2D2D7
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `color.service-airport` → #9968D8
+  - `color.surface-gold-tint` → #FEECD1
+  - `radius.md` → 8px
+
+### Auth / Illustration
+
+Figma COMPONENT_SET · props: Topic(Location,Notification,Welcome)
+
+- **Variants:** Topic=Location, Topic=Notification, Topic=Welcome
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.input` → #E3E6E8
+  - `color.service-airport` → #9968D8
+  - `color.surface-gold-tint` → #FEECD1
+  - `radius.md` → 8px
+
+### Auth / Language Switcher
+
+Figma COMPONENT_SET · props: Locale(VN,EN)
+
+- **Variants:** Locale=EN, Locale=VN
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border` → #D2D2D7
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.foreground-strong` → #000000
+  - `color.secondary` → #47118D
+  - `color.service-airport` → #9968D8
+  - `radius.md` → 8px
+  - `radius.pill` → 9999px
+
+### Auth / Modal Dialog
+
+Figma COMPONENT_SET · props: Tone(Warning,Destructive,Info)
+
+- **Variants:** Tone=Destructive, Tone=Info, Tone=Warning
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border` → #D2D2D7
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground-strong` → #000000
+  - `color.info` → #1D4ED8
+  - `color.info-surface` → #DBEAFE
+  - `color.input` → #E3E6E8
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `color.secondary` → #47118D
+  - `color.secondary-foreground` → #FFFFFF
+  - `color.service-airport` → #9968D8
+  - `color.warning` → #B45309
+  - `color.warning-surface` → #FEF3C7
+  - `radius.lg` → 12px
+  - `radius.md` → 8px
+  - `radius.pill` → 9999px
+
+### Auth / OTP Digit Box
+
+Figma COMPONENT_SET · props: State(Empty,Active,Filled,Error,Disabled)
+
+- **Variants:** State=Active, State=Disabled, State=Empty, State=Error, State=Filled
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background-subtle` → #F4F4F4
+  - `color.border` → #D2D2D7
+  - `color.border-subtle` → #F5F5F5
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground-strong` → #000000
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.service-airport` → #9968D8
+  - `color.surface-gold-tint` → #FEECD1
+  - `radius.md` → 8px
+
+### Auth / OTP Input Group
+
+Figma COMPONENT_SET · props: State(Empty,Typing,Filled,Error,Expired,Verifying)
+
+- **Variants:** State=Empty, State=Error, State=Expired, State=Filled, State=Typing, State=Verifying
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background-subtle` → #F4F4F4
+  - `color.border` → #D2D2D7
+  - `color.border-subtle` → #F5F5F5
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground-strong` → #000000
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.secondary` → #47118D
+  - `color.service-airport` → #9968D8
+  - `color.surface-gold-tint` → #FEECD1
+  - `radius.md` → 8px
 
 ## Brand
 
@@ -16,12 +181,13 @@ Figma COMPONENT
 
 ### Brand 3.0 / Button
 
-Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)
+Figma COMPONENT_SET · props: Tone(Primary,Secondary,Ghost), State(Default,Disabled,Loading)
 
-- **Variants:** State=Default, State=Disabled, Tone=Primary, Tone=Secondary
+- **Variants:** State=Default, State=Disabled, State=Loading, Tone=Ghost, Tone=Primary, Tone=Secondary
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
 - **Tokens used:**
+  - `color.foreground-strong` → #000000
   - `color.input` → #E3E6E8
   - `color.muted-foreground` → #5E5E5E
   - `color.primary` → #F9A11B
@@ -30,18 +196,21 @@ Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)
   - `color.secondary-foreground` → #FFFFFF
   - `color.service-airport` → #9968D8
   - `radius.md` → 8px
+  - `radius.pill` → 9999px
 
 ### Brand 3.0 / Consent Checkbox
 
-Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)
+Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled,Error)
 
-- **Variants:** Checked=False, Checked=True, State=Default, State=Disabled
+- **Variants:** Checked=False, Checked=True, State=Default, State=Disabled, State=Error
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
 - **Tokens used:**
   - `color.background` → #FFFFFF
   - `color.border` → #D2D2D7
   - `color.border-strong` → #B3BBBF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
   - `color.foreground` → #1A1A1A
   - `color.input` → #E3E6E8
   - `color.muted-foreground` → #5E5E5E
@@ -49,6 +218,27 @@ Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)
   - `color.service-airport` → #9968D8
   - `radius.md` → 8px
   - `radius.sm` → 4px
+
+### Brand 3.0 / Text Field
+
+Figma COMPONENT_SET · props: Kind(Input,Select), State(Default,Focused,Filled,Error,Disabled)
+
+- **Variants:** Kind=Input, Kind=Select, State=Default, State=Disabled, State=Error, State=Filled, State=Focused
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background-subtle` → #F4F4F4
+  - `color.border` → #D2D2D7
+  - `color.border-strong` → #B3BBBF
+  - `color.border-subtle` → #F5F5F5
+  - `color.card` → #FFFFFF
+  - `color.destructive` → #DC2626
+  - `color.destructive-surface` → #FEE2E2
+  - `color.foreground-strong` → #000000
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.service-airport` → #9968D8
+  - `radius.md` → 8px
 
 ## Button
 
@@ -106,7 +296,6 @@ Figma COMPONENT
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
 - **Tokens used:**
-  - `color.background` → #FFFFFF
   - `color.secondary` → #47118D
   - `color.surface-indigo-tint` → #EDE7F4
   - `radius.lg` → 12px
@@ -616,6 +805,35 @@ Figma COMPONENT
   - `radius.lg` → 12px
 
 ## System
+
+### System / Home Indicator iOS
+
+Figma COMPONENT
+
+- **Variants:** —
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.foreground-strong` → #000000
+  - `radius.pill` → 9999px
+
+### System / iOS Numeric Keyboard
+
+Figma COMPONENT_SET · props: Autofill(None,Code)
+
+- **Variants:** Autofill=Code, Autofill=None
+- **States:** —
+- **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background-subtle` → #F4F4F4
+  - `color.border` → #D2D2D7
+  - `color.card` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `color.muted-foreground` → #5E5E5E
+  - `color.service-airport` → #9968D8
+  - `radius.md` → 8px
+  - `radius.pill` → 9999px
+  - `radius.sm` → 4px
 
 ### System/StatusBar iOS
 

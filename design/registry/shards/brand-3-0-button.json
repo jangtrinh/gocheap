@@ -1,10 +1,11 @@
 {
   "category": "Brand 3.0",
-  "description": "Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)",
+  "description": "Figma COMPONENT_SET · props: Tone(Primary,Secondary,Ghost), State(Default,Disabled,Loading)",
   "markup": "",
   "name": "Brand 3.0 / Button",
   "scope": "local",
   "tokensUsed": [
+    "color.foreground-strong",
     "color.input",
     "color.muted-foreground",
     "color.primary",
@@ -12,11 +13,14 @@
     "color.secondary",
     "color.secondary-foreground",
     "color.service-airport",
-    "radius.md"
+    "radius.md",
+    "radius.pill"
   ],
   "variants": [
     "State=Default",
     "State=Disabled",
+    "State=Loading",
+    "Tone=Ghost",
     "Tone=Primary",
     "Tone=Secondary"
   ]

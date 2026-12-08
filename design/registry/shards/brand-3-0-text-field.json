@@ -1,0 +1,30 @@
+{
+  "category": "Brand 3.0",
+  "description": "Figma COMPONENT_SET · props: Kind(Input,Select), State(Default,Focused,Filled,Error,Disabled)",
+  "markup": "",
+  "name": "Brand 3.0 / Text Field",
+  "scope": "local",
+  "tokensUsed": [
+    "color.background-subtle",
+    "color.border",
+    "color.border-strong",
+    "color.border-subtle",
+    "color.card",
+    "color.destructive",
+    "color.destructive-surface",
+    "color.foreground-strong",
+    "color.muted-foreground",
+    "color.primary",
+    "color.service-airport",
+    "radius.md"
+  ],
+  "variants": [
+    "Kind=Input",
+    "Kind=Select",
+    "State=Default",
+    "State=Disabled",
+    "State=Error",
+    "State=Filled",
+    "State=Focused"
+  ]
+}

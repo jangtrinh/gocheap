@@ -5,7 +5,7 @@ This is the portable, AI-readable spec — tokens compile with `ui tokens compil
 components load with `ui registry list --file component-registry.json`.
 
 - **Source:** figma scan-design-system (ds.json)
-- **Inventory:** 82 variables · 48 components · 2 icons · 46 styles
+- **Inventory:** 82 variables · 60 components · 2 icons · 46 styles
 
 ## Tokens
 
@@ -110,10 +110,20 @@ Two tiers (see knowledge/token-taxonomy.md): **primitives** are literal values;
 |---|---|---|
 | `Action` | COMPONENT_SET | Property 1=Choose, Property 1=Icon |
 | `Airport` | COMPONENT | — |
+| `Auth / Back Bar` | Auth | — |
+| `Auth / Benefit Row` | Auth | — |
+| `Auth / Feedback Banner` | Auth | Tone=Error, Tone=Info, Tone=Success, Tone=Warning |
+| `Auth / Gender Option` | Auth | Gender=Female, Gender=Male, State=Default, State=Error, State=Selected |
+| `Auth / Illustration` | Auth | Topic=Location, Topic=Notification, Topic=Welcome |
+| `Auth / Language Switcher` | Auth | Locale=EN, Locale=VN |
+| `Auth / Modal Dialog` | Auth | Tone=Destructive, Tone=Info, Tone=Warning |
+| `Auth / OTP Digit Box` | Auth | State=Active, State=Disabled, State=Empty, State=Error, State=Filled |
+| `Auth / OTP Input Group` | Auth | State=Empty, State=Error, State=Expired, State=Filled, State=Typing, State=Verifying |
 | `Back` | COMPONENT | — |
 | `Bottom navigation` | COMPONENT | — |
-| `Brand 3.0 / Button` | Brand 3.0 | State=Default, State=Disabled, Tone=Primary, Tone=Secondary |
-| `Brand 3.0 / Consent Checkbox` | Brand 3.0 | Checked=False, Checked=True, State=Default, State=Disabled |
+| `Brand 3.0 / Button` | Brand 3.0 | State=Default, State=Disabled, State=Loading, Tone=Ghost, Tone=Primary, Tone=Secondary |
+| `Brand 3.0 / Consent Checkbox` | Brand 3.0 | Checked=False, Checked=True, State=Default, State=Disabled, State=Error |
+| `Brand 3.0 / Text Field` | Brand 3.0 | Kind=Input, Kind=Select, State=Default, State=Disabled, State=Error, State=Filled, State=Focused |
 | `Brand/Logo GOCheap` | Brand | — |
 | `Button` | COMPONENT_SET | Property 1=1, Property 1=2 |
 | `Button Small` | COMPONENT_SET | Property 1=Choose, Property 1=Default |
@@ -152,6 +162,8 @@ Two tiers (see knowledge/token-taxonomy.md): **primitives** are literal values;
 | `Service` | COMPONENT_SET | Property 1=Choose, Property 1=Default |
 | `Status` | COMPONENT_SET | Property 1=Cancel, Property 1=Done |
 | `Switch` | COMPONENT_SET | Property 1=Off, Property 1=On |
+| `System / Home Indicator iOS` | System | — |
+| `System / iOS Numeric Keyboard` | System | Autofill=Code, Autofill=None |
 | `System/StatusBar iOS` | System | — |
 | `Tab` | COMPONENT_SET | Property 1=1, Property 1=2 |
 | `Text Fields` | COMPONENT_SET | Property 1=Default, Property 1=Disable, Property 1=Filled, Property 1=Note, Property 1=Note P, Property 1=Pressing |
@@ -221,16 +233,16 @@ Sample: `Icon`, `Icon fill`
 
 ## Ledger
 
-- in 132 (82 variables, 50 nodes) = written 130 (82 tokens, 48 components) + excluded 2 + pending 0
+- in 144 (82 variables, 62 nodes) = written 142 (82 tokens, 60 components) + excluded 2 + pending 0
 - excluded by reason: classified-icon 2
-- classified by heuristic: icon-name 2, first-segment-category 17
+- classified by heuristic: icon-name 2, first-segment-category 29
 
 ### Existing screens (frames)
 
 - `T3.2025`: 13 frame(s), 13 built from instances
-- `Design`: 98 frame(s), 98 built from instances
+- `Design`: 111 frame(s), 111 built from instances
 
 ### Component links
 
-- **Component → token links:** 48 sensed, 0 not-sensed; 175 bound variable(s) linked to tokens
+- **Component → token links:** 60 sensed, 0 not-sensed; 283 bound variable(s) linked to tokens
 

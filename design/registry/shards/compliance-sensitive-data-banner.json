@@ -5,7 +5,6 @@
   "name": "Compliance/Sensitive Data Banner",
   "scope": "local",
   "tokensUsed": [
-    "color.background",
     "color.secondary",
     "color.surface-indigo-tint",
     "radius.lg"

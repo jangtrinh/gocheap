@@ -1,0 +1,28 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: State(Empty,Active,Filled,Error,Disabled)",
+  "markup": "",
+  "name": "Auth / OTP Digit Box",
+  "scope": "local",
+  "tokensUsed": [
+    "color.background-subtle",
+    "color.border",
+    "color.border-subtle",
+    "color.card",
+    "color.destructive",
+    "color.destructive-surface",
+    "color.foreground-strong",
+    "color.muted-foreground",
+    "color.primary",
+    "color.service-airport",
+    "color.surface-gold-tint",
+    "radius.md"
+  ],
+  "variants": [
+    "State=Active",
+    "State=Disabled",
+    "State=Empty",
+    "State=Error",
+    "State=Filled"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: Locale(VN,EN)",
+  "markup": "",
+  "name": "Auth / Language Switcher",
+  "scope": "local",
+  "tokensUsed": [
+    "color.border",
+    "color.card",
+    "color.destructive",
+    "color.foreground-strong",
+    "color.secondary",
+    "color.service-airport",
+    "radius.md",
+    "radius.pill"
+  ],
+  "variants": [
+    "Locale=EN",
+    "Locale=VN"
+  ]
+}

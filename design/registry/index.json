@@ -15,6 +15,69 @@
       "shard": "shards/airport.json"
     },
     {
+      "category": "Auth",
+      "hash": "sha256-LWkh_KQLnKwCUh8uUNnf33tkslVjHgL3-nx2n1kYwvc",
+      "name": "Auth / Back Bar",
+      "scope": "local",
+      "shard": "shards/auth-back-bar.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-lD-dWmN4q3WTX-itzA4Biamgx83_2NVo7wUI_uyZdv4",
+      "name": "Auth / Benefit Row",
+      "scope": "local",
+      "shard": "shards/auth-benefit-row.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256--M4YBZA2ppXGT9j1BEfypZfdi0BRXAoYKujfeBFvxPk",
+      "name": "Auth / Feedback Banner",
+      "scope": "local",
+      "shard": "shards/auth-feedback-banner.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-zi3L6UlRw3emCj8S3m_0ohhUobC4ASKJdKOmzmfWgKU",
+      "name": "Auth / Gender Option",
+      "scope": "local",
+      "shard": "shards/auth-gender-option.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-GmgdmHeSkgxxPQFhUZF0Qf7IB2dcgJesIoKBWs5I6Ko",
+      "name": "Auth / Illustration",
+      "scope": "local",
+      "shard": "shards/auth-illustration.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-4hFLcIXqk1c_ymyh3zUjH9jr5QBcEZAAUROqQgSG3PM",
+      "name": "Auth / Language Switcher",
+      "scope": "local",
+      "shard": "shards/auth-language-switcher.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-7mQZ7FLJ6GvFctdmtjTDXLXr2bdF154mwRLeMLy1dyk",
+      "name": "Auth / Modal Dialog",
+      "scope": "local",
+      "shard": "shards/auth-modal-dialog.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-9s7XoaOm0DDQWpTCJh73sWWBFG7fH4XrGsfva2PcYRg",
+      "name": "Auth / OTP Digit Box",
+      "scope": "local",
+      "shard": "shards/auth-otp-digit-box.json"
+    },
+    {
+      "category": "Auth",
+      "hash": "sha256-9kaD8tBUMdBvZ1qVK0S0-UsPN6BELx_bvt4C0ChihQk",
+      "name": "Auth / OTP Input Group",
+      "scope": "local",
+      "shard": "shards/auth-otp-input-group.json"
+    },
+    {
       "category": "COMPONENT",
       "hash": "sha256-pyh10aefTpYiTRs7WwVAaoggw73yzKK9xvGyzMeKOkY",
       "name": "Back",
@@ -30,17 +93,24 @@
     },
     {
       "category": "Brand 3.0",
-      "hash": "sha256-dHSrt_58yP5hnbFCfpXpXVPU-D4WqWkmd_kOhLVWOPM",
+      "hash": "sha256-wCC-FXad5I0dHULpDrbc-vZJGolBQpOiEuWEqw5FkSo",
       "name": "Brand 3.0 / Button",
       "scope": "local",
       "shard": "shards/brand-3-0-button.json"
     },
     {
       "category": "Brand 3.0",
-      "hash": "sha256-zqwDStvHDCW5WHv7V-usYBHfqjdD6ltfUk9DDrzrN3U",
+      "hash": "sha256-_g7q_pzX2ELGbxf3hgtHjVbN638_J_a571Rnvh_DM5M",
       "name": "Brand 3.0 / Consent Checkbox",
       "scope": "local",
       "shard": "shards/brand-3-0-consent-checkbox.json"
+    },
+    {
+      "category": "Brand 3.0",
+      "hash": "sha256-9NEqbJFINz-4GPOo-NlVN8mVuuxUPY5ZPbPYoGzZ7Ws",
+      "name": "Brand 3.0 / Text Field",
+      "scope": "local",
+      "shard": "shards/brand-3-0-text-field.json"
     },
     {
       "category": "Brand",
@@ -100,7 +170,7 @@
     },
     {
       "category": "Compliance",
-      "hash": "sha256-W9Sp86t0GyeMCSL8w8h6TOnSw7FQW7nUvyXplrr4yCc",
+      "hash": "sha256-pJilY-qDLNZWHSpcF2xVd2o9ncsVUz5JrpLnRCjQMAQ",
       "name": "Compliance/Sensitive Data Banner",
       "scope": "local",
       "shard": "shards/compliance-sensitive-data-banner.json"
@@ -307,6 +377,20 @@
       "name": "Switch",
       "scope": "local",
       "shard": "shards/switch.json"
+    },
+    {
+      "category": "System",
+      "hash": "sha256-3vl1Lh0xCvZLWiuiQOyhl_u1Ji61SRmj1_-d70JY7Rs",
+      "name": "System / Home Indicator iOS",
+      "scope": "local",
+      "shard": "shards/system-home-indicator-ios.json"
+    },
+    {
+      "category": "System",
+      "hash": "sha256-6Pqkna-bxklSJt0BcLIJ2nQ5jUl-m6zhaqop1qREptQ",
+      "name": "System / iOS Numeric Keyboard",
+      "scope": "local",
+      "shard": "shards/system-ios-numeric-keyboard.json"
     },
     {
       "category": "System",

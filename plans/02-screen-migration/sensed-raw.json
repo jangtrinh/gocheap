@@ -1,6 +1,6 @@
 {
   "result": {
-    "frameCount": 111,
+    "frameCount": 124,
     "frames": [
       {
         "id": "488:24398",
@@ -2280,8 +2280,8 @@
         "unresolvedInstances": 0
       },
       {
-        "id": "2:18594",
-        "name": "On boarding",
+        "id": "7002:31493",
+        "name": "01.1 Quyền vị trí · Default",
         "page": {
           "id": "0:1",
           "name": "Design"
@@ -2289,11 +2289,391 @@
         "section": "Đăng nhập",
         "instances": [
           {
-            "component": "2:19",
+            "component": "5009:16634",
             "count": 1
           },
           {
-            "component": "2:32",
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28049",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "5009:16656",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 2
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:31790",
+        "name": "01.2 Quyền vị trí · Denied (Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28049",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "5009:16656",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 4
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          },
+          {
+            "component": "7002:28849",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:31817",
+        "name": "02.1 Quyền thông báo · Default",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28049",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:25448",
+            "count": 2
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32054",
+        "name": "02.2 Quyền thông báo · Denied Notice (Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28259",
+            "count": 1
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 2
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32268",
+        "name": "03.1 Đăng nhập · Empty (Default)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "5009:16714",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32316",
+        "name": "03.2 Đăng nhập · Typing + Consent Checked",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27952",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32405",
+        "name": "03.3 Đăng nhập · Invalid Phone (Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "5009:16714",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32455",
+        "name": "03.4 Đăng nhập · Unchecked Consent Attempt (BCA Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "5009:16714",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32504",
+        "name": "03.5 Đăng nhập · Sending OTP Loading (Async Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "5009:16714",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:32554",
+        "name": "03.6 Đăng nhập · Rate-Limit / Network Error (Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28038",
+            "count": 1
+          },
+          {
+            "component": "7002:28259",
             "count": 1
           },
           {
@@ -2301,15 +2681,27 @@
             "count": 2
           },
           {
-            "component": "2:276",
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "7002:25463",
+            "count": 1
+          },
+          {
+            "component": "7002:25448",
+            "count": 2
+          },
+          {
+            "component": "7002:27857",
             "count": 1
           }
         ],
         "unresolvedInstances": 0
       },
       {
-        "id": "2:18887",
-        "name": "On boarding",
+        "id": "7002:32894",
+        "name": "04.1 Nhập mã OTP · Typing & Countdown",
         "page": {
           "id": "0:1",
           "name": "Design"
@@ -2317,11 +2709,15 @@
         "section": "Đăng nhập",
         "instances": [
           {
-            "component": "2:19",
+            "component": "5009:16634",
             "count": 1
           },
           {
-            "component": "2:32",
+            "component": "7002:28039",
+            "count": 1
+          },
+          {
+            "component": "31:17801",
             "count": 1
           },
           {
@@ -2329,15 +2725,27 @@
             "count": 2
           },
           {
-            "component": "2:276",
-            "count": 2
+            "component": "7002:28162",
+            "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:27952",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
           }
         ],
         "unresolvedInstances": 0
       },
       {
-        "id": "2:19026",
-        "name": "Đăng nhập",
+        "id": "7002:32981",
+        "name": "04.2 Nhập mã OTP · SMS AutoFill",
         "page": {
           "id": "0:1",
           "name": "Design"
@@ -2345,191 +2753,387 @@
         "section": "Đăng nhập",
         "instances": [
           {
-            "component": "2:19",
+            "component": "5009:16634",
             "count": 1
           },
           {
-            "component": "2:32",
+            "component": "7002:28039",
             "count": 1
           },
           {
-            "component": "2:1426",
+            "component": "31:17801",
             "count": 1
           },
           {
-            "component": "2:38",
-            "count": 1
-          },
-          {
-            "component": "2:30964",
+            "component": "8:14053",
             "count": 2
           },
           {
-            "component": "2:209",
+            "component": "7002:28162",
             "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:27952",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33071",
+        "name": "04.3 Nhập mã OTP · Verifying Loading (Async Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28039",
+            "count": 1
+          },
+          {
+            "component": "31:17801",
+            "count": 1
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:28162",
+            "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33118",
+        "name": "04.4 Nhập mã OTP · Wrong Code (Validation Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28039",
+            "count": 1
+          },
+          {
+            "component": "31:17801",
+            "count": 1
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:28162",
+            "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27952",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33207",
+        "name": "04.5 Nhập mã OTP · Expired / Resend (Timeout Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28039",
+            "count": 1
+          },
+          {
+            "component": "31:17801",
+            "count": 1
+          },
+          {
+            "component": "8:14053",
+            "count": 1
+          },
+          {
+            "component": "7002:28162",
+            "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:25448",
+            "count": 2
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33255",
+        "name": "04.6 Nhập mã OTP · Locked Out 5x (Security Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28039",
+            "count": 1
+          },
+          {
+            "component": "31:17801",
+            "count": 1
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:28162",
+            "count": 1
+          },
+          {
+            "component": "7002:28071",
+            "count": 6
+          },
+          {
+            "component": "7002:25448",
+            "count": 3
+          },
+          {
+            "component": "7002:27952",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          },
+          {
+            "component": "7002:28849",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33280",
+        "name": "05.1 Hoàn tất hồ sơ · Empty (Default)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "7002:28211",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33468",
+        "name": "05.2 Hoàn tất hồ sơ · Filled (Happy Path)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "7002:28211",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33656",
+        "name": "05.3 Hoàn tất hồ sơ · Validation Errors (Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "7002:28211",
+            "count": 2
+          },
+          {
+            "component": "8:14053",
+            "count": 2
+          },
+          {
+            "component": "7002:25448",
+            "count": 1
+          },
+          {
+            "component": "7002:27857",
+            "count": 1
+          }
+        ],
+        "unresolvedInstances": 0
+      },
+      {
+        "id": "7002:33847",
+        "name": "05.4 Hoàn tất hồ sơ · Long Name & Saving (Async + Overflow Edge Case)",
+        "page": {
+          "id": "0:1",
+          "name": "Design"
+        },
+        "section": "Đăng nhập",
+        "instances": [
+          {
+            "component": "5009:16634",
+            "count": 1
+          },
+          {
+            "component": "7002:28818",
+            "count": 1
+          },
+          {
+            "component": "7002:28026",
+            "count": 2
+          },
+          {
+            "component": "7002:28211",
+            "count": 2
           },
           {
             "component": "8:14053",
             "count": 3
           },
           {
-            "component": "2:276",
+            "component": "7002:28259",
             "count": 1
           },
           {
-            "component": "2:426",
-            "count": 1
-          }
-        ],
-        "unresolvedInstances": 0
-      },
-      {
-        "id": "2:19040",
-        "name": "OTP",
-        "page": {
-          "id": "0:1",
-          "name": "Design"
-        },
-        "section": "Đăng nhập",
-        "instances": [
-          {
-            "component": "2:19",
+            "component": "7002:25448",
             "count": 1
           },
           {
-            "component": "2:32",
-            "count": 1
-          },
-          {
-            "component": "31:17801",
-            "count": 1
-          },
-          {
-            "component": "8:14053",
-            "count": 1
-          },
-          {
-            "component": "2:1433",
-            "count": 6
-          },
-          {
-            "component": "2:1467",
-            "count": 6
-          },
-          {
-            "component": "2:426",
-            "count": 1
-          }
-        ],
-        "unresolvedInstances": 0
-      },
-      {
-        "id": "2:19062",
-        "name": "OTP",
-        "page": {
-          "id": "0:1",
-          "name": "Design"
-        },
-        "section": "Đăng nhập",
-        "instances": [
-          {
-            "component": "2:19",
-            "count": 1
-          },
-          {
-            "component": "2:32",
-            "count": 1
-          },
-          {
-            "component": "31:17801",
-            "count": 1
-          },
-          {
-            "component": "8:14053",
-            "count": 1
-          },
-          {
-            "component": "2:1433",
-            "count": 10
-          },
-          {
-            "component": "2:1467",
-            "count": 10
-          },
-          {
-            "component": "2:426",
-            "count": 1
-          }
-        ],
-        "unresolvedInstances": 0
-      },
-      {
-        "id": "2:19086",
-        "name": "Welcome",
-        "page": {
-          "id": "0:1",
-          "name": "Design"
-        },
-        "section": "Đăng nhập",
-        "instances": [
-          {
-            "component": "2:19",
-            "count": 1
-          },
-          {
-            "component": "2:32",
-            "count": 1
-          },
-          {
-            "component": "2:30964",
-            "count": 2
-          },
-          {
-            "component": "2:209",
-            "count": 2
-          },
-          {
-            "component": "8:14053",
-            "count": 4
-          },
-          {
-            "component": "2:276",
-            "count": 1
-          }
-        ],
-        "unresolvedInstances": 0
-      },
-      {
-        "id": "2:19224",
-        "name": "Welcome",
-        "page": {
-          "id": "0:1",
-          "name": "Design"
-        },
-        "section": "Đăng nhập",
-        "instances": [
-          {
-            "component": "2:19",
-            "count": 1
-          },
-          {
-            "component": "2:32",
-            "count": 1
-          },
-          {
-            "component": "2:30964",
-            "count": 2
-          },
-          {
-            "component": "2:209",
-            "count": 2
-          },
-          {
-            "component": "8:14053",
-            "count": 4
-          },
-          {
-            "component": "2:276",
+            "component": "7002:27857",
             "count": 1
           }
         ],
@@ -4815,9 +5419,10 @@
         "unresolvedInstances": 0
       }
     ],
-    "masterCount": 50,
+    "masterCount": 62,
     "masterBindings": {
       "7002:25448": [
+        "color.foreground-strong",
         "color.input",
         "color.muted-foreground",
         "color.primary",
@@ -4825,12 +5430,15 @@
         "color.secondary",
         "color.secondary-foreground",
         "color.service-airport",
-        "radius.md"
+        "radius.md",
+        "radius.pill"
       ],
       "7002:25463": [
         "color.background",
         "color.border",
         "color.border-strong",
+        "color.destructive",
+        "color.destructive-surface",
         "color.foreground",
         "color.input",
         "color.muted-foreground",
@@ -4838,6 +5446,31 @@
         "color.service-airport",
         "radius.md",
         "radius.sm"
+      ],
+      "7002:27952": [
+        "color.background-subtle",
+        "color.border",
+        "color.card",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.service-airport",
+        "radius.md",
+        "radius.pill",
+        "radius.sm"
+      ],
+      "7002:28026": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-strong",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.service-airport",
+        "radius.md"
       ],
       "8:14053": [],
       "37:23758": [
@@ -4998,6 +5631,97 @@
         "color.primary",
         "radius.sm"
       ],
+      "7002:28038": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.foreground-strong",
+        "color.secondary",
+        "color.service-airport",
+        "radius.md",
+        "radius.pill"
+      ],
+      "7002:28071": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "7002:28162": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.secondary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "7002:28211": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.primary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "7002:28259": [
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground",
+        "color.info",
+        "color.info-surface",
+        "color.service-airport",
+        "color.success",
+        "color.success-surface",
+        "color.warning",
+        "color.warning-surface",
+        "radius.md"
+      ],
+      "7002:28818": [
+        "color.background",
+        "color.input",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "7002:28849": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.info",
+        "color.info-surface",
+        "color.input",
+        "color.muted-foreground",
+        "color.primary",
+        "color.primary-foreground",
+        "color.secondary",
+        "color.secondary-foreground",
+        "color.service-airport",
+        "color.warning",
+        "color.warning-surface",
+        "radius.lg",
+        "radius.md",
+        "radius.pill"
+      ],
       "42:45523": [],
       "5009:16607": [],
       "5009:16634": [],
@@ -5015,7 +5739,6 @@
         "radius.lg"
       ],
       "5009:16656": [
-        "color.background",
         "color.secondary",
         "color.surface-indigo-tint",
         "radius.lg"
@@ -5037,6 +5760,10 @@
       ],
       "5009:16714": [
         "color.background-subtle"
+      ],
+      "7002:27857": [
+        "color.foreground-strong",
+        "radius.pill"
       ],
       "31:17801": [
         "color.primary"
@@ -5086,11 +5813,20 @@
         "color.primary",
         "radius.md"
       ],
+      "7002:28039": [
+        "color.foreground-strong",
+        "color.primary"
+      ],
+      "7002:28049": [
+        "color.foreground",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
       "536:2606": []
     }
   },
   "console": [],
-  "ms": 295,
+  "ms": 363,
   "executed": true,
   "mode": "statement",
   "fileContext": {

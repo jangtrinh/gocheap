@@ -1,0 +1,11 @@
+{
+  "category": "System",
+  "description": "Figma COMPONENT",
+  "markup": "",
+  "name": "System / Home Indicator iOS",
+  "scope": "local",
+  "tokensUsed": [
+    "color.foreground-strong",
+    "radius.pill"
+  ]
+}

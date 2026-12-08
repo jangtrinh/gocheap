@@ -1,6 +1,6 @@
 {
   "category": "Brand 3.0",
-  "description": "Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)",
+  "description": "Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled,Error)",
   "markup": "",
   "name": "Brand 3.0 / Consent Checkbox",
   "scope": "local",
@@ -8,6 +8,8 @@
     "color.background",
     "color.border",
     "color.border-strong",
+    "color.destructive",
+    "color.destructive-surface",
     "color.foreground",
     "color.input",
     "color.muted-foreground",
@@ -20,6 +22,7 @@
     "Checked=False",
     "Checked=True",
     "State=Default",
-    "State=Disabled"
+    "State=Disabled",
+    "State=Error"
   ]
 }

@@ -122,11 +122,13 @@
       "variantAxes": {
         "Tone": [
           "Primary",
-          "Secondary"
+          "Secondary",
+          "Ghost"
         ],
         "State": [
           "Default",
-          "Disabled"
+          "Disabled",
+          "Loading"
         ]
       }
     },
@@ -146,6 +148,56 @@
         ],
         "State": [
           "Default",
+          "Disabled",
+          "Error"
+        ]
+      }
+    },
+    {
+      "id": "7002:27857",
+      "key": "e6987c21fc881d881a0fa38d7741235e1aab4ff1",
+      "name": "System / Home Indicator iOS",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "7002:27952",
+      "key": "b99fa2cc9da6f4bd088b60babfd05bb7c6723632",
+      "name": "System / iOS Numeric Keyboard",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Autofill": [
+          "None",
+          "Code"
+        ]
+      }
+    },
+    {
+      "id": "7002:28026",
+      "key": "c64cc23ebc722d58ae9e5eea9ead6a4843c80bfa",
+      "name": "Brand 3.0 / Text Field",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Kind": [
+          "Input",
+          "Select"
+        ],
+        "State": [
+          "Default",
+          "Focused",
+          "Filled",
+          "Error",
           "Disabled"
         ]
       }
@@ -767,6 +819,154 @@
           "Default",
           "Choose",
           "Icon"
+        ]
+      }
+    },
+    {
+      "id": "7002:28038",
+      "key": "97d109470e62fb8f5ab18ca759f74ee5a270fb13",
+      "name": "Auth / Language Switcher",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Locale": [
+          "VN",
+          "EN"
+        ]
+      }
+    },
+    {
+      "id": "7002:28039",
+      "key": "68692849d37db61da710defb81c595cdf5725870",
+      "name": "Auth / Back Bar",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "7002:28049",
+      "key": "bb61b69320957beebf3bf2f27509ddd2470a9efb",
+      "name": "Auth / Benefit Row",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "7002:28071",
+      "key": "ed1681e5f1ff51c09295bc30873b0f40c842cf18",
+      "name": "Auth / OTP Digit Box",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "State": [
+          "Empty",
+          "Active",
+          "Filled",
+          "Error",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "id": "7002:28162",
+      "key": "3b27ac7d0e763eeb10f45bc223c086bd35121bd8",
+      "name": "Auth / OTP Input Group",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "State": [
+          "Empty",
+          "Typing",
+          "Filled",
+          "Error",
+          "Expired",
+          "Verifying"
+        ]
+      }
+    },
+    {
+      "id": "7002:28211",
+      "key": "ad794dc7208a2b61ed818bfd65f6260d02d8b810",
+      "name": "Auth / Gender Option",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Gender": [
+          "Male",
+          "Female"
+        ],
+        "State": [
+          "Default",
+          "Selected",
+          "Error"
+        ]
+      }
+    },
+    {
+      "id": "7002:28259",
+      "key": "15da702d39b84c8b1284338264a8bfc2d6c797e1",
+      "name": "Auth / Feedback Banner",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Tone": [
+          "Error",
+          "Warning",
+          "Info",
+          "Success"
+        ]
+      }
+    },
+    {
+      "id": "7002:28818",
+      "key": "7defc3350cc10f39420af4afe78f0d905724bd23",
+      "name": "Auth / Illustration",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Topic": [
+          "Location",
+          "Notification",
+          "Welcome"
+        ]
+      }
+    },
+    {
+      "id": "7002:28849",
+      "key": "77a932b0b7bb6c1be804c280671b74566711df3f",
+      "name": "Auth / Modal Dialog",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Tone": [
+          "Warning",
+          "Destructive",
+          "Info"
         ]
       }
     },
@@ -1878,7 +2078,7 @@
     }
   ],
   "counts": {
-    "components": 50,
+    "components": 62,
     "tokens": 82,
     "styles": 46
   }

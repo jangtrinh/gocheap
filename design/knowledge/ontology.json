@@ -34,6 +34,129 @@
       "scope": "local"
     },
     {
+      "id": "component:Auth / Back Bar",
+      "kind": "component",
+      "name": "Auth / Back Bar",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Auth / Benefit Row",
+      "kind": "component",
+      "name": "Auth / Benefit Row",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Auth / Feedback Banner",
+      "kind": "component",
+      "name": "Auth / Feedback Banner",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Tone=Error",
+        "Tone=Info",
+        "Tone=Success",
+        "Tone=Warning"
+      ]
+    },
+    {
+      "id": "component:Auth / Gender Option",
+      "kind": "component",
+      "name": "Auth / Gender Option",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Gender=Female",
+        "Gender=Male",
+        "State=Default",
+        "State=Error",
+        "State=Selected"
+      ]
+    },
+    {
+      "id": "component:Auth / Illustration",
+      "kind": "component",
+      "name": "Auth / Illustration",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Topic=Location",
+        "Topic=Notification",
+        "Topic=Welcome"
+      ]
+    },
+    {
+      "id": "component:Auth / Language Switcher",
+      "kind": "component",
+      "name": "Auth / Language Switcher",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Locale=EN",
+        "Locale=VN"
+      ]
+    },
+    {
+      "id": "component:Auth / Modal Dialog",
+      "kind": "component",
+      "name": "Auth / Modal Dialog",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Tone=Destructive",
+        "Tone=Info",
+        "Tone=Warning"
+      ]
+    },
+    {
+      "id": "component:Auth / OTP Digit Box",
+      "kind": "component",
+      "name": "Auth / OTP Digit Box",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "State=Active",
+        "State=Disabled",
+        "State=Empty",
+        "State=Error",
+        "State=Filled"
+      ]
+    },
+    {
+      "id": "component:Auth / OTP Input Group",
+      "kind": "component",
+      "name": "Auth / OTP Input Group",
+      "area": "page:Design System",
+      "category": "Auth",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "State=Empty",
+        "State=Error",
+        "State=Expired",
+        "State=Filled",
+        "State=Typing",
+        "State=Verifying"
+      ]
+    },
+    {
       "id": "component:Back",
       "kind": "component",
       "name": "Back",
@@ -62,6 +185,8 @@
       "variants": [
         "State=Default",
         "State=Disabled",
+        "State=Loading",
+        "Tone=Ghost",
         "Tone=Primary",
         "Tone=Secondary"
       ]
@@ -78,7 +203,26 @@
         "Checked=False",
         "Checked=True",
         "State=Default",
-        "State=Disabled"
+        "State=Disabled",
+        "State=Error"
+      ]
+    },
+    {
+      "id": "component:Brand 3.0 / Text Field",
+      "kind": "component",
+      "name": "Brand 3.0 / Text Field",
+      "area": "page:Design System",
+      "category": "Brand 3.0",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Kind=Input",
+        "Kind=Select",
+        "State=Default",
+        "State=Disabled",
+        "State=Error",
+        "State=Filled",
+        "State=Focused"
       ]
     },
     {
@@ -613,6 +757,28 @@
       "variants": [
         "Property 1=Off",
         "Property 1=On"
+      ]
+    },
+    {
+      "id": "component:System / Home Indicator iOS",
+      "kind": "component",
+      "name": "System / Home Indicator iOS",
+      "area": "page:Design System",
+      "category": "System",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:System / iOS Numeric Keyboard",
+      "kind": "component",
+      "name": "System / iOS Numeric Keyboard",
+      "area": "page:Design System",
+      "category": "System",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Autofill=Code",
+        "Autofill=None"
       ]
     },
     {
@@ -1432,104 +1598,6 @@
       },
       "page": "Design",
       "section": "Xe sân bay"
-    },
-    {
-      "id": "screen:2:18594",
-      "kind": "screen",
-      "name": "On boarding",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "On boarding",
-        "page": "Design",
-        "purpose": "Màn hình giới thiệu tổng quan 3 dịch vụ chính thức khi mở ứng dụng lần đầu."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:18887",
-      "kind": "screen",
-      "name": "On boarding",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "On boarding",
-        "page": "Design",
-        "purpose": "Màn hình giới thiệu tính năng và cam kết an toàn dịch vụ GOCheap bước tiếp theo."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:19026",
-      "kind": "screen",
-      "name": "Đăng nhập",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "Đăng nhập",
-        "page": "Design",
-        "purpose": "Màn hình nhập số điện thoại đăng nhập kèm chọn ngôn ngữ và đồng ý BCA PDPL."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:19040",
-      "kind": "screen",
-      "name": "OTP",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "OTP",
-        "page": "Design",
-        "purpose": "Màn hình nhập mã xác thực OTP gửi về số điện thoại đăng ký."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:19062",
-      "kind": "screen",
-      "name": "OTP",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "OTP",
-        "page": "Design",
-        "purpose": "Màn hình nhập mã xác thực OTP đã điền đủ ký tự để kích hoạt đăng nhập."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:19086",
-      "kind": "screen",
-      "name": "Welcome",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "Welcome",
-        "page": "Design",
-        "purpose": "Màn hình chào mừng sau xác thực OTP để hoàn thiện hồ sơ người dùng mới."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
-    },
-    {
-      "id": "screen:2:19224",
-      "kind": "screen",
-      "name": "Welcome",
-      "door": "figma",
-      "meta": {
-        "kind": "screen",
-        "name": "Welcome",
-        "page": "Design",
-        "purpose": "Màn hình hoàn tất cập nhật họ tên và thông tin chào mừng tài khoản mới."
-      },
-      "page": "Design",
-      "section": "Đăng nhập"
     },
     {
       "id": "screen:2:19363",
@@ -2620,6 +2688,286 @@
       },
       "page": "Design",
       "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:7002:31493",
+      "kind": "screen",
+      "name": "01.1 Quyền vị trí · Default",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "01.1 Quyền vị trí · Default",
+        "page": "Design",
+        "purpose": "Hỏi quyền truy cập vị trí lần đầu kèm banner dữ liệu GPS thô xóa sau 90 ngày (Luật BVDLCN 91/2025)."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:31790",
+      "kind": "screen",
+      "name": "01.2 Quyền vị trí · Denied (Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "01.2 Quyền vị trí · Denied (Edge Case)",
+        "page": "Design",
+        "purpose": "Hộp thoại hướng dẫn mở Cài đặt hoặc nhập địa chỉ thủ công khi người dùng từ chối quyền vị trí."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:31817",
+      "kind": "screen",
+      "name": "02.1 Quyền thông báo · Default",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "02.1 Quyền thông báo · Default",
+        "page": "Design",
+        "purpose": "Xin quyền gửi thông báo theo dõi trạng thái tài xế và ưu đãi chính thức của GOCheap."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32054",
+      "kind": "screen",
+      "name": "02.2 Quyền thông báo · Denied Notice (Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "02.2 Quyền thông báo · Denied Notice (Edge Case)",
+        "page": "Design",
+        "purpose": "Thông báo trạng thái tắt thông báo kèm banner cho phép tiếp tục đặt chuyến bình thường."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32268",
+      "kind": "screen",
+      "name": "03.1 Đăng nhập · Empty (Default)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.1 Đăng nhập · Empty (Default)",
+        "page": "Design",
+        "purpose": "Màn đăng nhập mặc định với checkbox đồng ý DLCN chưa tích sẵn (Checked=False) và dải pháp nhân BCT."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32316",
+      "kind": "screen",
+      "name": "03.2 Đăng nhập · Typing + Consent Checked",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.2 Đăng nhập · Typing + Consent Checked",
+        "page": "Design",
+        "purpose": "Trạng thái đang nhập số điện thoại hợp lệ kèm bàn phím số iOS và đã tích đồng ý chính sách DLCN."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32405",
+      "kind": "screen",
+      "name": "03.3 Đăng nhập · Invalid Phone (Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.3 Đăng nhập · Invalid Phone (Edge Case)",
+        "page": "Design",
+        "purpose": "Hiển thị lỗi định dạng số điện thoại Việt Nam và khóa nút Đăng nhập."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32455",
+      "kind": "screen",
+      "name": "03.4 Đăng nhập · Unchecked Consent Attempt (BCA Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.4 Đăng nhập · Unchecked Consent Attempt (BCA Edge Case)",
+        "page": "Design",
+        "purpose": "Cảnh báo lỗi bắt buộc phải đồng ý Chính sách bảo vệ DLCN (BCA PDPL) trước khi gửi OTP."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32504",
+      "kind": "screen",
+      "name": "03.5 Đăng nhập · Sending OTP Loading (Async Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.5 Đăng nhập · Sending OTP Loading (Async Edge Case)",
+        "page": "Design",
+        "purpose": "Trạng thái đang gọi API gửi mã OTP với toàn bộ trường nhập liệu tạm khóa."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32554",
+      "kind": "screen",
+      "name": "03.6 Đăng nhập · Rate-Limit / Network Error (Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "03.6 Đăng nhập · Rate-Limit / Network Error (Edge Case)",
+        "page": "Design",
+        "purpose": "Banner lỗi gửi OTP quá giới hạn kèm nút Thử lại và gọi hỗ trợ 024 7300 0636."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32894",
+      "kind": "screen",
+      "name": "04.1 Nhập mã OTP · Typing & Countdown",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.1 Nhập mã OTP · Typing & Countdown",
+        "page": "Design",
+        "purpose": "Màn nhập mã OTP 6 số gửi tới số điện thoại che giữa 09xx xxx 141 kèm đồng hồ đếm ngược."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:32981",
+      "kind": "screen",
+      "name": "04.2 Nhập mã OTP · SMS AutoFill",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.2 Nhập mã OTP · SMS AutoFill",
+        "page": "Design",
+        "purpose": "Gợi ý điền nhanh mã OTP 6 số từ Tin nhắn trên bàn phím iOS Numeric Keyboard."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33071",
+      "kind": "screen",
+      "name": "04.3 Nhập mã OTP · Verifying Loading (Async Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.3 Nhập mã OTP · Verifying Loading (Async Edge Case)",
+        "page": "Design",
+        "purpose": "Trạng thái đang xác thực mã OTP trên máy chủ và khóa thao tác nhập liệu."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33118",
+      "kind": "screen",
+      "name": "04.4 Nhập mã OTP · Wrong Code (Validation Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.4 Nhập mã OTP · Wrong Code (Validation Edge Case)",
+        "page": "Design",
+        "purpose": "Báo lỗi nhập sai mã OTP và số lượt thử còn lại trước khi tạm khóa."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33207",
+      "kind": "screen",
+      "name": "04.5 Nhập mã OTP · Expired / Resend (Timeout Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.5 Nhập mã OTP · Expired / Resend (Timeout Edge Case)",
+        "page": "Design",
+        "purpose": "Trạng thái mã OTP hết hiệu lực sau 120 giây kèm lựa chọn Gửi lại mã OTP hoặc Đổi số điện thoại."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33255",
+      "kind": "screen",
+      "name": "04.6 Nhập mã OTP · Locked Out 5x (Security Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "04.6 Nhập mã OTP · Locked Out 5x (Security Edge Case)",
+        "page": "Design",
+        "purpose": "Hộp thoại khóa bảo mật 15 phút sau 5 lần nhập sai OTP liên tiếp kèm nút gọi tổng đài 024 7300 0636."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33280",
+      "kind": "screen",
+      "name": "05.1 Hoàn tất hồ sơ · Empty (Default)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "05.1 Hoàn tất hồ sơ · Empty (Default)",
+        "page": "Design",
+        "purpose": "Màn chào mừng hoàn tất hồ sơ người dùng mới với tùy chọn giới tính Nam/Nữ tách biệt."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33468",
+      "kind": "screen",
+      "name": "05.2 Hoàn tất hồ sơ · Filled (Happy Path)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "05.2 Hoàn tất hồ sơ · Filled (Happy Path)",
+        "page": "Design",
+        "purpose": "Hồ sơ người dùng mới đã điền đầy đủ họ tên, email và giới tính sẵn sàng hoàn tất."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33656",
+      "kind": "screen",
+      "name": "05.3 Hoàn tất hồ sơ · Validation Errors (Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "05.3 Hoàn tất hồ sơ · Validation Errors (Edge Case)",
+        "page": "Design",
+        "purpose": "Hiển thị đồng thời lỗi nhập họ tên, định dạng email và yêu cầu chọn giới tính."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:7002:33847",
+      "kind": "screen",
+      "name": "05.4 Hoàn tất hồ sơ · Long Name & Saving (Async + Overflow Edge Case)",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "05.4 Hoàn tất hồ sơ · Long Name & Saving (Async + Overflow Edge Case)",
+        "page": "Design",
+        "purpose": "Kiểm tra tràn chữ với họ tên dài tiếng Việt có dấu kèm banner bảo vệ dữ liệu và trạng thái Đang lưu hồ sơ."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
     },
     {
       "id": "screen:733:22572",
@@ -3948,41 +4296,6 @@
     },
     {
       "kind": "belongs-to",
-      "from": "screen:2:18594",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:18887",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:19026",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:19040",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:19062",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:19086",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
-      "from": "screen:2:19224",
-      "to": "feature:customer/Đăng nhập"
-    },
-    {
-      "kind": "belongs-to",
       "from": "screen:2:19363",
       "to": "feature:customer/Trang chủ"
     },
@@ -4373,6 +4686,106 @@
     },
     {
       "kind": "belongs-to",
+      "from": "screen:7002:31493",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:31790",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:31817",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32054",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32268",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32316",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32405",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32455",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32504",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32554",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32894",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:32981",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33071",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33118",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33207",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33255",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33280",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33468",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33656",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:7002:33847",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
       "from": "screen:733:22572",
       "to": "feature:customer/Trang chủ"
     },
@@ -4543,6 +4956,416 @@
     },
     {
       "kind": "consumes-token",
+      "from": "component:Auth / Back Bar",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Back Bar",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Benefit Row",
+      "to": "token:color.foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Benefit Row",
+      "to": "token:color.surface-gold-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Benefit Row",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.info"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.info-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.success"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.success-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.warning"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:color.warning-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Feedback Banner",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:color.surface-gold-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Gender Option",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Illustration",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Illustration",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Illustration",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Illustration",
+      "to": "token:color.surface-gold-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Illustration",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Language Switcher",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.info"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.info-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.secondary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.warning"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:color.warning-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / Modal Dialog",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:color.surface-gold-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Digit Box",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:color.surface-gold-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Auth / OTP Input Group",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
       "from": "component:Back",
       "to": "token:color.primary"
     },
@@ -4555,6 +5378,11 @@
       "kind": "consumes-token",
       "from": "component:Bottom navigation",
       "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.foreground-strong"
     },
     {
       "kind": "consumes-token",
@@ -4598,6 +5426,11 @@
     },
     {
       "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
       "from": "component:Brand 3.0 / Consent Checkbox",
       "to": "token:color.background"
     },
@@ -4610,6 +5443,16 @@
       "kind": "consumes-token",
       "from": "component:Brand 3.0 / Consent Checkbox",
       "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.destructive-surface"
     },
     {
       "kind": "consumes-token",
@@ -4645,6 +5488,66 @@
       "kind": "consumes-token",
       "from": "component:Brand 3.0 / Consent Checkbox",
       "to": "token:radius.sm"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.destructive-surface"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Text Field",
+      "to": "token:radius.md"
     },
     {
       "kind": "consumes-token",
@@ -4750,11 +5653,6 @@
       "kind": "consumes-token",
       "from": "component:Compliance/Legal Entity Strip",
       "to": "token:color.background-subtle"
-    },
-    {
-      "kind": "consumes-token",
-      "from": "component:Compliance/Sensitive Data Banner",
-      "to": "token:color.background"
     },
     {
       "kind": "consumes-token",
@@ -5295,6 +6193,61 @@
       "kind": "consumes-token",
       "from": "component:Switch",
       "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / Home Indicator iOS",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / Home Indicator iOS",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.card"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:System / iOS Numeric Keyboard",
+      "to": "token:radius.sm"
     },
     {
       "kind": "consumes-token",
@@ -6310,66 +7263,6 @@
       "kind": "uses-component",
       "from": "screen:2:18098",
       "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:18594",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:18887",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19026",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19026",
-      "to": "component:Text Fields"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19040",
-      "to": "component:Back"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19040",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19062",
-      "to": "component:Back"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19062",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19086",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19086",
-      "to": "component:Text Fields"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19224",
-      "to": "component:Icons"
-    },
-    {
-      "kind": "uses-component",
-      "from": "screen:2:19224",
-      "to": "component:Text Fields"
     },
     {
       "kind": "uses-component",
@@ -7593,6 +8486,781 @@
     },
     {
       "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:Auth / Benefit Row"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:Compliance/Sensitive Data Banner"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31493",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Auth / Benefit Row"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Auth / Modal Dialog"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Compliance/Sensitive Data Banner"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31790",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:Auth / Benefit Row"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:31817",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:Auth / Feedback Banner"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32054",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32268",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:System / iOS Numeric Keyboard"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32316",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32405",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32455",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32504",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Auth / Feedback Banner"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Auth / Language Switcher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32554",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:System / iOS Numeric Keyboard"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32894",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:System / iOS Numeric Keyboard"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:32981",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33071",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:System / iOS Numeric Keyboard"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33118",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33207",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Auth / Back Bar"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Auth / Modal Dialog"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Auth / OTP Digit Box"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Auth / OTP Input Group"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:System / iOS Numeric Keyboard"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33255",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:Auth / Gender Option"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33280",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:Auth / Gender Option"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33468",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:Auth / Gender Option"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33656",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Auth / Feedback Banner"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Auth / Gender Option"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Auth / Illustration"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Brand 3.0 / Text Field"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:System / Home Indicator iOS"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:7002:33847",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "uses-component",
       "from": "screen:733:22572",
       "to": "component:Icons"
     },
@@ -7788,20 +9456,20 @@
     {
       "kind": "component",
       "status": "read",
-      "nodes": 48,
-      "note": "48 from the sealed component registry"
+      "nodes": 60,
+      "note": "60 from the sealed component registry"
     },
     {
       "kind": "screen",
       "status": "read",
-      "nodes": 111,
-      "note": "Figma: 111 frame(s) on the pages kept as screen pages; code: no app root found; the code door is not read",
+      "nodes": 124,
+      "note": "Figma: 124 frame(s) on the pages kept as screen pages; code: no app root found; the code door is not read",
       "doors": [
         {
           "door": "figma",
           "status": "read",
-          "nodes": 111,
-          "note": "111 frame(s) on the pages kept as screen pages"
+          "nodes": 124,
+          "note": "124 frame(s) on the pages kept as screen pages"
         },
         {
           "door": "code",
@@ -7853,21 +9521,21 @@
       "kind": "app",
       "status": "read",
       "nodes": 2,
-      "note": "2 app(s) from design/knowledge/screens.meta.json (111 screen entries, 0 unassigned)",
-      "seen": 111
+      "note": "2 app(s) from design/knowledge/screens.meta.json (124 screen entries, 0 unassigned)",
+      "seen": 124
     },
     {
       "kind": "feature",
       "status": "read",
       "nodes": 15,
-      "note": "15 feature(s) from design/knowledge/screens.meta.json (111 screen entries, 0 unassigned)",
-      "seen": 111
+      "note": "15 feature(s) from design/knowledge/screens.meta.json (124 screen entries, 0 unassigned)",
+      "seen": 124
     }
   ],
   "linkReports": [
     {
       "link": "belongs-to",
-      "written": 128,
+      "written": 141,
       "unresolved": 0,
       "notSensed": 0,
       "details": []
@@ -7891,7 +9559,7 @@
     },
     {
       "link": "consumes-token",
-      "written": 175,
+      "written": 283,
       "unresolved": 0,
       "notSensed": 0,
       "details": []
@@ -7919,7 +9587,7 @@
     },
     {
       "link": "uses-component",
-      "written": 346,
+      "written": 489,
       "unresolved": 0,
       "notSensed": 0,
       "details": []
@@ -7940,7 +9608,7 @@
     },
     {
       "kind": "token",
-      "count": 78
+      "count": 74
     }
   ]
 }

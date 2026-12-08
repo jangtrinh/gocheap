@@ -30,6 +30,211 @@
       ]
     },
     {
+      "category": "Auth",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Auth / Back Bar",
+      "scope": "local",
+      "tokensUsed": [
+        "color.foreground-strong",
+        "color.primary"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Auth / Benefit Row",
+      "scope": "local",
+      "tokensUsed": [
+        "color.foreground",
+        "color.surface-gold-tint",
+        "radius.md"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: Tone(Error,Warning,Info,Success)",
+      "markup": "",
+      "name": "Auth / Feedback Banner",
+      "scope": "local",
+      "tokensUsed": [
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground",
+        "color.info",
+        "color.info-surface",
+        "color.service-airport",
+        "color.success",
+        "color.success-surface",
+        "color.warning",
+        "color.warning-surface",
+        "radius.md"
+      ],
+      "variants": [
+        "Tone=Error",
+        "Tone=Info",
+        "Tone=Success",
+        "Tone=Warning"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: Gender(Male,Female), State(Default,Selected,Error)",
+      "markup": "",
+      "name": "Auth / Gender Option",
+      "scope": "local",
+      "tokensUsed": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.primary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "variants": [
+        "Gender=Female",
+        "Gender=Male",
+        "State=Default",
+        "State=Error",
+        "State=Selected"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: Topic(Location,Notification,Welcome)",
+      "markup": "",
+      "name": "Auth / Illustration",
+      "scope": "local",
+      "tokensUsed": [
+        "color.background",
+        "color.input",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "variants": [
+        "Topic=Location",
+        "Topic=Notification",
+        "Topic=Welcome"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: Locale(VN,EN)",
+      "markup": "",
+      "name": "Auth / Language Switcher",
+      "scope": "local",
+      "tokensUsed": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.foreground-strong",
+        "color.secondary",
+        "color.service-airport",
+        "radius.md",
+        "radius.pill"
+      ],
+      "variants": [
+        "Locale=EN",
+        "Locale=VN"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: Tone(Warning,Destructive,Info)",
+      "markup": "",
+      "name": "Auth / Modal Dialog",
+      "scope": "local",
+      "tokensUsed": [
+        "color.border",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.info",
+        "color.info-surface",
+        "color.input",
+        "color.muted-foreground",
+        "color.primary",
+        "color.primary-foreground",
+        "color.secondary",
+        "color.secondary-foreground",
+        "color.service-airport",
+        "color.warning",
+        "color.warning-surface",
+        "radius.lg",
+        "radius.md",
+        "radius.pill"
+      ],
+      "variants": [
+        "Tone=Destructive",
+        "Tone=Info",
+        "Tone=Warning"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: State(Empty,Active,Filled,Error,Disabled)",
+      "markup": "",
+      "name": "Auth / OTP Digit Box",
+      "scope": "local",
+      "tokensUsed": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "variants": [
+        "State=Active",
+        "State=Disabled",
+        "State=Empty",
+        "State=Error",
+        "State=Filled"
+      ]
+    },
+    {
+      "category": "Auth",
+      "description": "Figma COMPONENT_SET · props: State(Empty,Typing,Filled,Error,Expired,Verifying)",
+      "markup": "",
+      "name": "Auth / OTP Input Group",
+      "scope": "local",
+      "tokensUsed": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.secondary",
+        "color.service-airport",
+        "color.surface-gold-tint",
+        "radius.md"
+      ],
+      "variants": [
+        "State=Empty",
+        "State=Error",
+        "State=Expired",
+        "State=Filled",
+        "State=Typing",
+        "State=Verifying"
+      ]
+    },
+    {
       "category": "COMPONENT",
       "description": "Figma COMPONENT",
       "markup": "",
@@ -52,11 +257,12 @@
     },
     {
       "category": "Brand 3.0",
-      "description": "Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)",
+      "description": "Figma COMPONENT_SET · props: Tone(Primary,Secondary,Ghost), State(Default,Disabled,Loading)",
       "markup": "",
       "name": "Brand 3.0 / Button",
       "scope": "local",
       "tokensUsed": [
+        "color.foreground-strong",
         "color.input",
         "color.muted-foreground",
         "color.primary",
@@ -64,18 +270,21 @@
         "color.secondary",
         "color.secondary-foreground",
         "color.service-airport",
-        "radius.md"
+        "radius.md",
+        "radius.pill"
       ],
       "variants": [
         "State=Default",
         "State=Disabled",
+        "State=Loading",
+        "Tone=Ghost",
         "Tone=Primary",
         "Tone=Secondary"
       ]
     },
     {
       "category": "Brand 3.0",
-      "description": "Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)",
+      "description": "Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled,Error)",
       "markup": "",
       "name": "Brand 3.0 / Consent Checkbox",
       "scope": "local",
@@ -83,6 +292,8 @@
         "color.background",
         "color.border",
         "color.border-strong",
+        "color.destructive",
+        "color.destructive-surface",
         "color.foreground",
         "color.input",
         "color.muted-foreground",
@@ -95,7 +306,38 @@
         "Checked=False",
         "Checked=True",
         "State=Default",
-        "State=Disabled"
+        "State=Disabled",
+        "State=Error"
+      ]
+    },
+    {
+      "category": "Brand 3.0",
+      "description": "Figma COMPONENT_SET · props: Kind(Input,Select), State(Default,Focused,Filled,Error,Disabled)",
+      "markup": "",
+      "name": "Brand 3.0 / Text Field",
+      "scope": "local",
+      "tokensUsed": [
+        "color.background-subtle",
+        "color.border",
+        "color.border-strong",
+        "color.border-subtle",
+        "color.card",
+        "color.destructive",
+        "color.destructive-surface",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.primary",
+        "color.service-airport",
+        "radius.md"
+      ],
+      "variants": [
+        "Kind=Input",
+        "Kind=Select",
+        "State=Default",
+        "State=Disabled",
+        "State=Error",
+        "State=Filled",
+        "State=Focused"
       ]
     },
     {
@@ -214,7 +456,6 @@
       "name": "Compliance/Sensitive Data Banner",
       "scope": "local",
       "tokensUsed": [
-        "color.background",
         "color.secondary",
         "color.surface-indigo-tint",
         "radius.lg"
@@ -753,6 +994,39 @@
       "variants": [
         "Property 1=Off",
         "Property 1=On"
+      ]
+    },
+    {
+      "category": "System",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "System / Home Indicator iOS",
+      "scope": "local",
+      "tokensUsed": [
+        "color.foreground-strong",
+        "radius.pill"
+      ]
+    },
+    {
+      "category": "System",
+      "description": "Figma COMPONENT_SET · props: Autofill(None,Code)",
+      "markup": "",
+      "name": "System / iOS Numeric Keyboard",
+      "scope": "local",
+      "tokensUsed": [
+        "color.background-subtle",
+        "color.border",
+        "color.card",
+        "color.foreground-strong",
+        "color.muted-foreground",
+        "color.service-airport",
+        "radius.md",
+        "radius.pill",
+        "radius.sm"
+      ],
+      "variants": [
+        "Autofill=Code",
+        "Autofill=None"
       ]
     },
     {

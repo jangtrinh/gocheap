@@ -1,0 +1,25 @@
+{
+  "category": "Auth",
+  "description": "Figma COMPONENT_SET · props: Gender(Male,Female), State(Default,Selected,Error)",
+  "markup": "",
+  "name": "Auth / Gender Option",
+  "scope": "local",
+  "tokensUsed": [
+    "color.border",
+    "color.card",
+    "color.destructive",
+    "color.destructive-surface",
+    "color.foreground-strong",
+    "color.primary",
+    "color.service-airport",
+    "color.surface-gold-tint",
+    "radius.md"
+  ],
+  "variants": [
+    "Gender=Female",
+    "Gender=Male",
+    "State=Default",
+    "State=Error",
+    "State=Selected"
+  ]
+}

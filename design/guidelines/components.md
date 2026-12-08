@@ -2,6 +2,20 @@
 
 Registered components by category. Use these names exactly; a component that is not listed does not exist.
 
+## Auth
+
+<!-- ds-guidelines:generated id=components.auth sha=d7bbcac13441 -->
+- `component:Auth / Back Bar` — variants: none · states: none — Figma COMPONENT
+- `component:Auth / Benefit Row` — variants: none · states: none — Figma COMPONENT
+- `component:Auth / Feedback Banner` — variants: Tone=Error, Tone=Info, Tone=Success, Tone=Warning · states: none — Figma COMPONENT_SET · props: Tone(Error,Warning,Info,Success)
+- `component:Auth / Gender Option` — variants: Gender=Female, Gender=Male, State=Default, State=Error, State=Selected · states: none — Figma COMPONENT_SET · props: Gender(Male,Female), State(Default,Selected,Error)
+- `component:Auth / Illustration` — variants: Topic=Location, Topic=Notification, Topic=Welcome · states: none — Figma COMPONENT_SET · props: Topic(Location,Notification,Welcome)
+- `component:Auth / Language Switcher` — variants: Locale=EN, Locale=VN · states: none — Figma COMPONENT_SET · props: Locale(VN,EN)
+- `component:Auth / Modal Dialog` — variants: Tone=Destructive, Tone=Info, Tone=Warning · states: none — Figma COMPONENT_SET · props: Tone(Warning,Destructive,Info)
+- `component:Auth / OTP Digit Box` — variants: State=Active, State=Disabled, State=Empty, State=Error, State=Filled · states: none — Figma COMPONENT_SET · props: State(Empty,Active,Filled,Error,Disabled)
+- `component:Auth / OTP Input Group` — variants: State=Empty, State=Error, State=Expired, State=Filled, State=Typing, State=Verifying · states: none — Figma COMPONENT_SET · props: State(Empty,Typing,Filled,Error,Expired,Verifying)
+<!-- /ds-guidelines:generated -->
+
 ## Brand
 
 <!-- ds-guidelines:generated id=components.brand sha=8a4c51231bd4 -->
@@ -10,9 +24,10 @@ Registered components by category. Use these names exactly; a component that is 
 
 ## Brand 3.0
 
-<!-- ds-guidelines:generated id=components.brand-3-0 sha=89af04707619 -->
-- `component:Brand 3.0 / Button` — variants: State=Default, State=Disabled, Tone=Primary, Tone=Secondary · states: none — Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)
-- `component:Brand 3.0 / Consent Checkbox` — variants: Checked=False, Checked=True, State=Default, State=Disabled · states: none — Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)
+<!-- ds-guidelines:generated id=components.brand-3-0 sha=d33aea4c8829 -->
+- `component:Brand 3.0 / Button` — variants: State=Default, State=Disabled, State=Loading, Tone=Ghost, Tone=Primary, Tone=Secondary · states: none — Figma COMPONENT_SET · props: Tone(Primary,Secondary,Ghost), State(Default,Disabled,Loading)
+- `component:Brand 3.0 / Consent Checkbox` — variants: Checked=False, Checked=True, State=Default, State=Disabled, State=Error · states: none — Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled,Error)
+- `component:Brand 3.0 / Text Field` — variants: Kind=Input, Kind=Select, State=Default, State=Disabled, State=Error, State=Filled, State=Focused · states: none — Figma COMPONENT_SET · props: Kind(Input,Select), State(Default,Focused,Filled,Error,Disabled)
 <!-- /ds-guidelines:generated -->
 
 ## Button
@@ -106,7 +121,9 @@ Registered components by category. Use these names exactly; a component that is 
 
 ## System
 
-<!-- ds-guidelines:generated id=components.system sha=d291c618e662 -->
+<!-- ds-guidelines:generated id=components.system sha=dff6831fd851 -->
+- `component:System / Home Indicator iOS` — variants: none · states: none — Figma COMPONENT
+- `component:System / iOS Numeric Keyboard` — variants: Autofill=Code, Autofill=None · states: none — Figma COMPONENT_SET · props: Autofill(None,Code)
 - `component:System/StatusBar iOS` — variants: none · states: none — Figma COMPONENT
 <!-- /ds-guidelines:generated -->
 
