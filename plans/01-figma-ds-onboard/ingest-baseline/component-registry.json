@@ -1,0 +1,564 @@
+{
+  "components": [
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Choose,Icon)",
+      "markup": "",
+      "name": "Action",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Icon"
+      ]
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Airport",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Back",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Bottom navigation",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Brand",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Brand/Logo GOCheap",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(2,1)",
+      "markup": "",
+      "name": "Button",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=1",
+        "Property 1=2"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Choose)",
+      "markup": "",
+      "name": "Button Small",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "category": "Button",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Button/Primary Orange",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Button",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Button/Secondary Indigo",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Driver,Info,Payment,Rating,Rate,My car,Rent Vehicle)",
+      "markup": "",
+      "name": "Complete info",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Driver",
+        "Property 1=Info",
+        "Property 1=My car",
+        "Property 1=Payment",
+        "Property 1=Rate",
+        "Property 1=Rating",
+        "Property 1=Rent Vehicle"
+      ]
+    },
+    {
+      "category": "Compliance",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Compliance/Consent Checkbox (Unchecked)",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Compliance",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Compliance/Legal Entity Strip",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Compliance",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Compliance/Sensitive Data Banner",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Compliance",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Compliance/Verified Driver Badge",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Component 1",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Component 1/Mess",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Lái xe hộ,Xe SB,Xe HĐ)",
+      "markup": "",
+      "name": "Dịch vụ",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Lái xe hộ",
+        "Property 1=Xe HĐ",
+        "Property 1=Xe SB"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Mpa,Icon,Xe HĐ)",
+      "markup": "",
+      "name": "Driver",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Icon",
+        "Property 1=Mpa",
+        "Property 1=Xe HĐ"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Button,Code,Fee,Finding,distance,Vehicle,Driver is coming,Xe HĐ,LXH)",
+      "markup": "",
+      "name": "Finding-Driver",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Button",
+        "Property 1=Code",
+        "Property 1=Driver is coming",
+        "Property 1=Fee",
+        "Property 1=Finding",
+        "Property 1=LXH",
+        "Property 1=Vehicle",
+        "Property 1=Xe HĐ",
+        "Property 1=distance"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Done,Cancel)",
+      "markup": "",
+      "name": "History",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Cancel",
+        "Property 1=Done"
+      ]
+    },
+    {
+      "category": "History",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "History/Location",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Back,Calendar,Call,Camera,Card,Check,Clock,Cmt,Delete,Discount,Edit,Email,Female,Filter,Gift,Home,Like,Location,Love,Male,Member,Money,My Vehicle,Noti,Paper,Play,Point,Profile,Setting,Star,Support,Tag,Wallet,Down,Check1,Change,Location1,My Location,Close,Variant40,Search,MMenu,Copy,Banking,Variant45,Timing,Plus,Off,Up,Right1)",
+      "markup": "",
+      "name": "Icons · Components",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Back",
+        "Property 1=Banking",
+        "Property 1=Calendar",
+        "Property 1=Call",
+        "Property 1=Camera",
+        "Property 1=Card",
+        "Property 1=Change",
+        "Property 1=Check",
+        "Property 1=Check1",
+        "Property 1=Clock",
+        "Property 1=Close",
+        "Property 1=Cmt",
+        "Property 1=Copy",
+        "Property 1=Delete",
+        "Property 1=Discount",
+        "Property 1=Down",
+        "Property 1=Edit",
+        "Property 1=Email",
+        "Property 1=Female",
+        "Property 1=Filter",
+        "Property 1=Gift",
+        "Property 1=Home",
+        "Property 1=Like",
+        "Property 1=Location",
+        "Property 1=Location1",
+        "Property 1=Love",
+        "Property 1=MMenu",
+        "Property 1=Male",
+        "Property 1=Member",
+        "Property 1=Money",
+        "Property 1=My Location",
+        "Property 1=My Vehicle",
+        "Property 1=Noti",
+        "Property 1=Off",
+        "Property 1=Paper",
+        "Property 1=Play",
+        "Property 1=Plus",
+        "Property 1=Point",
+        "Property 1=Profile",
+        "Property 1=Right1",
+        "Property 1=Search",
+        "Property 1=Setting",
+        "Property 1=Star",
+        "Property 1=Support",
+        "Property 1=Tag",
+        "Property 1=Timing",
+        "Property 1=Up",
+        "Property 1=Variant40",
+        "Property 1=Variant45",
+        "Property 1=Wallet"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Accessories,Cleaning,Health,Insurance,Legal,Maintance,Mechanic,Parking,Purchase,Travel,Mua xe cũ,Đầu tư,Clb)",
+      "markup": "",
+      "name": "Icons · T3.2025",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Accessories",
+        "Property 1=Clb",
+        "Property 1=Cleaning",
+        "Property 1=Health",
+        "Property 1=Insurance",
+        "Property 1=Legal",
+        "Property 1=Maintance",
+        "Property 1=Mechanic",
+        "Property 1=Mua xe cũ",
+        "Property 1=Parking",
+        "Property 1=Purchase",
+        "Property 1=Travel",
+        "Property 1=Đầu tư"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Pressing,Typing,Filled)",
+      "markup": "",
+      "name": "Input",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Filled",
+        "Property 1=Pressing",
+        "Property 1=Typing"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Choose,Default)",
+      "markup": "",
+      "name": "Loại dịch vụ",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Out of stock)",
+      "markup": "",
+      "name": "Member vovuhcer",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Out of stock"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(History,Home,Noti,Profile,Promotion,Chat1,Variant10,Variant11,Variant12,Variant7,Variant8,Variant9)",
+      "markup": "",
+      "name": "Menu icon",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Chat1",
+        "Property 1=History",
+        "Property 1=Home",
+        "Property 1=Noti",
+        "Property 1=Profile",
+        "Property 1=Promotion",
+        "Property 1=Variant10",
+        "Property 1=Variant11",
+        "Property 1=Variant12",
+        "Property 1=Variant7",
+        "Property 1=Variant8",
+        "Property 1=Variant9"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Choose,Icon)",
+      "markup": "",
+      "name": "Method",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default",
+        "Property 1=Icon"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Apple,Momo,Zalo,Cash,VN Pay,VVP,Vietcom,Credit,Credit-Add)",
+      "markup": "",
+      "name": "Method logo",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Apple",
+        "Property 1=Cash",
+        "Property 1=Credit",
+        "Property 1=Credit-Add",
+        "Property 1=Momo",
+        "Property 1=VN Pay",
+        "Property 1=VVP",
+        "Property 1=Vietcom",
+        "Property 1=Zalo"
+      ]
+    },
+    {
+      "category": "Nav",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Nav/App Header",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Nav",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Nav/Bottom Customer",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "Nav",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Nav/Bottom Driver",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "News · Components",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "News · T3.2025",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Read,Unread)",
+      "markup": "",
+      "name": "Noti",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Read",
+        "Property 1=Unread"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(4,1,2,3)",
+      "markup": "",
+      "name": "Package",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=1",
+        "Property 1=2",
+        "Property 1=3",
+        "Property 1=4"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,My Location)",
+      "markup": "",
+      "name": "Pick up location",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Default",
+        "Property 1=My Location"
+      ]
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Popup",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Choose time)",
+      "markup": "",
+      "name": "Result",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose time",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Choose,Default)",
+      "markup": "",
+      "name": "Service",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Done,Cancel)",
+      "markup": "",
+      "name": "Status",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Cancel",
+        "Property 1=Done"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Off,On)",
+      "markup": "",
+      "name": "Switch",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Off",
+        "Property 1=On"
+      ]
+    },
+    {
+      "category": "System",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "System/StatusBar iOS",
+      "scope": "local",
+      "tokensUsed": []
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(2,1)",
+      "markup": "",
+      "name": "Tab",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=1",
+        "Property 1=2"
+      ]
+    },
+    {
+      "category": "COMPONENT_SET",
+      "description": "Figma COMPONENT_SET · props: Property 1(Default,Disable,Pressing,Filled,Note,Note P)",
+      "markup": "",
+      "name": "Text Fields",
+      "scope": "local",
+      "tokensUsed": [],
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Disable",
+        "Property 1=Filled",
+        "Property 1=Note",
+        "Property 1=Note P",
+        "Property 1=Pressing"
+      ]
+    },
+    {
+      "category": "COMPONENT",
+      "description": "Figma COMPONENT",
+      "markup": "",
+      "name": "Voucher",
+      "scope": "local",
+      "tokensUsed": []
+    }
+  ],
+  "version": "0.1.0"
+}

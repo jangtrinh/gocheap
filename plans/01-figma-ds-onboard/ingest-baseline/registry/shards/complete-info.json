@@ -1,0 +1,17 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Driver,Info,Payment,Rating,Rate,My car,Rent Vehicle)",
+  "markup": "",
+  "name": "Complete info",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Driver",
+    "Property 1=Info",
+    "Property 1=My car",
+    "Property 1=Payment",
+    "Property 1=Rate",
+    "Property 1=Rating",
+    "Property 1=Rent Vehicle"
+  ]
+}

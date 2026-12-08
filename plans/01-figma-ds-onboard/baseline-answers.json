@@ -1,0 +1,14 @@
+{
+  "answers": [
+    {
+      "fingerprint": "503a283f768581f81a4bb8c87ddf9f2276b07f8c182b32dd55c7ef94ecb55b34",
+      "choice": ["review-individually"],
+      "members": {
+        "42:31292": "keep",
+        "0:1": "keep",
+        "410:16684": "keep",
+        "22:12497": "drop"
+      }
+    }
+  ]
+}

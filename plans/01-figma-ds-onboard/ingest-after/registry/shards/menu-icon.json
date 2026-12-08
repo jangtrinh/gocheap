@@ -1,0 +1,22 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(History,Home,Noti,Profile,Promotion,Chat1,Variant10,Variant11,Variant12,Variant7,Variant8,Variant9)",
+  "markup": "",
+  "name": "Menu icon",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Chat1",
+    "Property 1=History",
+    "Property 1=Home",
+    "Property 1=Noti",
+    "Property 1=Profile",
+    "Property 1=Promotion",
+    "Property 1=Variant10",
+    "Property 1=Variant11",
+    "Property 1=Variant12",
+    "Property 1=Variant7",
+    "Property 1=Variant8",
+    "Property 1=Variant9"
+  ]
+}

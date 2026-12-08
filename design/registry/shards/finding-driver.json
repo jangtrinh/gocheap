@@ -1,0 +1,19 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Button,Code,Fee,Finding,distance,Vehicle,Driver is coming,Xe HĐ,LXH)",
+  "markup": "",
+  "name": "Finding-Driver",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Button",
+    "Property 1=Code",
+    "Property 1=Driver is coming",
+    "Property 1=Fee",
+    "Property 1=Finding",
+    "Property 1=LXH",
+    "Property 1=Vehicle",
+    "Property 1=Xe HĐ",
+    "Property 1=distance"
+  ]
+}

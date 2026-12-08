@@ -1,0 +1,12 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Done,Cancel)",
+  "markup": "",
+  "name": "Status",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Cancel",
+    "Property 1=Done"
+  ]
+}

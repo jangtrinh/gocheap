@@ -1,0 +1,12 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Read,Unread)",
+  "markup": "",
+  "name": "Noti",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Read",
+    "Property 1=Unread"
+  ]
+}

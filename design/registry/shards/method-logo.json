@@ -1,0 +1,19 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Apple,Momo,Zalo,Cash,VN Pay,VVP,Vietcom,Credit,Credit-Add)",
+  "markup": "",
+  "name": "Method logo",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Apple",
+    "Property 1=Cash",
+    "Property 1=Credit",
+    "Property 1=Credit-Add",
+    "Property 1=Momo",
+    "Property 1=VN Pay",
+    "Property 1=VVP",
+    "Property 1=Vietcom",
+    "Property 1=Zalo"
+  ]
+}

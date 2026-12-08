@@ -1,0 +1,15 @@
+{
+  "file": "GOCheap - Audit by JANG",
+  "fileKey": "QarTNDdfB5mXzRYE4JfKbY",
+  "page": "Design System",
+  "runTagKey": "gocheapDs",
+  "createAllow": [
+    "02 · Brand 3.0 & Compliance UI Kit",
+    "03 · Icons",
+    "04 · Core Components (Active Library)"
+  ],
+  "absoluteAllow": [
+    "System/StatusBar iOS",
+    "Finding-Driver"
+  ]
+}

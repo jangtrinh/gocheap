@@ -1,0 +1,13 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Lái xe hộ,Xe SB,Xe HĐ)",
+  "markup": "",
+  "name": "Dịch vụ",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Lái xe hộ",
+    "Property 1=Xe HĐ",
+    "Property 1=Xe SB"
+  ]
+}

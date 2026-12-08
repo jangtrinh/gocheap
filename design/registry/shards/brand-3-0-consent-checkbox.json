@@ -1,0 +1,14 @@
+{
+  "category": "Brand 3.0",
+  "description": "Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)",
+  "markup": "",
+  "name": "Brand 3.0 / Consent Checkbox",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Checked=False",
+    "Checked=True",
+    "State=Default",
+    "State=Disabled"
+  ]
+}

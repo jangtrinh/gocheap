@@ -1,0 +1,14 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Default,Pressing,Typing,Filled)",
+  "markup": "",
+  "name": "Input",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Default",
+    "Property 1=Filled",
+    "Property 1=Pressing",
+    "Property 1=Typing"
+  ]
+}

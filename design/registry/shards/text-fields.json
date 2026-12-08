@@ -1,0 +1,16 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Default,Disable,Pressing,Filled,Note,Note P)",
+  "markup": "",
+  "name": "Text Fields",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Default",
+    "Property 1=Disable",
+    "Property 1=Filled",
+    "Property 1=Note",
+    "Property 1=Note P",
+    "Property 1=Pressing"
+  ]
+}

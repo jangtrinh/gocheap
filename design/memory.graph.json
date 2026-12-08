@@ -1,0 +1,63 @@
+{
+  "v": 2,
+  "lessons": [],
+  "compiledAt": "2026-12-08T12:52:28.237Z",
+  "eventCount": 5,
+  "halfLifeDays": 30,
+  "personas": {},
+  "axes": {},
+  "vibes": [],
+  "tokens": {},
+  "designs": {},
+  "insights": [
+    {
+      "id": "e2",
+      "t": "2026-12-08T12:52:28.237Z",
+      "text": "prefers spacing steps 8px, 4px, 10px",
+      "refs": [
+        "e1"
+      ],
+      "seen": 1,
+      "upvotes": 0,
+      "downvotes": 0,
+      "lastSeenAt": "2026-12-08T12:52:28.237Z"
+    },
+    {
+      "id": "e3",
+      "t": "2026-12-08T12:52:28.237Z",
+      "text": "prefers Be Vietnam Pro for text",
+      "refs": [
+        "e1"
+      ],
+      "seen": 1,
+      "upvotes": 0,
+      "downvotes": 0,
+      "lastSeenAt": "2026-12-08T12:52:28.237Z"
+    },
+    {
+      "id": "e4",
+      "t": "2026-12-08T12:52:28.237Z",
+      "text": "builds with Icons (453 instances)",
+      "refs": [
+        "e1"
+      ],
+      "seen": 1,
+      "upvotes": 0,
+      "downvotes": 0,
+      "lastSeenAt": "2026-12-08T12:52:28.237Z"
+    },
+    {
+      "id": "e5",
+      "t": "2026-12-08T12:52:28.237Z",
+      "text": "avoids off-scale values (15586 deviation instances found against the DS)",
+      "refs": [
+        "e1"
+      ],
+      "seen": 1,
+      "upvotes": 0,
+      "downvotes": 0,
+      "lastSeenAt": "2026-12-08T12:52:28.237Z"
+    }
+  ],
+  "sourceHash": "sha256:b897e380d2b177e052420ae9b74aa919a9e682fd217f29885f2383734ae1c6ec"
+}

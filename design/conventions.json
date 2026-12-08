@@ -1,0 +1,586 @@
+{
+  "schema": "design-os-conventions/1",
+  "source": "usage-dna.json",
+  "designSystem": {
+    "spacing": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48
+    ],
+    "radius": [
+      4,
+      8,
+      12,
+      9999
+    ],
+    "fonts": [
+      "'be vietnam pro', system-ui, -apple-system, sans-serif",
+      "{font.sans}"
+    ]
+  },
+  "totals": {
+    "sections": 12,
+    "walkedSections": 12,
+    "screens": 97,
+    "nodesWalked": 28089,
+    "autoFrames": 1922,
+    "rawFrames": 1341,
+    "boundFills": 249,
+    "rawFills": 15586,
+    "spacing": [
+      [
+        0,
+        41
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        4,
+        301
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        8,
+        570
+      ],
+      [
+        10,
+        267
+      ],
+      [
+        11,
+        17
+      ],
+      [
+        12,
+        74
+      ],
+      [
+        14,
+        21
+      ],
+      [
+        15,
+        39
+      ],
+      [
+        16,
+        208
+      ],
+      [
+        24,
+        20
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        26,
+        2
+      ],
+      [
+        32,
+        36
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        37,
+        8
+      ],
+      [
+        41,
+        10
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        44,
+        1
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        61,
+        5
+      ],
+      [
+        64,
+        10
+      ],
+      [
+        67,
+        4
+      ],
+      [
+        101,
+        4
+      ],
+      [
+        109,
+        9
+      ],
+      [
+        129,
+        10
+      ],
+      [
+        134,
+        4
+      ],
+      [
+        145,
+        30
+      ],
+      [
+        158,
+        39
+      ],
+      [
+        161,
+        14
+      ],
+      [
+        176,
+        4
+      ],
+      [
+        208,
+        7
+      ],
+      [
+        224,
+        3
+      ]
+    ],
+    "radius": [
+      [
+        0,
+        16514
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        3,
+        95
+      ],
+      [
+        4,
+        110
+      ],
+      [
+        5,
+        526
+      ],
+      [
+        8,
+        286
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        12,
+        74
+      ],
+      [
+        16,
+        141
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        24,
+        9
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        60,
+        41
+      ],
+      [
+        80,
+        84
+      ],
+      [
+        100,
+        123
+      ],
+      [
+        690,
+        1
+      ]
+    ],
+    "fonts": [
+      [
+        "Be Vietnam Pro",
+        1402
+      ],
+      [
+        "DM Serif Display",
+        8
+      ],
+      [
+        "Gopher Display",
+        20
+      ],
+      [
+        "Plus Jakarta Sans",
+        214
+      ],
+      [
+        "SF Pro",
+        81
+      ]
+    ],
+    "components": [
+      [
+        "Avatars",
+        5
+      ],
+      [
+        "Back",
+        51
+      ],
+      [
+        "Bottom navigation",
+        5
+      ],
+      [
+        "Button",
+        65
+      ],
+      [
+        "Button Bottom",
+        7
+      ],
+      [
+        "Button Small",
+        7
+      ],
+      [
+        "Complete info",
+        30
+      ],
+      [
+        "Driver",
+        31
+      ],
+      [
+        "Dịch vụ ",
+        30
+      ],
+      [
+        "Finding-Driver",
+        40
+      ],
+      [
+        "GOCheap Point",
+        24
+      ],
+      [
+        "History",
+        4
+      ],
+      [
+        "Icon",
+        137
+      ],
+      [
+        "Icon fill",
+        27
+      ],
+      [
+        "Iconly/Bulk/Show",
+        31
+      ],
+      [
+        "Icons",
+        453
+      ],
+      [
+        "Input",
+        6
+      ],
+      [
+        "Language",
+        1
+      ],
+      [
+        "Loại dịch vụ",
+        20
+      ],
+      [
+        "Name/Package",
+        10
+      ],
+      [
+        "News",
+        19
+      ],
+      [
+        "Noti",
+        6
+      ],
+      [
+        "Overlay",
+        12
+      ],
+      [
+        "Package",
+        9
+      ],
+      [
+        "Pick up location",
+        30
+      ],
+      [
+        "Services icon",
+        13
+      ],
+      [
+        "Status",
+        5
+      ],
+      [
+        "System",
+        104
+      ],
+      [
+        "System / iOS / Status Bar",
+        81
+      ],
+      [
+        "Tab",
+        10
+      ],
+      [
+        "Text Fields",
+        56
+      ],
+      [
+        "Vehicle",
+        9
+      ],
+      [
+        "Voucher",
+        35
+      ],
+      [
+        "country_flag",
+        16
+      ],
+      [
+        "iOS Keyboards",
+        13
+      ],
+      [
+        "logo",
+        1
+      ],
+      [
+        "trang chủ DG",
+        10
+      ]
+    ],
+    "truncated": [],
+    "missing": [],
+    "perSection": [
+      {
+        "name": "Lái xe hộ",
+        "screens": 19,
+        "nodesWalked": 5929,
+        "truncated": false,
+        "tokenizedPct": 1,
+        "autoPct": 66
+      },
+      {
+        "name": "Xe sân bay",
+        "screens": 11,
+        "nodesWalked": 2166,
+        "truncated": false,
+        "tokenizedPct": 1,
+        "autoPct": 64
+      },
+      {
+        "name": "Xe hợp đồng",
+        "screens": 10,
+        "nodesWalked": 1777,
+        "truncated": false,
+        "tokenizedPct": 1,
+        "autoPct": 67
+      },
+      {
+        "name": "Đăng nhập",
+        "screens": 7,
+        "nodesWalked": 1381,
+        "truncated": false,
+        "tokenizedPct": 0,
+        "autoPct": 55
+      },
+      {
+        "name": "Trang chủ",
+        "screens": 4,
+        "nodesWalked": 1573,
+        "truncated": false,
+        "tokenizedPct": 3,
+        "autoPct": 43
+      },
+      {
+        "name": "Chuyến đi",
+        "screens": 3,
+        "nodesWalked": 1172,
+        "truncated": false,
+        "tokenizedPct": 0,
+        "autoPct": 74
+      },
+      {
+        "name": "Thông báo",
+        "screens": 3,
+        "nodesWalked": 818,
+        "truncated": false,
+        "tokenizedPct": 0,
+        "autoPct": 58
+      },
+      {
+        "name": "Tài khoản",
+        "screens": 10,
+        "nodesWalked": 1461,
+        "truncated": false,
+        "tokenizedPct": 1,
+        "autoPct": 66
+      },
+      {
+        "name": "Nhập địa điểm/Chung cho 3 dịch vụ",
+        "screens": 6,
+        "nodesWalked": 1675,
+        "truncated": false,
+        "tokenizedPct": 0,
+        "autoPct": 37
+      },
+      {
+        "name": "Khuyến mãi",
+        "screens": 7,
+        "nodesWalked": 5929,
+        "truncated": false,
+        "tokenizedPct": 6,
+        "autoPct": 42
+      },
+      {
+        "name": "Gói Hội viên",
+        "screens": 15,
+        "nodesWalked": 4170,
+        "truncated": false,
+        "tokenizedPct": 3,
+        "autoPct": 69
+      },
+      {
+        "name": "00. Brand 3.0 & Compliance UI Kit",
+        "screens": 2,
+        "nodesWalked": 38,
+        "truncated": false,
+        "tokenizedPct": 0,
+        "autoPct": 100
+      }
+    ]
+  },
+  "deviations": 35466,
+  "rules": [
+    {
+      "id": "layout.auto-layout",
+      "category": "layout",
+      "statement": "Build frames with auto-layout",
+      "measured": {
+        "on": 1922,
+        "of": 3263
+      }
+    },
+    {
+      "id": "color.token-bound-fills",
+      "category": "color",
+      "statement": "Bind solid fills to a colour token",
+      "measured": {
+        "on": 249,
+        "of": 15835
+      }
+    },
+    {
+      "id": "spacing.dominant",
+      "category": "spacing",
+      "statement": "Use the dominant spacing step (8px)",
+      "measured": {
+        "on": 570,
+        "of": 1794,
+        "value": 8
+      }
+    },
+    {
+      "id": "radius.dominant",
+      "category": "radius",
+      "statement": "Use the dominant corner radius (0px)",
+      "measured": {
+        "on": 16514,
+        "of": 18040,
+        "value": 0
+      }
+    },
+    {
+      "id": "typography.dominant",
+      "category": "typography",
+      "statement": "Set text in Be Vietnam Pro",
+      "measured": {
+        "on": 1402,
+        "of": 1725,
+        "value": "Be Vietnam Pro"
+      }
+    },
+    {
+      "id": "components.most-used",
+      "category": "components",
+      "statement": "Build with Icons",
+      "measured": {
+        "on": 453,
+        "of": 1413,
+        "value": "Icons"
+      }
+    }
+  ]
+}

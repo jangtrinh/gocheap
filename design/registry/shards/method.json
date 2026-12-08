@@ -1,0 +1,13 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Default,Choose,Icon)",
+  "markup": "",
+  "name": "Method",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Choose",
+    "Property 1=Default",
+    "Property 1=Icon"
+  ]
+}

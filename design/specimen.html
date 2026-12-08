@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHJlY3Qgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzE4MTgxOCIvPjwvc3ZnPg==">
+<title>gocheap &mdash; Design System Specimen</title>
+<style>
+:root {
+  --color-accent: #FFC630;
+  --color-accent-foreground: #000000;
+  --color-background: #FFFFFF;
+  --color-background-subtle: #F4F4F4;
+  --color-border: #D2D2D7;
+  --color-border-strong: #B3BBBF;
+  --color-border-subtle: #F5F5F5;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1A1A1A;
+  --color-destructive: #DC2626;
+  --color-destructive-foreground: #FFFFFF;
+  --color-destructive-surface: #FEE2E2;
+  --color-foreground: #1A1A1A;
+  --color-foreground-strong: #000000;
+  --color-info: #1D4ED8;
+  --color-info-foreground: #FFFFFF;
+  --color-info-surface: #DBEAFE;
+  --color-input: #E3E6E8;
+  --color-muted: #F4F4F4;
+  --color-muted-foreground: #5E5E5E;
+  --color-neutral: #4A4A4A;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #1A1A1A;
+  --color-primary: #F9A11B;
+  --color-primary-foreground: #000000;
+  --color-primary-hover: #E5900F;
+  --color-ring: #47118D;
+  --color-secondary: #47118D;
+  --color-secondary-foreground: #FFFFFF;
+  --color-service-airport: #9968D8;
+  --color-service-promo: #FFFD6D;
+  --color-success: #15803D;
+  --color-success-foreground: #FFFFFF;
+  --color-success-surface: #DCFCE7;
+  --color-surface-gold-tint: #FEECD1;
+  --color-surface-indigo-tint: #EDE7F4;
+  --color-warning: #B45309;
+  --color-warning-foreground: #FFFFFF;
+  --color-warning-surface: #FEF3C7;
+  --duration-base: 240ms;
+  --duration-fast: 150ms;
+  --duration-slow: 360ms;
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-family-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-family-display: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-size-4xl: 24px;
+  --font-size-body: 14px;
+  --font-size-body-lg: 16px;
+  --font-size-caption: 12px;
+  --font-size-display: 24px;
+  --font-size-h1: 20px;
+  --font-size-h2: 18px;
+  --font-size-lg: 18px;
+  --font-size-md: 16px;
+  --font-size-micro: 11px;
+  --font-size-sm: 14px;
+  --font-size-title: 16px;
+  --font-size-xs: 12px;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --line-height-body: 20px;
+  --line-height-body-lg: 24px;
+  --line-height-caption: 16px;
+  --line-height-display: 32px;
+  --line-height-h1: 28px;
+  --line-height-h2: 26px;
+  --line-height-micro: 14px;
+  --line-height-title: 24px;
+  --primitive-amber-100: #FEF3C7;
+  --primitive-amber-700: #B45309;
+  --primitive-blue-100: #DBEAFE;
+  --primitive-blue-700: #1D4ED8;
+  --primitive-brand-gold: #F9A11B;
+  --primitive-brand-gold-hover: #E5900F;
+  --primitive-brand-gold-tint: #FEECD1;
+  --primitive-brand-indigo: #47118D;
+  --primitive-brand-indigo-tint: #EDE7F4;
+  --primitive-brand-lime: #FFFD6D;
+  --primitive-brand-violet: #9968D8;
+  --primitive-brand-yellow: #FFC630;
+  --primitive-green-100: #DCFCE7;
+  --primitive-green-700: #15803D;
+  --primitive-neutral-0: #FFFFFF;
+  --primitive-neutral-100: #F4F4F4;
+  --primitive-neutral-150: #F5F5F5;
+  --primitive-neutral-200: #E3E6E8;
+  --primitive-neutral-300: #D2D2D7;
+  --primitive-neutral-400: #B3BBBF;
+  --primitive-neutral-50: #F8F9FA;
+  --primitive-neutral-500: #A0A0A0;
+  --primitive-neutral-600: #8A8A8A;
+  --primitive-neutral-650: #7F7F7F;
+  --primitive-neutral-700: #5E5E5E;
+  --primitive-neutral-800: #4A4A4A;
+  --primitive-neutral-900: #1A1A1A;
+  --primitive-neutral-950: #000000;
+  --primitive-red-100: #FEE2E2;
+  --primitive-red-600: #DC2626;
+  --radius-button: 8px;
+  --radius-card: 12px;
+  --radius-full: 9999px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-pill: 9999px;
+  --radius-sm: 4px;
+  --space-6: 24px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+}
+
+/* ── Specimen chrome — every value resolves through the compiled semantic tier ── */
+:root { --ds-chrome-font-mono: ui-monospace, Menlo, monospace; }
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--color-background); color: var(--color-foreground);
+  font-family: var(--font-family-body); font-size: var(--font-size-sm);
+  line-height: 1.55; padding: 56px 24px 96px;
+}
+main { max-width: 1040px; margin: 0 auto; }
+:focus-visible { outline: 2px solid var(--color-ring, var(--color-primary)); outline-offset: 2px; }
+h1 { font-family: var(--font-family-display); font-size: var(--font-size-4xl); font-weight: var(--font-weight-bold); letter-spacing: -0.02em; }
+.meta { color: var(--color-muted-foreground); font-size: var(--font-size-xs); }
+.muted { color: var(--color-muted-foreground); }
+.lead { max-width: 660px; margin-top: 14px; }
+.badge-aa {
+  display: inline-block; padding: 2px 10px; border-radius: var(--radius-full);
+  background: var(--color-success); color: var(--color-success-foreground);
+  font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold);
+}
+section { margin-top: 64px; }
+.kicker {
+  font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold);
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted-foreground);
+  border-bottom: 1px solid var(--color-border); padding-bottom: 8px; margin-bottom: 20px;
+}
+.section-note { color: var(--color-muted-foreground); font-size: var(--font-size-xs); margin: 18px 0 10px; }
+
+/* Color pairs */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; }
+.swatch { border: 1px solid var(--color-border); border-radius: var(--radius-card); overflow: hidden; background: var(--color-card); }
+.swatch .chip { height: 76px; display: flex; align-items: center; justify-content: center; font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); }
+.swatch .info { padding: 8px 12px; font-size: var(--font-size-xs); color: var(--color-card-foreground); }
+.swatch .info code { color: var(--color-muted-foreground); font-family: var(--ds-chrome-font-mono); }
+
+/* Typography ramp */
+.type-row { display: flex; align-items: baseline; gap: 20px; padding: 10px 0; border-bottom: 1px dashed var(--color-border); }
+.type-row .tag { width: 150px; flex: none; }
+
+/* Shape, depth, motion */
+.chips { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.rchip { background: var(--color-card); border: 1px solid var(--color-border); padding: 18px 22px; font-size: var(--font-size-xs); color: var(--color-card-foreground); }
+.echip { background: var(--color-card); border-radius: var(--radius-card); padding: 18px 22px; font-size: var(--font-size-xs); color: var(--color-card-foreground); }
+.dchip { background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-button); padding: 10px 14px; font-size: var(--font-size-xs); color: var(--color-card-foreground); font-family: var(--ds-chrome-font-mono); }
+
+/* Components */
+.comp { margin-top: 36px; }
+.comp-kicker {
+  font-size: var(--font-size-md); font-weight: var(--font-weight-semibold);
+  color: var(--color-foreground); border-bottom: 1px solid var(--color-border);
+  padding-bottom: 8px; margin-bottom: 6px; display: flex; align-items: center; gap: 10px;
+}
+.comp-variants { margin-bottom: 16px; }
+.status-tag {
+  font-size: var(--font-size-xs); font-weight: var(--font-weight-medium);
+  padding: 1px 8px; border-radius: var(--radius-full);
+  background: var(--color-muted); color: var(--color-muted-foreground);
+}
+.ui-specimen__frame { background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: var(--space-6); }
+
+/* Motion floor (taste-rubric): every animated fragment stops under reduced-motion. */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Footer */
+.foot { margin-top: 72px; border-top: 1px solid var(--color-border); padding-top: 16px; }
+.foot code { font-family: var(--ds-chrome-font-mono); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">gocheap &middot; Design System Specimen</p>
+    <h1>gocheap</h1>
+    <p class="meta" style="margin-top:10px">generation 1 &middot; persona <strong>imported</strong> &middot; 117 tokens &middot; <span class="badge-aa">paired AA &mdash; 11 pairs &middot; 0 failures &middot; min 4.83:1</span></p>
+    <p class="lead">imported from design/tokens.source.json</p>
+  </header>
+  <section aria-labelledby="s-color">
+    <h2 class="kicker" id="s-color">Color &mdash; paired roles</h2>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:var(--color-accent);color:var(--color-accent-foreground)">Aa</div><div class="info">accent / accent-foreground<br><code>#FFC630 / #000000 &middot; 13.37:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-card);color:var(--color-card-foreground)">Aa</div><div class="info">card / card-foreground<br><code>#FFFFFF / #1A1A1A &middot; 17.4:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-destructive);color:var(--color-destructive-foreground)">Aa</div><div class="info">destructive / destructive-foreground<br><code>#DC2626 / #FFFFFF &middot; 4.83:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-background);color:var(--color-foreground)">Aa</div><div class="info">background / foreground<br><code>#FFFFFF / #1A1A1A &middot; 17.4:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-info);color:var(--color-info-foreground)">Aa</div><div class="info">info / info-foreground<br><code>#1D4ED8 / #FFFFFF &middot; 6.7:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-muted);color:var(--color-muted-foreground)">Aa</div><div class="info">muted / muted-foreground<br><code>#F4F4F4 / #5E5E5E &middot; 5.9:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-popover);color:var(--color-popover-foreground)">Aa</div><div class="info">popover / popover-foreground<br><code>#FFFFFF / #1A1A1A &middot; 17.4:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-primary);color:var(--color-primary-foreground)">Aa</div><div class="info">primary / primary-foreground<br><code>#F9A11B / #000000 &middot; 10.14:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-secondary);color:var(--color-secondary-foreground)">Aa</div><div class="info">secondary / secondary-foreground<br><code>#47118D / #FFFFFF &middot; 12.12:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-success);color:var(--color-success-foreground)">Aa</div><div class="info">success / success-foreground<br><code>#15803D / #FFFFFF &middot; 5.02:1</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-warning);color:var(--color-warning-foreground)">Aa</div><div class="info">warning / warning-foreground<br><code>#B45309 / #FFFFFF &middot; 5.02:1</code></div></div>
+    </div>
+    <p class="section-note">Unpaired structural roles &mdash; no foreground pairing (hairline, control border, focus ring, chart series).</p>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:var(--color-border);color:var(--color-foreground)">border</div><div class="info">border <span class="muted">(unpaired)</span><br><code>#D2D2D7</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-input);color:var(--color-foreground)">input</div><div class="info">input <span class="muted">(unpaired)</span><br><code>#E3E6E8</code></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--color-ring);color:var(--color-foreground)">ring</div><div class="info">ring <span class="muted">(unpaired)</span><br><code>#47118D</code></div></div>
+    </div>
+  </section>
+  <section aria-labelledby="s-type">
+    <h2 class="kicker" id="s-type">Typography &mdash; the size ramp</h2>
+    <div class="type-row"><span class="tag meta">micro &middot; 11px</span><span style="font-size:var(--font-size-micro)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">caption &middot; 12px</span><span style="font-size:var(--font-size-caption)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">xs &middot; 12px</span><span style="font-size:var(--font-size-xs)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">body &middot; 14px</span><span style="font-size:var(--font-size-body)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">sm &middot; 14px</span><span style="font-size:var(--font-size-sm)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">body-lg &middot; 16px</span><span style="font-size:var(--font-size-body-lg)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">md &middot; 16px</span><span style="font-size:var(--font-size-md)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">title &middot; 16px</span><span style="font-size:var(--font-size-title)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">h2 &middot; 18px</span><span style="font-size:var(--font-size-h2)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">lg &middot; 18px</span><span style="font-size:var(--font-size-lg)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">h1 &middot; 20px</span><span style="font-size:var(--font-size-h1)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">4xl &middot; 24px</span><span style="font-size:var(--font-size-4xl)">The quick brown fox jumps over the lazy dog</span></div>
+    <div class="type-row"><span class="tag meta">display &middot; 24px</span><span style="font-size:var(--font-size-display)">The quick brown fox jumps over the lazy dog</span></div>
+  </section>
+  <section aria-labelledby="s-shape">
+    <h2 class="kicker" id="s-shape">Shape &amp; depth</h2>
+    <div class="chips">
+      <div class="rchip" style="border-radius:var(--radius-button)">radius-button &middot; 8px</div>
+      <div class="rchip" style="border-radius:var(--radius-card)">radius-card &middot; 12px</div>
+      <div class="rchip" style="border-radius:var(--radius-full)">radius-full &middot; 9999px</div>
+      <div class="rchip" style="border-radius:var(--radius-lg)">radius-lg &middot; 12px</div>
+      <div class="rchip" style="border-radius:var(--radius-md)">radius-md &middot; 8px</div>
+      <div class="rchip" style="border-radius:var(--radius-pill)">radius-pill &middot; 9999px</div>
+      <div class="rchip" style="border-radius:var(--radius-sm)">radius-sm &middot; 4px</div>
+    </div>
+  </section>
+  <section aria-labelledby="s-motion">
+    <h2 class="kicker" id="s-motion">Motion &mdash; durations</h2>
+    <div class="chips">
+      <div class="dchip">duration.base &middot; 240ms</div>
+      <div class="dchip">duration.fast &middot; 150ms</div>
+      <div class="dchip">duration.slow &middot; 360ms</div>
+    </div>
+  </section>
+  <section aria-labelledby="s-components">
+    <h2 class="kicker" id="s-components">Components &mdash; from the registry</h2>
+    <p class="section-note">No components registered in this design system.</p>
+    <p class="section-note">Registered without preview markup: Action, Airport, Back, Bottom navigation, Brand 3.0 / Button, Brand 3.0 / Consent Checkbox, Brand/Logo GOCheap, Button, Button Small, Button/Primary Orange, Button/Secondary Indigo, Complete info, Compliance/Consent Checkbox (Unchecked), Compliance/Legal Entity Strip, Compliance/Sensitive Data Banner, Compliance/Verified Driver Badge, Component 1/Mess, Dịch vụ, Driver, Finding-Driver, History, History/Location, Icons, Icons / T3.2025, Input, Loại dịch vụ, Member Voucher, Membership, Menu icon, Method, Method logo, Nav/App Header, Nav/Bottom Customer, Nav/Bottom Driver, News, News / T3.2025, Noti, Package, Pick up location, Popup, Result, Service, Status, Switch, System/StatusBar iOS, Tab, Text Fields, Voucher.</p>
+  </section>
+  <footer class="foot">
+    <p class="meta">Generated by <code>ui ds preview</code> from the compiled design system &middot; registry D5pVThbuiQzQ</p>
+  </footer>
+</main>
+</body>
+</html>

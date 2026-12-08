@@ -1,0 +1,12 @@
+{
+  "answers": [
+    {
+      "fingerprint": "b47d69d6951b818e5c04b2221356016921ba0f99ebedbe4cd6900ba3655fe4ad",
+      "choice": ["review-individually"],
+      "members": {
+        "plans/01-figma-ds-onboard/ingest-after/registry/shards": "drop",
+        "plans/01-figma-ds-onboard/ingest-baseline/registry/shards": "drop"
+      }
+    }
+  ]
+}

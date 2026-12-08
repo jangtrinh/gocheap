@@ -1,0 +1,923 @@
+{
+  "components": [
+    {
+      "id": "441:22638",
+      "key": "2e81f3e0261f8dcc0e34a53062f7ff68e631e402",
+      "name": "News",
+      "type": "COMPONENT",
+      "page": {
+        "id": "410:16684",
+        "name": "T3.2025"
+      }
+    },
+    {
+      "id": "448:22808",
+      "key": "6658de9d1844f922d283741da73bb0a82a2e59f9",
+      "name": "Icons",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "410:16684",
+        "name": "T3.2025"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Accessories",
+          "Cleaning",
+          "Health",
+          "Insurance",
+          "Legal",
+          "Maintance",
+          "Mechanic",
+          "Parking",
+          "Purchase",
+          "Travel",
+          "Mua xe cũ",
+          "Đầu tư",
+          "Clb"
+        ]
+      }
+    },
+    {
+      "id": "530:2375",
+      "key": "3f92675358c8af04985819829d64a25ce4ee9b82",
+      "name": "Menu icon",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "410:16684",
+        "name": "T3.2025"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "History",
+          "Home",
+          "Noti",
+          "Profile",
+          "Promotion",
+          "Chat1",
+          "Variant10",
+          "Variant11",
+          "Variant12",
+          "Variant7",
+          "Variant8",
+          "Variant9"
+        ]
+      }
+    },
+    {
+      "id": "536:2606",
+      "key": "3a5cb157832c05d04fd73904bd87c8c3c92e1f87",
+      "name": "Component 1/Mess",
+      "type": "COMPONENT",
+      "page": {
+        "id": "410:16684",
+        "name": "T3.2025"
+      }
+    },
+    {
+      "id": "650:19222",
+      "key": "78488f1ba281b79a02e6ca9241b9dde5e19090c6",
+      "name": "Action",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "410:16684",
+        "name": "T3.2025"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Icon"
+        ]
+      }
+    },
+    {
+      "id": "5009:16607",
+      "key": "d61bb6c596de7eab6ac7bac3d170688049b6f74b",
+      "name": "Brand/Logo GOCheap",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16634",
+      "key": "c28c37cfa619ff687e5e21a83978f92650c793c0",
+      "name": "System/StatusBar iOS",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16646",
+      "key": "cee1a07cee540dfba0e540d97ffbee3a75c2c26f",
+      "name": "Nav/App Header",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16652",
+      "key": "81be0553862e2738e737ee1c3520a300a05f7c4e",
+      "name": "Button/Primary Orange",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16654",
+      "key": "ef6bbf7e7b222b02bb30677d29ba84b8aeb2c617",
+      "name": "Button/Secondary Indigo",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16656",
+      "key": "4e6b5a489543a5edc487b23b2168a6242d70dc7e",
+      "name": "Compliance/Sensitive Data Banner",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16663",
+      "key": "f7a241a597a502d8bae2e87e01da10562ec46ddf",
+      "name": "Compliance/Consent Checkbox (Unchecked)",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16666",
+      "key": "eff5ed32592d70925bf69760cf40bd8eb83e5f70",
+      "name": "Nav/Bottom Customer",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16685",
+      "key": "ae6f788d61a27d913bf4d81436985fd1c45fd1e5",
+      "name": "Nav/Bottom Driver",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16709",
+      "key": "9e0bc31fba958a89095ff2d4522dd4ae718cfbfa",
+      "name": "Compliance/Verified Driver Badge",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "5009:16714",
+      "key": "85def6724ff9a756941e281a17e8ca4d20334c78",
+      "name": "Compliance/Legal Entity Strip",
+      "type": "COMPONENT",
+      "page": {
+        "id": "0:1",
+        "name": "Design"
+      }
+    },
+    {
+      "id": "2:32346",
+      "key": "ae640e35c17ec5440f53598e8bdb9db8afa6f94f",
+      "name": "Dịch vụ ",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Lái xe hộ",
+          "Xe SB",
+          "Xe HĐ"
+        ]
+      }
+    },
+    {
+      "id": "8:14053",
+      "key": "ea95d69e5f64f0e2e2f9f5898142d3919cea8413",
+      "name": "Icons",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Back",
+          "Calendar",
+          "Call",
+          "Camera",
+          "Card",
+          "Check",
+          "Clock",
+          "Cmt",
+          "Delete",
+          "Discount",
+          "Edit",
+          "Email",
+          "Female",
+          "Filter",
+          "Gift",
+          "Home",
+          "Like",
+          "Location",
+          "Love",
+          "Male",
+          "Member",
+          "Money",
+          "My Vehicle",
+          "Noti",
+          "Paper",
+          "Play",
+          "Point",
+          "Profile",
+          "Setting",
+          "Star",
+          "Support",
+          "Tag",
+          "Wallet",
+          "Down",
+          "Check1",
+          "Change",
+          "Location1",
+          "My Location",
+          "Close",
+          "Variant40",
+          "Search",
+          "MMenu",
+          "Copy",
+          "Banking",
+          "Variant45",
+          "Timing",
+          "Plus",
+          "Off",
+          "Up",
+          "Right1"
+        ]
+      }
+    },
+    {
+      "id": "31:17801",
+      "key": "53059506a9576725061549124564c67906d85c14",
+      "name": "Back",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "32:14704",
+      "key": "38a413de628bf20182121e4048eec4ae06d31c93",
+      "name": "Switch",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Off",
+          "On"
+        ]
+      }
+    },
+    {
+      "id": "37:23758",
+      "key": "a9eb64cd1bb25acfc4577f31944114e0562e8ca0",
+      "name": "Icon fill",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "To",
+          "My locatio",
+          "Call",
+          "Sale",
+          "Change UI",
+          "Birthday",
+          "Noctice",
+          "L-Purple",
+          "Chat",
+          "FAQ",
+          "hotline"
+        ]
+      }
+    },
+    {
+      "id": "2:31153",
+      "key": "d011c69003d92a813c2d30fa5c53a30d2021698d",
+      "name": "News",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "2:30964",
+      "key": "db6091b5478d93fed3256b67f33ae97024b36626",
+      "name": "Text Fields",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Disable",
+          "Pressing",
+          "Filled",
+          "Note",
+          "Note P"
+        ]
+      }
+    },
+    {
+      "id": "8:14353",
+      "key": "b1429606490d9a33bbdaf1aed772d183a8974cf4",
+      "name": "Bottom navigation",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "8:16242",
+      "key": "3308b7d2c52d22e40b9fb829a1fd806a6024e933",
+      "name": "Service",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Default"
+        ]
+      }
+    },
+    {
+      "id": "25:16408",
+      "key": "9935924318ad8d96a9351654b5e1bb81d29570a9",
+      "name": "Loại dịch vụ",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Default"
+        ]
+      }
+    },
+    {
+      "id": "31:18357",
+      "key": "7100cb3e56f54e8f5184c6debccae1828e046d13",
+      "name": "Tab",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "2",
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "32:12071",
+      "key": "58d24fb678c3a9ab2f69d194a8517520f55ec47b",
+      "name": "Airport",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "32:13781",
+      "key": "715c08675a8f36557f7807a0c3c71be632298bb3",
+      "name": "Result",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose time"
+        ]
+      }
+    },
+    {
+      "id": "31:14365",
+      "key": "e68935efd03b7cf509a7e7b98788313db403baa5",
+      "name": "Voucher",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "31:14673",
+      "key": "8fccf11a0488d6ffa4a9e76a3a3095fc9a7e69d2",
+      "name": "Button Small",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose"
+        ]
+      }
+    },
+    {
+      "id": "31:14736",
+      "key": "dc52d5a77603055530a39e5eb105c78b46e52bab",
+      "name": "Input",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Pressing",
+          "Typing",
+          "Filled"
+        ]
+      }
+    },
+    {
+      "id": "31:15776",
+      "key": "666ca74791675d3ae85bbb5ab68e9b3f66d4b1c8",
+      "name": "Popup",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "22:10620",
+      "key": "1ccd0c8dacfefea6362d499d3b74dc1875e1cbb8",
+      "name": "Pick up location",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "My Location"
+        ]
+      }
+    },
+    {
+      "id": "34:18927",
+      "key": "4ce5a36c4a425bb91d05599fd39879488c82ee25",
+      "name": "Driver",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Mpa",
+          "Icon",
+          "Xe HĐ"
+        ]
+      }
+    },
+    {
+      "id": "34:20215",
+      "key": "ebe213edf47e5372d8755643e69087298e1baad4",
+      "name": "Complete info",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Driver",
+          "Info",
+          "Payment",
+          "Rating",
+          "Rate",
+          "My car",
+          "Rent Vehicle"
+        ]
+      }
+    },
+    {
+      "id": "34:20425",
+      "key": "3a1027ca6cff6ae65b6352fc6b8b062eec3e8c26",
+      "name": "Finding-Driver",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Button",
+          "Code",
+          "Fee",
+          "Finding",
+          "distance",
+          "Vehicle",
+          "Driver is coming",
+          "Xe HĐ",
+          "LXH"
+        ]
+      }
+    },
+    {
+      "id": "34:23697",
+      "key": "3058d32a04844e852efbc5e57c8864095ec948c5",
+      "name": "Status",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Done",
+          "Cancel"
+        ]
+      }
+    },
+    {
+      "id": "34:23939",
+      "key": "8e0f40fc5fc931e132cdabffa4622af57c9ba028",
+      "name": "History",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Done",
+          "Cancel"
+        ]
+      }
+    },
+    {
+      "id": "42:36277",
+      "key": "8e128e49f9987c3bc350c677b216447bc9e687e7",
+      "name": "History/Location",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      }
+    },
+    {
+      "id": "34:24632",
+      "key": "e03899f5636070f2033cbeabbff3f55999ab1339",
+      "name": "Noti",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Read",
+          "Unread"
+        ]
+      }
+    },
+    {
+      "id": "36:15778",
+      "key": "6d07c0095be2334140614abfdc7f6435e2bac379",
+      "name": "Button",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "2",
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "36:16089",
+      "key": "a74ef90d2e90423cde0af63c8e0ed1a935e1b85b",
+      "name": "Icon",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Icon",
+          "Logo"
+        ]
+      }
+    },
+    {
+      "id": "58:18754",
+      "key": "8229d9c1fd387abfa5eea2547e9911d3b1b66a34",
+      "name": "Member vovuhcer",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Out of stock"
+        ]
+      }
+    },
+    {
+      "id": "42:47785",
+      "key": "7ab409662bd17c9486bae83523294a318513bcc2",
+      "name": "Package",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "4",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "id": "261:18458",
+      "key": "33de7b526d4abd62dc5e74598ba2b726309764cf",
+      "name": "Method logo",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Apple",
+          "Momo",
+          "Zalo",
+          "Cash",
+          "VN Pay",
+          "VVP",
+          "Vietcom",
+          "Credit",
+          "Credit-Add"
+        ]
+      }
+    },
+    {
+      "id": "261:18535",
+      "key": "eda65fc14fe098224032ad8a358c6f1adb4ff792",
+      "name": "Method",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Components"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose",
+          "Icon"
+        ]
+      }
+    },
+    {
+      "id": "42:45523",
+      "key": "a98c60d9b6bbaf71f9033bf61696c88307587b81",
+      "name": "Membership",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "22:12497",
+        "name": "Archive"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Sắp HH-Năm2",
+          "Member-Tháng",
+          "VIP Member-Tháng",
+          "Member-Năm",
+          "VIP Member-Năm",
+          "Sắp HH-Tháng",
+          "Sắpp H-Năm1"
+        ]
+      }
+    }
+  ],
+  "tokens": [],
+  "styles": [
+    {
+      "id": "S:8741c4b818fce44907cd36005b3df0730cd1fca6,",
+      "name": "Gradient/GO Yellow",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:3d63cdc3cef72e2820368b5278da8576528a303c,",
+      "name": "Gradient/GO Blue-Violet",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:e9ae2b46ebccb6174572d5d63c1da4ef46eb905a,",
+      "name": "Secondary/P2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:992adfa70427d22e448ae55c669e1d3ec6970234,",
+      "name": "Secondary/P1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:df5debc8502b7e1f949e22d5e06f7cd812180b44,",
+      "name": "Secondary/Y2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:84f9dbe5be0ffefe5c60768ce22dddc9fffffb06,",
+      "name": "Secondary/Y1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:d34ea1f1c8d019ea9d6b43a696ec4256dcb32f36,",
+      "name": "Primary/White",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:48b8f4ac1ea08772e9ac12b327cd183c8ed0a99d,",
+      "name": "Primary/Black",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:c6c714261466691735da89a15caf4915b3a62859,",
+      "name": "Primary/Yellow",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:5ba41a87c03664379dfda3d2f35c8980d8ba7b92,",
+      "name": "Gray/1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:13bbd1d248720f6f10cbcdd816302281c4bcf94a,",
+      "name": "Gray/2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:717c9a22e7de783c580eef46d07bc265dcadcfbf,",
+      "name": "Gray/3",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:ba25fbe86d2a9c0a1a044fd4344fe6adce750626,",
+      "name": "Gray/4",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:9a75fc4b7565e4f197eb3837faa3d39950c92a5d,",
+      "name": "Gray/5",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:41c61b7352498e78d3dd7232badda693f5423f6f,",
+      "name": "Bg/Button",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:617a2c4a2757bd868891bb13099ad668d02539f9,",
+      "name": "Line/1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:4d79e706f82e8d8fa6dbefd84eb2cdbd849d25ac,",
+      "name": "Title1/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:833cc8f95206d60a2f623865ef0fceb153152d92,",
+      "name": "Title1/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:30c218722add802f16164b5df4ddc4e0d0a23f85,",
+      "name": "Small text/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:ad596cdcda188507e1b99e0d7b301d5cb6741634,",
+      "name": "Small text/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:5d10adc41fe0a59cb85941cb51fab6d79f1690ed,",
+      "name": "Body 14px/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:782f7754187eac78cccc0cf7cb36c20338f4025e,",
+      "name": "Body 14px/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:f03b5fdc1b5add2c981f587b9a654aa76a875a63,",
+      "name": "Body 16px/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:0d858f7e7518f7ef2ccdfbc4828c10218e638de1,",
+      "name": "Body 16px/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:a0de7f90f69a0daa952560be383e1d9e6dccf557,",
+      "name": "Body 16px/Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:f6e7c06636e157cd010f0d9488e7f35389ee580b,",
+      "name": "Body 16px/Light",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:98ce471aaf7b79aa1fec0a84c68210f88fccaac7,",
+      "name": "Subtitle/Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:52285fc1013d48dfe47ead09ebda0be1e361bad7,",
+      "name": "Headline/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:192a7dba6bd04e527736e4611e0ad122f1ddb222,",
+      "name": "Headline1/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:6bb9731260dbe81051be46deedc13acb5b1ba6de,",
+      "name": "Headline1/Semibold",
+      "type": "TEXT"
+    }
+  ],
+  "counts": {
+    "components": 48,
+    "tokens": 0,
+    "styles": 30
+  }
+}

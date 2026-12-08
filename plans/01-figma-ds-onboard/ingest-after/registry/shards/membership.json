@@ -1,0 +1,17 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Sắp HH-Năm2,Member-Tháng,VIP Member-Tháng,Member-Năm,VIP Member-Năm,Sắp HH-Tháng,Sắpp H-Năm1)",
+  "markup": "",
+  "name": "Membership",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Member-Năm",
+    "Property 1=Member-Tháng",
+    "Property 1=Sắp HH-Năm2",
+    "Property 1=Sắp HH-Tháng",
+    "Property 1=Sắpp H-Năm1",
+    "Property 1=VIP Member-Năm",
+    "Property 1=VIP Member-Tháng"
+  ]
+}

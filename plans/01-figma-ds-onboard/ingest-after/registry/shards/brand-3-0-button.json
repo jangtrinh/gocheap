@@ -1,0 +1,14 @@
+{
+  "category": "Brand 3.0",
+  "description": "Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)",
+  "markup": "",
+  "name": "Brand 3.0 / Button",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "State=Default",
+    "State=Disabled",
+    "Tone=Primary",
+    "Tone=Secondary"
+  ]
+}

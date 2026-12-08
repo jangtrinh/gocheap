@@ -1,0 +1,2662 @@
+{
+  "file": {
+    "fileName": "GOCheap - Audit by JANG",
+    "pages": [
+      "Cover",
+      "---------------",
+      "T3.2025",
+      "-----------------",
+      "Design",
+      "Components",
+      "Archive"
+    ],
+    "skippedPages": []
+  },
+  "counts": {
+    "masters": 48,
+    "sets": 28,
+    "standalone": 20,
+    "icons": 0,
+    "screens": 0,
+    "variants": 169,
+    "instancesTallied": 2468,
+    "unresolvedUsage": 0
+  },
+  "components": [
+    {
+      "name": "Icons",
+      "id": "448:22808",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 13,
+      "section": null,
+      "pageName": "T3.2025",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [
+        {
+          "id": "448:22807",
+          "name": "Property 1=Insurance",
+          "axisValues": {
+            "Property 1": "Insurance"
+          },
+          "usageCount": 9
+        },
+        {
+          "id": "448:22802",
+          "name": "Property 1=Legal",
+          "axisValues": {
+            "Property 1": "Legal"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "448:22806",
+          "name": "Property 1=Maintance",
+          "axisValues": {
+            "Property 1": "Maintance"
+          },
+          "usageCount": 9
+        },
+        {
+          "id": "448:22805",
+          "name": "Property 1=Accessories",
+          "axisValues": {
+            "Property 1": "Accessories"
+          },
+          "usageCount": 17
+        },
+        {
+          "id": "448:22803",
+          "name": "Property 1=Health",
+          "axisValues": {
+            "Property 1": "Health"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "448:22801",
+          "name": "Property 1=Mechanic",
+          "axisValues": {
+            "Property 1": "Mechanic"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "448:22804",
+          "name": "Property 1=Cleaning",
+          "axisValues": {
+            "Property 1": "Cleaning"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "448:22800",
+          "name": "Property 1=Parking",
+          "axisValues": {
+            "Property 1": "Parking"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "448:22799",
+          "name": "Property 1=Purchase",
+          "axisValues": {
+            "Property 1": "Purchase"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "505:25646",
+          "name": "Property 1=Travel",
+          "axisValues": {
+            "Property 1": "Travel"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "582:660",
+          "name": "Property 1=Mua xe cũ",
+          "axisValues": {
+            "Property 1": "Mua xe cũ"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "582:705",
+          "name": "Property 1=Đầu tư",
+          "axisValues": {
+            "Property 1": "Đầu tư"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "582:743",
+          "name": "Property 1=Clb",
+          "axisValues": {
+            "Property 1": "Clb"
+          },
+          "usageCount": 10
+        }
+      ],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages (variants show 88 doc-wide instances — verify before delete)"
+        },
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "duplicate-name",
+          "severity": "error",
+          "detail": "name \"Icons\" shared by 2 components"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Icons",
+      "id": "8:14053",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 50,
+      "section": "Icons",
+      "pageName": "Components",
+      "usageCount": 723,
+      "usagePages": [
+        "T3.2025",
+        "Design",
+        "Components",
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "8:14045",
+          "name": "Property 1=Point",
+          "axisValues": {
+            "Property 1": "Point"
+          },
+          "usageCount": 58
+        },
+        {
+          "id": "8:14051",
+          "name": "Property 1=Love",
+          "axisValues": {
+            "Property 1": "Love"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14050",
+          "name": "Property 1=Tag",
+          "axisValues": {
+            "Property 1": "Tag"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14049",
+          "name": "Property 1=Back",
+          "axisValues": {
+            "Property 1": "Back"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "8:14044",
+          "name": "Property 1=My Vehicle",
+          "axisValues": {
+            "Property 1": "My Vehicle"
+          },
+          "usageCount": 17
+        },
+        {
+          "id": "8:14047",
+          "name": "Property 1=Support",
+          "axisValues": {
+            "Property 1": "Support"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14046",
+          "name": "Property 1=Camera",
+          "axisValues": {
+            "Property 1": "Camera"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14040",
+          "name": "Property 1=Edit",
+          "axisValues": {
+            "Property 1": "Edit"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14052",
+          "name": "Property 1=Check",
+          "axisValues": {
+            "Property 1": "Check"
+          },
+          "usageCount": 32
+        },
+        {
+          "id": "8:14043",
+          "name": "Property 1=Gift",
+          "axisValues": {
+            "Property 1": "Gift"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14042",
+          "name": "Property 1=Member",
+          "axisValues": {
+            "Property 1": "Member"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "36:16599",
+          "name": "Property 1=Copy",
+          "axisValues": {
+            "Property 1": "Copy"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "58:15304",
+          "name": "Property 1=Banking",
+          "axisValues": {
+            "Property 1": "Banking"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14038",
+          "name": "Property 1=Call",
+          "axisValues": {
+            "Property 1": "Call"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14037",
+          "name": "Property 1=Male",
+          "axisValues": {
+            "Property 1": "Male"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14039",
+          "name": "Property 1=Female",
+          "axisValues": {
+            "Property 1": "Female"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "8:14041",
+          "name": "Property 1=Money",
+          "axisValues": {
+            "Property 1": "Money"
+          },
+          "usageCount": 34
+        },
+        {
+          "id": "8:14036",
+          "name": "Property 1=Discount",
+          "axisValues": {
+            "Property 1": "Discount"
+          },
+          "usageCount": 34
+        },
+        {
+          "id": "8:14034",
+          "name": "Property 1=Delete",
+          "axisValues": {
+            "Property 1": "Delete"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "36:15341",
+          "name": "Property 1=MMenu",
+          "axisValues": {
+            "Property 1": "MMenu"
+          },
+          "usageCount": 14
+        },
+        {
+          "id": "58:16380",
+          "name": "Property 1=Variant45",
+          "axisValues": {
+            "Property 1": "Variant45"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14033",
+          "name": "Property 1=Profile",
+          "axisValues": {
+            "Property 1": "Profile"
+          },
+          "usageCount": 15
+        },
+        {
+          "id": "8:14030",
+          "name": "Property 1=Clock",
+          "axisValues": {
+            "Property 1": "Clock"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14029",
+          "name": "Property 1=Cmt",
+          "axisValues": {
+            "Property 1": "Cmt"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14035",
+          "name": "Property 1=Card",
+          "axisValues": {
+            "Property 1": "Card"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14032",
+          "name": "Property 1=Email",
+          "axisValues": {
+            "Property 1": "Email"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "8:14031",
+          "name": "Property 1=Calendar",
+          "axisValues": {
+            "Property 1": "Calendar"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "31:17765",
+          "name": "Property 1=Variant40",
+          "axisValues": {
+            "Property 1": "Variant40"
+          },
+          "usageCount": 88
+        },
+        {
+          "id": "8:14028",
+          "name": "Property 1=Like",
+          "axisValues": {
+            "Property 1": "Like"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14027",
+          "name": "Property 1=Setting",
+          "axisValues": {
+            "Property 1": "Setting"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14026",
+          "name": "Property 1=Filter",
+          "axisValues": {
+            "Property 1": "Filter"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14025",
+          "name": "Property 1=Paper",
+          "axisValues": {
+            "Property 1": "Paper"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "8:14023",
+          "name": "Property 1=Noti",
+          "axisValues": {
+            "Property 1": "Noti"
+          },
+          "usageCount": 13
+        },
+        {
+          "id": "8:14141",
+          "name": "Property 1=Down",
+          "axisValues": {
+            "Property 1": "Down"
+          },
+          "usageCount": 88
+        },
+        {
+          "id": "14:10346",
+          "name": "Property 1=Change",
+          "axisValues": {
+            "Property 1": "Change"
+          },
+          "usageCount": 27
+        },
+        {
+          "id": "25:17705",
+          "name": "Property 1=Close",
+          "axisValues": {
+            "Property 1": "Close"
+          },
+          "usageCount": 31
+        },
+        {
+          "id": "32:12604",
+          "name": "Property 1=Search",
+          "axisValues": {
+            "Property 1": "Search"
+          },
+          "usageCount": 6
+        },
+        {
+          "id": "8:14022",
+          "name": "Property 1=Location",
+          "axisValues": {
+            "Property 1": "Location"
+          },
+          "usageCount": 17
+        },
+        {
+          "id": "8:14021",
+          "name": "Property 1=Play",
+          "axisValues": {
+            "Property 1": "Play"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14024",
+          "name": "Property 1=Star",
+          "axisValues": {
+            "Property 1": "Star"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14048",
+          "name": "Property 1=Wallet",
+          "axisValues": {
+            "Property 1": "Wallet"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "8:14020",
+          "name": "Property 1=Home",
+          "axisValues": {
+            "Property 1": "Home"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "8:14197",
+          "name": "Property 1=Check1",
+          "axisValues": {
+            "Property 1": "Check1"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "22:10516",
+          "name": "Property 1=Location1",
+          "axisValues": {
+            "Property 1": "Location1"
+          },
+          "usageCount": 55
+        },
+        {
+          "id": "22:10571",
+          "name": "Property 1=My Location",
+          "axisValues": {
+            "Property 1": "My Location"
+          },
+          "usageCount": 20
+        },
+        {
+          "id": "58:18317",
+          "name": "Property 1=Timing",
+          "axisValues": {
+            "Property 1": "Timing"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "426:22387",
+          "name": "Property 1=Plus",
+          "axisValues": {
+            "Property 1": "Plus"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "466:23912",
+          "name": "Property 1=Off",
+          "axisValues": {
+            "Property 1": "Off"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "498:25373",
+          "name": "Property 1=Up",
+          "axisValues": {
+            "Property 1": "Up"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "546:18196",
+          "name": "Property 1=Right1",
+          "axisValues": {
+            "Property 1": "Right1"
+          },
+          "usageCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "duplicate-name",
+          "severity": "error",
+          "detail": "name \"Icons\" shared by 2 components"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "10 of 50 variants have 0 doc-wide instances: Property 1=Love, Property 1=Tag, Property 1=Clock, Property 1=Cmt, Property 1=Card, Property 1=Calendar, Property 1=Filter, Property 1=Play, Property 1=Star, Property 1=Wallet"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "id": "36:15778",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [
+        {
+          "id": "36:15777",
+          "name": "Property 1=1",
+          "axisValues": {
+            "Property 1": "1"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "36:15776",
+          "name": "Property 1=2",
+          "axisValues": {
+            "Property 1": "2"
+          },
+          "usageCount": 4
+        }
+      ],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages (variants show 8 doc-wide instances — verify before delete)"
+        },
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Icon",
+      "id": "36:16089",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [
+        {
+          "id": "36:16088",
+          "name": "Property 1=Logo",
+          "axisValues": {
+            "Property 1": "Logo"
+          },
+          "usageCount": 28
+        },
+        {
+          "id": "36:16087",
+          "name": "Property 1=Icon",
+          "axisValues": {
+            "Property 1": "Icon"
+          },
+          "usageCount": 0
+        }
+      ],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages (variants show 28 doc-wide instances — verify before delete)"
+        },
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Membership",
+      "id": "42:45523",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 7,
+      "section": null,
+      "pageName": "Archive",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [
+        {
+          "id": "42:45558",
+          "name": "Property 1=Member-Tháng",
+          "axisValues": {
+            "Property 1": "Member-Tháng"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45606",
+          "name": "Property 1=VIP Member-Tháng",
+          "axisValues": {
+            "Property 1": "VIP Member-Tháng"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45583",
+          "name": "Property 1=Member-Năm",
+          "axisValues": {
+            "Property 1": "Member-Năm"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45811",
+          "name": "Property 1=VIP Member-Năm",
+          "axisValues": {
+            "Property 1": "VIP Member-Năm"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45524",
+          "name": "Property 1=Sắp HH-Tháng",
+          "axisValues": {
+            "Property 1": "Sắp HH-Tháng"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45704",
+          "name": "Property 1=Sắpp H-Năm1",
+          "axisValues": {
+            "Property 1": "Sắpp H-Năm1"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "42:45856",
+          "name": "Property 1=Sắp HH-Năm2",
+          "axisValues": {
+            "Property 1": "Sắp HH-Năm2"
+          },
+          "usageCount": 0
+        }
+      ],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Menu icon",
+      "id": "530:2375",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 12,
+      "section": null,
+      "pageName": "T3.2025",
+      "usageCount": 24,
+      "usagePages": [
+        "T3.2025"
+      ],
+      "variants": [
+        {
+          "id": "530:2374",
+          "name": "Property 1=Home",
+          "axisValues": {
+            "Property 1": "Home"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "760:28568",
+          "name": "Property 1=Variant12",
+          "axisValues": {
+            "Property 1": "Variant12"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "530:2372",
+          "name": "Property 1=History",
+          "axisValues": {
+            "Property 1": "History"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "760:28572",
+          "name": "Property 1=Variant11",
+          "axisValues": {
+            "Property 1": "Variant11"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "530:2373",
+          "name": "Property 1=Noti",
+          "axisValues": {
+            "Property 1": "Noti"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "760:28578",
+          "name": "Property 1=Variant10",
+          "axisValues": {
+            "Property 1": "Variant10"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "530:2371",
+          "name": "Property 1=Profile",
+          "axisValues": {
+            "Property 1": "Profile"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "760:28582",
+          "name": "Property 1=Variant9",
+          "axisValues": {
+            "Property 1": "Variant9"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "536:2623",
+          "name": "Property 1=Promotion",
+          "axisValues": {
+            "Property 1": "Promotion"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "760:28586",
+          "name": "Property 1=Variant8",
+          "axisValues": {
+            "Property 1": "Variant8"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "536:2639",
+          "name": "Property 1=Chat1",
+          "axisValues": {
+            "Property 1": "Chat1"
+          },
+          "usageCount": 9
+        },
+        {
+          "id": "760:28592",
+          "name": "Property 1=Variant7",
+          "axisValues": {
+            "Property 1": "Variant7"
+          },
+          "usageCount": 0
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "7 of 12 variants have 0 doc-wide instances: Property 1=Variant12, Property 1=Variant11, Property 1=Noti, Property 1=Variant10, Property 1=Variant9, Property 1=Variant8, Property 1=Variant7"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Method logo",
+      "id": "261:18458",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 9,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 17,
+      "usagePages": [
+        "Design",
+        "Components"
+      ],
+      "variants": [
+        {
+          "id": "261:18457",
+          "name": "Property 1=Apple",
+          "axisValues": {
+            "Property 1": "Apple"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "261:18472",
+          "name": "Property 1=Cash",
+          "axisValues": {
+            "Property 1": "Cash"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "261:18482",
+          "name": "Property 1=VN Pay",
+          "axisValues": {
+            "Property 1": "VN Pay"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "261:18611",
+          "name": "Property 1=VVP",
+          "axisValues": {
+            "Property 1": "VVP"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "261:18617",
+          "name": "Property 1=Vietcom",
+          "axisValues": {
+            "Property 1": "Vietcom"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "261:18646",
+          "name": "Property 1=Credit",
+          "axisValues": {
+            "Property 1": "Credit"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "266:18857",
+          "name": "Property 1=Credit-Add",
+          "axisValues": {
+            "Property 1": "Credit-Add"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "261:18456",
+          "name": "Property 1=Momo",
+          "axisValues": {
+            "Property 1": "Momo"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "261:18455",
+          "name": "Property 1=Zalo",
+          "axisValues": {
+            "Property 1": "Zalo"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "1 of 9 variants have 0 doc-wide instances: Property 1=Vietcom"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Result",
+      "id": "32:13781",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 2,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "32:13780",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "32:13779",
+          "name": "Property 1=Choose time",
+          "axisValues": {
+            "Property 1": "Choose time"
+          },
+          "usageCount": 0
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "1 of 2 variants have 0 doc-wide instances: Property 1=Choose time"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Status",
+      "id": "34:23697",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [
+        {
+          "id": "34:23696",
+          "name": "Property 1=Cancel",
+          "axisValues": {
+            "Property 1": "Cancel"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "34:23695",
+          "name": "Property 1=Done",
+          "axisValues": {
+            "Property 1": "Done"
+          },
+          "usageCount": 3
+        }
+      ],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages (variants show 6 doc-wide instances — verify before delete)"
+        },
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Tab",
+      "id": "31:18357",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 10,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "31:18356",
+          "name": "Property 1=1",
+          "axisValues": {
+            "Property 1": "1"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "31:18355",
+          "name": "Property 1=2",
+          "axisValues": {
+            "Property 1": "2"
+          },
+          "usageCount": 0
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "1 of 2 variants have 0 doc-wide instances: Property 1=2"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Text Fields",
+      "id": "2:30964",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 6,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 66,
+      "usagePages": [
+        "T3.2025",
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "2:30963",
+          "name": "Property 1=Filled",
+          "axisValues": {
+            "Property 1": "Filled"
+          },
+          "usageCount": 24
+        },
+        {
+          "id": "2:30961",
+          "name": "Property 1=Pressing",
+          "axisValues": {
+            "Property 1": "Pressing"
+          },
+          "usageCount": 14
+        },
+        {
+          "id": "2:30962",
+          "name": "Property 1=Disable",
+          "axisValues": {
+            "Property 1": "Disable"
+          },
+          "usageCount": 0
+        },
+        {
+          "id": "2:30960",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 16
+        },
+        {
+          "id": "42:35797",
+          "name": "Property 1=Note",
+          "axisValues": {
+            "Property 1": "Note"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "42:35980",
+          "name": "Property 1=Note P",
+          "axisValues": {
+            "Property 1": "Note P"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "dead-variants",
+          "severity": "warning",
+          "detail": "1 of 6 variants have 0 doc-wide instances: Property 1=Disable"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Action",
+      "id": "650:19222",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": null,
+      "pageName": "T3.2025",
+      "usageCount": 9,
+      "usagePages": [
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "650:19221",
+          "name": "Property 1=Choose",
+          "axisValues": {
+            "Property 1": "Choose"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "650:19220",
+          "name": "Property 1=Icon",
+          "axisValues": {
+            "Property 1": "Icon"
+          },
+          "usageCount": 6
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Button Small",
+      "id": "31:14673",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 15,
+      "usagePages": [
+        "Design",
+        "Components"
+      ],
+      "variants": [
+        {
+          "id": "31:14672",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "31:14671",
+          "name": "Property 1=Choose",
+          "axisValues": {
+            "Property 1": "Choose"
+          },
+          "usageCount": 4
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Finding-Driver",
+      "id": "34:20425",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 9,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 40,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "34:18644",
+          "name": "Property 1=Button",
+          "axisValues": {
+            "Property 1": "Button"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "34:18503",
+          "name": "Property 1=Fee",
+          "axisValues": {
+            "Property 1": "Fee"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "32:18442",
+          "name": "Property 1=Code",
+          "axisValues": {
+            "Property 1": "Code"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "32:18441",
+          "name": "Property 1=distance",
+          "axisValues": {
+            "Property 1": "distance"
+          },
+          "usageCount": 8
+        },
+        {
+          "id": "34:18504",
+          "name": "Property 1=Finding",
+          "axisValues": {
+            "Property 1": "Finding"
+          },
+          "usageCount": 7
+        },
+        {
+          "id": "42:25134",
+          "name": "Property 1=Vehicle",
+          "axisValues": {
+            "Property 1": "Vehicle"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "42:34496",
+          "name": "Property 1=Driver is coming",
+          "axisValues": {
+            "Property 1": "Driver is coming"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "42:42650",
+          "name": "Property 1=Xe HĐ",
+          "axisValues": {
+            "Property 1": "Xe HĐ"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "235:17491",
+          "name": "Property 1=LXH",
+          "axisValues": {
+            "Property 1": "LXH"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "id": "34:23939",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 4,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "34:23938",
+          "name": "Property 1=Cancel",
+          "axisValues": {
+            "Property 1": "Cancel"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "34:23937",
+          "name": "Property 1=Done",
+          "axisValues": {
+            "Property 1": "Done"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills, 2 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Icon fill",
+      "id": "37:23758",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 11,
+      "section": "Icons",
+      "pageName": "Components",
+      "usageCount": 64,
+      "usagePages": [
+        "T3.2025",
+        "Design",
+        "Components",
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "37:23660",
+          "name": "Property 1=My locatio",
+          "axisValues": {
+            "Property 1": "My locatio"
+          },
+          "usageCount": 26
+        },
+        {
+          "id": "186:16149",
+          "name": "Property 1=L-Purple",
+          "axisValues": {
+            "Property 1": "L-Purple"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "37:23757",
+          "name": "Property 1=To",
+          "axisValues": {
+            "Property 1": "To"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "42:34481",
+          "name": "Property 1=Call",
+          "axisValues": {
+            "Property 1": "Call"
+          },
+          "usageCount": 6
+        },
+        {
+          "id": "58:15825",
+          "name": "Property 1=Sale",
+          "axisValues": {
+            "Property 1": "Sale"
+          },
+          "usageCount": 11
+        },
+        {
+          "id": "58:16008",
+          "name": "Property 1=Change UI",
+          "axisValues": {
+            "Property 1": "Change UI"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "58:16057",
+          "name": "Property 1=Birthday",
+          "axisValues": {
+            "Property 1": "Birthday"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "58:17119",
+          "name": "Property 1=Noctice",
+          "axisValues": {
+            "Property 1": "Noctice"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "650:19185",
+          "name": "Property 1=Chat",
+          "axisValues": {
+            "Property 1": "Chat"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "650:19186",
+          "name": "Property 1=FAQ",
+          "axisValues": {
+            "Property 1": "FAQ"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "650:19187",
+          "name": "Property 1=hotline",
+          "axisValues": {
+            "Property 1": "hotline"
+          },
+          "usageCount": 5
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Input",
+      "id": "31:14736",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 4,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 10,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "31:14735",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "31:17691",
+          "name": "Property 1=Filled",
+          "axisValues": {
+            "Property 1": "Filled"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "31:14734",
+          "name": "Property 1=Pressing",
+          "axisValues": {
+            "Property 1": "Pressing"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "31:14733",
+          "name": "Property 1=Typing",
+          "axisValues": {
+            "Property 1": "Typing"
+          },
+          "usageCount": 3
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Member vovuhcer",
+      "id": "58:18754",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 2,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "58:18753",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 1
+        },
+        {
+          "id": "58:18752",
+          "name": "Property 1=Out of stock",
+          "axisValues": {
+            "Property 1": "Out of stock"
+          },
+          "usageCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 2 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Method",
+      "id": "261:18535",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 3,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 14,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "261:18534",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 10
+        },
+        {
+          "id": "266:18792",
+          "name": "Property 1=Icon",
+          "axisValues": {
+            "Property 1": "Icon"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "261:18533",
+          "name": "Property 1=Choose",
+          "axisValues": {
+            "Property 1": "Choose"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "News",
+      "id": "2:31153",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 19,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "duplicate-name",
+          "severity": "error",
+          "detail": "name \"News\" shared by 2 components"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Noti",
+      "id": "34:24632",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 6,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "34:24631",
+          "name": "Property 1=Unread",
+          "axisValues": {
+            "Property 1": "Unread"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "34:24630",
+          "name": "Property 1=Read",
+          "axisValues": {
+            "Property 1": "Read"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Package",
+      "id": "42:47785",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 4,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 9,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "42:47784",
+          "name": "Property 1=1",
+          "axisValues": {
+            "Property 1": "1"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "42:47782",
+          "name": "Property 1=3",
+          "axisValues": {
+            "Property 1": "3"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "42:47781",
+          "name": "Property 1=2",
+          "axisValues": {
+            "Property 1": "2"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "42:47783",
+          "name": "Property 1=4",
+          "axisValues": {
+            "Property 1": "4"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills, 3 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Service",
+      "id": "8:16242",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 31,
+      "usagePages": [
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "8:16241",
+          "name": "Property 1=Choose",
+          "axisValues": {
+            "Property 1": "Choose"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "8:16240",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 10
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Switch",
+      "id": "32:14704",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Icons",
+      "pageName": "Components",
+      "usageCount": 5,
+      "usagePages": [
+        "T3.2025",
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "32:14703",
+          "name": "Property 1=Off",
+          "axisValues": {
+            "Property 1": "Off"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "32:14702",
+          "name": "Property 1=On",
+          "axisValues": {
+            "Property 1": "On"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Complete info",
+      "id": "34:20215",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 7,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 30,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [
+        {
+          "id": "34:20214",
+          "name": "Property 1=Payment",
+          "axisValues": {
+            "Property 1": "Payment"
+          },
+          "usageCount": 7
+        },
+        {
+          "id": "34:20151",
+          "name": "Property 1=Info",
+          "axisValues": {
+            "Property 1": "Info"
+          },
+          "usageCount": 7
+        },
+        {
+          "id": "34:20099",
+          "name": "Property 1=Rating",
+          "axisValues": {
+            "Property 1": "Rating"
+          },
+          "usageCount": 4
+        },
+        {
+          "id": "34:20062",
+          "name": "Property 1=Driver",
+          "axisValues": {
+            "Property 1": "Driver"
+          },
+          "usageCount": 5
+        },
+        {
+          "id": "56:48377",
+          "name": "Property 1=Rent Vehicle",
+          "axisValues": {
+            "Property 1": "Rent Vehicle"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "34:21077",
+          "name": "Property 1=Rate",
+          "axisValues": {
+            "Property 1": "Rate"
+          },
+          "usageCount": 3
+        },
+        {
+          "id": "42:35317",
+          "name": "Property 1=My car",
+          "axisValues": {
+            "Property 1": "My car"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        }
+      ]
+    },
+    {
+      "name": "Dịch vụ ",
+      "id": "2:32346",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 3,
+      "section": "Icons",
+      "pageName": "Components",
+      "usageCount": 82,
+      "usagePages": [
+        "T3.2025",
+        "Design",
+        "Components",
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "2:32345",
+          "name": "Property 1=Lái xe hộ",
+          "axisValues": {
+            "Property 1": "Lái xe hộ"
+          },
+          "usageCount": 63
+        },
+        {
+          "id": "2:32344",
+          "name": "Property 1=Xe SB",
+          "axisValues": {
+            "Property 1": "Xe SB"
+          },
+          "usageCount": 16
+        },
+        {
+          "id": "2:32343",
+          "name": "Property 1=Xe HĐ",
+          "axisValues": {
+            "Property 1": "Xe HĐ"
+          },
+          "usageCount": 3
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        }
+      ]
+    },
+    {
+      "name": "Driver",
+      "id": "34:18927",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 3,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 33,
+      "usagePages": [
+        "Design",
+        "Components"
+      ],
+      "variants": [
+        {
+          "id": "34:18926",
+          "name": "Property 1=Mpa",
+          "axisValues": {
+            "Property 1": "Mpa"
+          },
+          "usageCount": 12
+        },
+        {
+          "id": "32:18306",
+          "name": "Property 1=Icon",
+          "axisValues": {
+            "Property 1": "Icon"
+          },
+          "usageCount": 19
+        },
+        {
+          "id": "42:42523",
+          "name": "Property 1=Xe HĐ",
+          "axisValues": {
+            "Property 1": "Xe HĐ"
+          },
+          "usageCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        }
+      ]
+    },
+    {
+      "name": "Loại dịch vụ",
+      "id": "25:16408",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 48,
+      "usagePages": [
+        "T3.2025",
+        "Design",
+        "Components"
+      ],
+      "variants": [
+        {
+          "id": "25:16407",
+          "name": "Property 1=Choose",
+          "axisValues": {
+            "Property 1": "Choose"
+          },
+          "usageCount": 12
+        },
+        {
+          "id": "25:16406",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 36
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        }
+      ]
+    },
+    {
+      "name": "News",
+      "id": "441:22638",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": null,
+      "pageName": "T3.2025",
+      "usageCount": 52,
+      "usagePages": [
+        "T3.2025",
+        "Archive"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "duplicate-name",
+          "severity": "error",
+          "detail": "name \"News\" shared by 2 components"
+        }
+      ]
+    },
+    {
+      "name": "Pick up location",
+      "id": "22:10620",
+      "type": "COMPONENT_SET",
+      "kind": "ds",
+      "variantCount": 2,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 53,
+      "usagePages": [
+        "Design",
+        "Archive"
+      ],
+      "variants": [
+        {
+          "id": "22:10619",
+          "name": "Property 1=My Location",
+          "axisValues": {
+            "Property 1": "My Location"
+          },
+          "usageCount": 2
+        },
+        {
+          "id": "22:10618",
+          "name": "Property 1=Default",
+          "axisValues": {
+            "Property 1": "Default"
+          },
+          "usageCount": 42
+        }
+      ],
+      "flags": [
+        {
+          "id": "junk-name",
+          "severity": "error",
+          "detail": "every variant axis is unnamed (\"Property N\")"
+        }
+      ]
+    },
+    {
+      "name": "Brand/Logo GOCheap",
+      "id": "5009:16607",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Button/Primary Orange",
+      "id": "5009:16652",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Button/Secondary Indigo",
+      "id": "5009:16654",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Compliance/Consent Checkbox (Unchecked)",
+      "id": "5009:16663",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Compliance/Legal Entity Strip",
+      "id": "5009:16714",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Compliance/Sensitive Data Banner",
+      "id": "5009:16656",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Compliance/Verified Driver Badge",
+      "id": "5009:16709",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Component 1/Mess",
+      "id": "536:2606",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": null,
+      "pageName": "T3.2025",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Nav/App Header",
+      "id": "5009:16646",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "3 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Nav/Bottom Customer",
+      "id": "5009:16666",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "5 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Nav/Bottom Driver",
+      "id": "5009:16685",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "6 fills, 1 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "System/StatusBar iOS",
+      "id": "5009:16634",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "00. Brand 3.0 & Compliance UI Kit",
+      "pageName": "Design",
+      "usageCount": 0,
+      "usagePages": [],
+      "variants": [],
+      "flags": [
+        {
+          "id": "unused",
+          "severity": "warning",
+          "detail": "0 instances across 7 scanned pages"
+        },
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Back",
+      "id": "31:17801",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Icons",
+      "pageName": "Components",
+      "usageCount": 68,
+      "usagePages": [
+        "T3.2025",
+        "Design",
+        "Components",
+        "Archive"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Bottom navigation",
+      "id": "8:14353",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 10,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "1 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Popup",
+      "id": "31:15776",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 4,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Voucher",
+      "id": "31:14365",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 38,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [],
+      "flags": [
+        {
+          "id": "token-violation",
+          "severity": "warning",
+          "detail": "2 fills, 2 strokes not bound to variables"
+        }
+      ]
+    },
+    {
+      "name": "Airport",
+      "id": "32:12071",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 5,
+      "usagePages": [
+        "Design"
+      ],
+      "variants": [],
+      "flags": []
+    },
+    {
+      "name": "History/Location",
+      "id": "42:36277",
+      "type": "COMPONENT",
+      "kind": "ds",
+      "variantCount": 0,
+      "section": "Components",
+      "pageName": "Components",
+      "usageCount": 8,
+      "usagePages": [
+        "T3.2025",
+        "Design"
+      ],
+      "variants": [],
+      "flags": []
+    }
+  ],
+  "families": [],
+  "segments": {
+    "icons": {
+      "total": 0,
+      "used": 0,
+      "unused": 0,
+      "unusedNames": []
+    },
+    "screens": {
+      "total": 0,
+      "names": []
+    }
+  },
+  "summary": {
+    "total": 48,
+    "unused": 17,
+    "junk": 28,
+    "deprecated": 0,
+    "duplicateName": 4,
+    "duplicateStructure": 0,
+    "deadVariants": 21,
+    "emptySets": 0,
+    "misfiled": 0,
+    "redundantFamilies": 0,
+    "tokenViolations": 40
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Accessories,Cleaning,Health,Insurance,Legal,Maintance,Mechanic,Parking,Purchase,Travel,Mua xe cũ,Đầu tư,Clb)",
+  "markup": "",
+  "name": "Icons · T3.2025",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Accessories",
+    "Property 1=Clb",
+    "Property 1=Cleaning",
+    "Property 1=Health",
+    "Property 1=Insurance",
+    "Property 1=Legal",
+    "Property 1=Maintance",
+    "Property 1=Mechanic",
+    "Property 1=Mua xe cũ",
+    "Property 1=Parking",
+    "Property 1=Purchase",
+    "Property 1=Travel",
+    "Property 1=Đầu tư"
+  ]
+}

@@ -1,0 +1,1519 @@
+{
+  "designSystem": {
+    "generation": 1,
+    "name": "gocheap",
+    "version": "1.0.0"
+  },
+  "files": [
+    {
+      "blocks": [],
+      "bytes": 1243,
+      "path": "anti-patterns.md",
+      "sha": "936b3ab938b8b7293814db802b5e4a76ede7e3f1f8abb7686457a4e6d625736b"
+    },
+    {
+      "blocks": [
+        "components.brand",
+        "components.brand-3-0",
+        "components.button",
+        "components.component",
+        "components.component-set",
+        "components.compliance",
+        "components.component-1",
+        "components.history",
+        "components.icons",
+        "components.nav",
+        "components.news",
+        "components.system",
+        "components.confusables"
+      ],
+      "bytes": 11135,
+      "path": "components.md",
+      "sha": "9eabca68ac1805b9f73c062e01e6641c315c22eb91a63107a5ff7104536370d0"
+    },
+    {
+      "blocks": [
+        "grammar.layout",
+        "grammar.color-token-binding",
+        "grammar.spacing-grid",
+        "grammar.radius-scale",
+        "grammar.typography",
+        "grammar.component-grammar"
+      ],
+      "bytes": 3362,
+      "path": "grammar.md",
+      "sha": "7df69eca05a053bbcd751d60185c2366287a3eb42908c824f14be1394398ba46"
+    },
+    {
+      "blocks": [
+        "overview.identity",
+        "overview.soul",
+        "overview.how-to-read"
+      ],
+      "bytes": 5647,
+      "path": "overview.md",
+      "sha": "ab625c3112ad792fd862ddec19213bb8d6da02d9d2315a694bd53ce56253973f"
+    },
+    {
+      "blocks": [
+        "vocabulary.roles",
+        "vocabulary.scale.duration",
+        "vocabulary.scale.font",
+        "vocabulary.scale.font-family",
+        "vocabulary.scale.font-size",
+        "vocabulary.scale.font-weight",
+        "vocabulary.scale.line-height",
+        "vocabulary.scale.radius",
+        "vocabulary.scale.space",
+        "vocabulary.scale.spacing"
+      ],
+      "bytes": 5340,
+      "path": "vocabulary.md",
+      "sha": "a498917869cf3fcc1e71bc3dd93da80cfb5d7918c8a0d0107fdce18109219459"
+    }
+  ],
+  "gaps": [],
+  "generatedAt": "2026-12-08T13:02:31.751Z",
+  "openQuestions": 7,
+  "orphanedAnswers": 0,
+  "ruleCount": 125,
+  "rules": [
+    {
+      "file": "components.md",
+      "id": "components.brand-logo-gocheap",
+      "sources": [
+        {
+          "component": "Brand/Logo GOCheap",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.brand-3-0-button",
+      "sources": [
+        {
+          "component": "Brand 3.0 / Button",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.brand-3-0-consent-checkbox",
+      "sources": [
+        {
+          "component": "Brand 3.0 / Consent Checkbox",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.button-primary-orange",
+      "sources": [
+        {
+          "component": "Button/Primary Orange",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.button-secondary-indigo",
+      "sources": [
+        {
+          "component": "Button/Secondary Indigo",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.airport",
+      "sources": [
+        {
+          "component": "Airport",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.back",
+      "sources": [
+        {
+          "component": "Back",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.bottom-navigation",
+      "sources": [
+        {
+          "component": "Bottom navigation",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.news",
+      "sources": [
+        {
+          "component": "News",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.popup",
+      "sources": [
+        {
+          "component": "Popup",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.voucher",
+      "sources": [
+        {
+          "component": "Voucher",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.action",
+      "sources": [
+        {
+          "component": "Action",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.button",
+      "sources": [
+        {
+          "component": "Button",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.button-small",
+      "sources": [
+        {
+          "component": "Button Small",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.complete-info",
+      "sources": [
+        {
+          "component": "Complete info",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.driver",
+      "sources": [
+        {
+          "component": "Driver",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.d-ch-v",
+      "sources": [
+        {
+          "component": "Dịch vụ",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.finding-driver",
+      "sources": [
+        {
+          "component": "Finding-Driver",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.history",
+      "sources": [
+        {
+          "component": "History",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.icons",
+      "sources": [
+        {
+          "component": "Icons",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.input",
+      "sources": [
+        {
+          "component": "Input",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.lo-i-d-ch-v",
+      "sources": [
+        {
+          "component": "Loại dịch vụ",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.member-voucher",
+      "sources": [
+        {
+          "component": "Member Voucher",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.membership",
+      "sources": [
+        {
+          "component": "Membership",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.menu-icon",
+      "sources": [
+        {
+          "component": "Menu icon",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.method",
+      "sources": [
+        {
+          "component": "Method",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.method-logo",
+      "sources": [
+        {
+          "component": "Method logo",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.noti",
+      "sources": [
+        {
+          "component": "Noti",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.package",
+      "sources": [
+        {
+          "component": "Package",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.pick-up-location",
+      "sources": [
+        {
+          "component": "Pick up location",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.result",
+      "sources": [
+        {
+          "component": "Result",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.service",
+      "sources": [
+        {
+          "component": "Service",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.status",
+      "sources": [
+        {
+          "component": "Status",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.switch",
+      "sources": [
+        {
+          "component": "Switch",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.tab",
+      "sources": [
+        {
+          "component": "Tab",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.text-fields",
+      "sources": [
+        {
+          "component": "Text Fields",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.compliance-consent-checkbox-unchecked",
+      "sources": [
+        {
+          "component": "Compliance/Consent Checkbox (Unchecked)",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.compliance-legal-entity-strip",
+      "sources": [
+        {
+          "component": "Compliance/Legal Entity Strip",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.compliance-sensitive-data-banner",
+      "sources": [
+        {
+          "component": "Compliance/Sensitive Data Banner",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.compliance-verified-driver-badge",
+      "sources": [
+        {
+          "component": "Compliance/Verified Driver Badge",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.component-1-mess",
+      "sources": [
+        {
+          "component": "Component 1/Mess",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.history-location",
+      "sources": [
+        {
+          "component": "History/Location",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.icons-t3-2025",
+      "sources": [
+        {
+          "component": "Icons / T3.2025",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.nav-app-header",
+      "sources": [
+        {
+          "component": "Nav/App Header",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.nav-bottom-customer",
+      "sources": [
+        {
+          "component": "Nav/Bottom Customer",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.nav-bottom-driver",
+      "sources": [
+        {
+          "component": "Nav/Bottom Driver",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.news-t3-2025",
+      "sources": [
+        {
+          "component": "News / T3.2025",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.system-statusbar-ios",
+      "sources": [
+        {
+          "component": "System/StatusBar iOS",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.confusable.brand-3-0-button-1c605073",
+      "sources": [
+        {
+          "component": "Brand 3.0 / Button",
+          "path": "design/component-registry.json"
+        },
+        {
+          "component": "Button",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "components.md",
+      "id": "components.confusable.icons-t3-2025-82c7ebb5",
+      "sources": [
+        {
+          "component": "Icons / T3.2025",
+          "path": "design/component-registry.json"
+        },
+        {
+          "component": "News / T3.2025",
+          "path": "design/component-registry.json"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.layout.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Layout"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.layout.2",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Layout"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.color-token-binding.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Color token binding"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.color-token-binding.2",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Color token binding"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.spacing-grid.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Spacing (grid)"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.spacing-grid.2",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Spacing (grid)"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.radius-scale.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Radius (scale)"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.radius-scale.2",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Radius (scale)"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.typography.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Typography"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.typography.2",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Typography"
+        }
+      ]
+    },
+    {
+      "file": "grammar.md",
+      "id": "grammar.component-grammar.1",
+      "sources": [
+        {
+          "path": "CONVENTIONS.md",
+          "section": "Component grammar"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.accent",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.accent"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.accent-foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.background",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.background"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.surface-gold-tint"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.surface-indigo-tint"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.border",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.border"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.border-strong"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.border-subtle"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.card",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.card"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.card-foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.destructive",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.destructive"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.destructive-foreground"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.destructive-surface"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.foreground",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.info",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.info"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.info-foreground"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.info-surface"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.input",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.input"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.muted",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.background-subtle"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.muted"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.muted-foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.neutral",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.neutral"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.popover",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.popover"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.popover-foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.primary",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.primary"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.primary-foreground"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.primary-hover"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-gold"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-gold-hover"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-gold-tint"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-indigo"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-indigo-tint"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-lime"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-violet"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "primitive.brand-yellow"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.ring",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.ring"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.secondary",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.secondary"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.secondary-foreground"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.success",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.success"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.success-foreground"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.success-surface"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.role.warning",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.warning"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.warning-foreground"
+        },
+        {
+          "path": "design/design.tokens.json",
+          "token": "color.warning-surface"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.duration-base",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "duration.base"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.duration-fast",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "duration.fast"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.duration-slow",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "duration.slow"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-sans",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font.sans"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-family-body",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-family.body"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-family-display",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-family.display"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-4xl",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.4xl"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-body",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.body"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-body-lg",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.body-lg"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-caption",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.caption"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-display",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.display"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-h1",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.h1"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-h2",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.h2"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-lg",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.lg"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-md",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.md"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-micro",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.micro"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-sm",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.sm"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-title",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.title"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-size-xs",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-size.xs"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-weight-bold",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-weight.bold"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-weight-medium",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-weight.medium"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-weight-regular",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-weight.regular"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.font-weight-semibold",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "font-weight.semibold"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-body",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.body"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-body-lg",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.body-lg"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-caption",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.caption"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-display",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.display"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-h1",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.h1"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-h2",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.h2"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-micro",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.micro"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.line-height-title",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "line-height.title"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-button",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.button"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-card",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.card"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-full",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.full"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-lg",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.lg"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-md",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.md"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-pill",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.pill"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.radius-sm",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "radius.sm"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.space-6",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "space.6"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-1",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.1"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-2",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.2"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-3",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.3"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-4",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.4"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-5",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.5"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-6",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.6"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-8",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.8"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-10",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.10"
+        }
+      ]
+    },
+    {
+      "file": "vocabulary.md",
+      "id": "vocabulary.scale.spacing-12",
+      "sources": [
+        {
+          "path": "design/design.tokens.json",
+          "token": "spacing.12"
+        }
+      ]
+    }
+  ],
+  "seal": {
+    "status": "verified"
+  },
+  "skippedSources": [
+    {
+      "path": "CONTEXT.md",
+      "reason": "file not found — product glossary terms omitted"
+    },
+    {
+      "path": "design/knowledge/rulings.json",
+      "reason": "file not found — rulings.md and apps/ omitted"
+    },
+    {
+      "path": "ontology/glossary.yaml",
+      "reason": "file not found — ontology terms omitted"
+    }
+  ],
+  "slots": [
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-conv-layout-d81ae9ee"
+    },
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-conv-color-token-binding-a9c48df4"
+    },
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-conv-spacing-grid-70381052"
+    },
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-conv-radius-scale-d4b040a8"
+    },
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-conv-typography-a779b7b5"
+    },
+    {
+      "file": "components.md",
+      "id": "confusable.brand-3-0-button-1c605073"
+    },
+    {
+      "file": "components.md",
+      "id": "confusable.icons-t3-2025-82c7ebb5"
+    }
+  ],
+  "sources": [
+    {
+      "path": "CONVENTIONS.md",
+      "sha": "c6d7d53c799ba3ccdba0fc2c1aed74ff57ee954cff3f2db51b4726adbcb12801"
+    },
+    {
+      "path": "design/component-registry.json",
+      "sha": "sha256-D5pVThbuiQzQIeJKUQTERlTrZz9SnEbnQVELnXGlD10"
+    },
+    {
+      "path": "design/design.tokens.json",
+      "sha": "sha256-3LUdR9bgie5KlvQKcyI_0rVrMJm2s21QzCfXFhxuMAk"
+    },
+    {
+      "path": "design/soul.md",
+      "sha": "41e1e998447f1561730b9eb26cf29c91304d5cebe8a4dec49a7497be7320571f"
+    }
+  ],
+  "staleFiles": [],
+  "version": 1
+}

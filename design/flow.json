@@ -1,0 +1,118 @@
+{
+  "name": "gocheap-customer-driver-ia",
+  "entryPoints": [
+    {
+      "id": "entry-customer",
+      "name": "Customer app launch (signed in)",
+      "screen": "home-customer"
+    },
+    {
+      "id": "entry-auth",
+      "name": "Cold start / Signed out",
+      "screen": "auth-login"
+    },
+    {
+      "id": "entry-driver",
+      "name": "Driver app launch",
+      "screen": "driver-home"
+    }
+  ],
+  "screens": [
+    { "id": "auth-login", "name": "Đăng nhập", "mode": "mobile", "states": ["default", "loading", "error", "success"], "terminal": false },
+    { "id": "home-customer", "name": "Trang chủ", "mode": "mobile", "states": ["default", "loading", "error", "empty"], "terminal": false },
+    { "id": "service-laixeho", "name": "Lái xe hộ", "mode": "mobile", "states": ["default", "loading", "error"], "terminal": false },
+    { "id": "service-xesanbay", "name": "Xe sân bay", "mode": "mobile", "states": ["default", "loading", "error"], "terminal": false },
+    { "id": "service-xehopdong", "name": "Xe hợp đồng", "mode": "mobile", "states": ["default", "loading", "error"], "terminal": false },
+    { "id": "payment-checkout", "name": "Thanh toán", "mode": "mobile", "states": ["default", "loading", "error", "success"], "terminal": false },
+    { "id": "trips-history", "name": "Chuyến đi", "mode": "mobile", "states": ["default", "empty", "loading", "error"], "terminal": false },
+    { "id": "notifications-inbox", "name": "Thông báo", "mode": "mobile", "states": ["default", "empty", "loading", "error"], "terminal": false },
+    { "id": "account-profile", "name": "Tài khoản", "mode": "mobile", "states": ["default", "loading", "error"], "terminal": false },
+    { "id": "membership-packages", "name": "Gói Hội viên", "mode": "mobile", "states": ["default", "empty", "loading", "error"], "terminal": false },
+    { "id": "driver-home", "name": "Home/Tài xế", "mode": "mobile", "states": ["default", "loading", "error"], "terminal": false },
+    { "id": "driver-accept-trip", "name": "Nhận chuyến", "mode": "mobile", "states": ["default", "loading", "error", "success"], "terminal": false }
+  ],
+  "transitions": [
+    { "id": "t-auth-submit", "from": "auth-login", "to": "auth-login.loading", "trigger": "ON_SUBMIT", "async": true, "label": "Xác thực SĐT & OTP" },
+    { "id": "t-auth-err", "from": "auth-login.loading", "to": "auth-login.error", "trigger": "AFTER_DELAY", "label": "Lỗi OTP / kết nối" },
+    { "id": "t-auth-retry", "from": "auth-login.error", "to": "auth-login", "trigger": "ON_CLICK", "label": "Thử lại đăng nhập" },
+    { "id": "t-auth-ok", "from": "auth-login.loading", "to": "auth-login.success", "trigger": "AFTER_DELAY", "label": "Đăng nhập thành công" },
+    { "id": "t-auth-home", "from": "auth-login.success", "to": "home-customer.loading", "trigger": "AFTER_DELAY", "label": "Tải Trang chủ" },
+
+    { "id": "t-home-loaded", "from": "home-customer.loading", "to": "home-customer", "trigger": "AFTER_DELAY", "label": "Trang chủ sẵn sàng" },
+    { "id": "t-home-empty", "from": "home-customer.loading", "to": "home-customer.empty", "trigger": "AFTER_DELAY", "label": "Chưa hỗ trợ khu vực" },
+    { "id": "t-home-err", "from": "home-customer.loading", "to": "home-customer.error", "trigger": "AFTER_DELAY", "label": "Lỗi tải vị trí" },
+    { "id": "t-home-retry", "from": "home-customer.error", "to": "home-customer.loading", "trigger": "ON_CLICK", "label": "Thử lại tải vị trí" },
+    { "id": "t-home-empty-reset", "from": "home-customer.empty", "to": "home-customer", "trigger": "ON_CLICK", "label": "Chọn khu vực khác" },
+    { "id": "t-home-lxh", "from": "home-customer", "to": "service-laixeho.loading", "trigger": "ON_CLICK", "label": "Chọn Lái xe hộ" },
+    { "id": "t-home-xsb", "from": "home-customer", "to": "service-xesanbay.loading", "trigger": "ON_CLICK", "label": "Chọn Xe sân bay" },
+    { "id": "t-home-xhd", "from": "home-customer", "to": "service-xehopdong.loading", "trigger": "ON_CLICK", "label": "Chọn Xe hợp đồng" },
+    { "id": "t-home-trips", "from": "home-customer", "to": "trips-history.loading", "trigger": "ON_CLICK", "label": "Tab Chuyến đi" },
+    { "id": "t-home-noti", "from": "home-customer", "to": "notifications-inbox.loading", "trigger": "ON_CLICK", "label": "Tab Thông báo" },
+    { "id": "t-home-acc", "from": "home-customer", "to": "account-profile.loading", "trigger": "ON_CLICK", "label": "Tab Tài khoản" },
+
+    { "id": "t-lxh-loaded", "from": "service-laixeho.loading", "to": "service-laixeho", "trigger": "AFTER_DELAY", "label": "Sẵn sàng đặt Lái xe hộ" },
+    { "id": "t-lxh-err", "from": "service-laixeho.loading", "to": "service-laixeho.error", "trigger": "AFTER_DELAY", "label": "Không tìm thấy tài xế" },
+    { "id": "t-lxh-retry", "from": "service-laixeho.error", "to": "service-laixeho.loading", "trigger": "ON_CLICK", "label": "Thử tìm lại tài xế" },
+    { "id": "t-lxh-pay", "from": "service-laixeho", "to": "payment-checkout", "trigger": "ON_SUBMIT", "label": "Xác nhận đặt lịch Lái xe hộ" },
+    { "id": "t-lxh-back", "from": "service-laixeho", "to": "home-customer", "trigger": "ON_CLICK", "label": "Quay lại Trang chủ" },
+
+    { "id": "t-xsb-loaded", "from": "service-xesanbay.loading", "to": "service-xesanbay", "trigger": "AFTER_DELAY", "label": "Sẵn sàng đặt Xe sân bay" },
+    { "id": "t-xsb-err", "from": "service-xesanbay.loading", "to": "service-xesanbay.error", "trigger": "AFTER_DELAY", "label": "Lỗi báo giá sân bay" },
+    { "id": "t-xsb-retry", "from": "service-xesanbay.error", "to": "service-xesanbay.loading", "trigger": "ON_CLICK", "label": "Thử lại báo giá" },
+    { "id": "t-xsb-pay", "from": "service-xesanbay", "to": "payment-checkout", "trigger": "ON_SUBMIT", "label": "Xác nhận đặt lịch Xe sân bay" },
+    { "id": "t-xsb-back", "from": "service-xesanbay", "to": "home-customer", "trigger": "ON_CLICK", "label": "Quay lại Trang chủ" },
+
+    { "id": "t-xhd-loaded", "from": "service-xehopdong.loading", "to": "service-xehopdong", "trigger": "AFTER_DELAY", "label": "Sẵn sàng đặt Xe hợp đồng" },
+    { "id": "t-xhd-err", "from": "service-xehopdong.loading", "to": "service-xehopdong.error", "trigger": "AFTER_DELAY", "label": "Lỗi tuyến hợp đồng" },
+    { "id": "t-xhd-retry", "from": "service-xehopdong.error", "to": "service-xehopdong.loading", "trigger": "ON_CLICK", "label": "Thử lại chọn tuyến" },
+    { "id": "t-xhd-pay", "from": "service-xehopdong", "to": "payment-checkout", "trigger": "ON_SUBMIT", "label": "Xác nhận đặt lịch Xe hợp đồng" },
+    { "id": "t-xhd-back", "from": "service-xehopdong", "to": "home-customer", "trigger": "ON_CLICK", "label": "Quay lại Trang chủ" },
+
+    { "id": "t-pay-submit", "from": "payment-checkout", "to": "payment-checkout.loading", "trigger": "ON_SUBMIT", "async": true, "label": "Thanh toán" },
+    { "id": "t-pay-err", "from": "payment-checkout.loading", "to": "payment-checkout.error", "trigger": "AFTER_DELAY", "label": "Thanh toán thất bại" },
+    { "id": "t-pay-retry", "from": "payment-checkout.error", "to": "payment-checkout", "trigger": "ON_CLICK", "label": "Đổi phương thức thanh toán" },
+    { "id": "t-pay-ok", "from": "payment-checkout.loading", "to": "payment-checkout.success", "trigger": "AFTER_DELAY", "label": "Đặt lịch thành công" },
+    { "id": "t-pay-trips", "from": "payment-checkout.success", "to": "trips-history.loading", "trigger": "AFTER_DELAY", "label": "Xem chi tiết chuyến đi" },
+    { "id": "t-pay-back", "from": "payment-checkout", "to": "home-customer", "trigger": "ON_CLICK", "label": "Hủy chuyến (Miễn phí)" },
+
+    { "id": "t-trips-loaded", "from": "trips-history.loading", "to": "trips-history", "trigger": "AFTER_DELAY", "label": "Hiển thị danh sách chuyến" },
+    { "id": "t-trips-empty-load", "from": "trips-history.loading", "to": "trips-history.empty", "trigger": "AFTER_DELAY", "label": "Chưa có chuyến đi" },
+    { "id": "t-trips-err", "from": "trips-history.loading", "to": "trips-history.error", "trigger": "AFTER_DELAY", "label": "Lỗi tải lịch sử chuyến" },
+    { "id": "t-trips-retry", "from": "trips-history.error", "to": "trips-history.loading", "trigger": "ON_CLICK", "label": "Thử lại tải chuyến" },
+    { "id": "t-trips-home", "from": "trips-history", "to": "home-customer", "trigger": "ON_CLICK", "label": "Về Trang chủ" },
+    { "id": "t-trips-empty", "from": "trips-history.empty", "to": "home-customer", "trigger": "ON_CLICK", "label": "Đặt chuyến đầu tiên" },
+
+    { "id": "t-noti-loaded", "from": "notifications-inbox.loading", "to": "notifications-inbox", "trigger": "AFTER_DELAY", "label": "Hiển thị thông báo" },
+    { "id": "t-noti-empty-load", "from": "notifications-inbox.loading", "to": "notifications-inbox.empty", "trigger": "AFTER_DELAY", "label": "Không có thông báo mới" },
+    { "id": "t-noti-err", "from": "notifications-inbox.loading", "to": "notifications-inbox.error", "trigger": "AFTER_DELAY", "label": "Lỗi tải thông báo" },
+    { "id": "t-noti-retry", "from": "notifications-inbox.error", "to": "notifications-inbox.loading", "trigger": "ON_CLICK", "label": "Thử lại tải thông báo" },
+    { "id": "t-noti-home", "from": "notifications-inbox", "to": "home-customer", "trigger": "ON_CLICK", "label": "Về Trang chủ" },
+    { "id": "t-noti-empty", "from": "notifications-inbox.empty", "to": "home-customer", "trigger": "ON_CLICK", "label": "Về Trang chủ" },
+
+    { "id": "t-acc-loaded", "from": "account-profile.loading", "to": "account-profile", "trigger": "AFTER_DELAY", "label": "Hiển thị hồ sơ" },
+    { "id": "t-acc-err", "from": "account-profile.loading", "to": "account-profile.error", "trigger": "AFTER_DELAY", "label": "Lỗi tải hồ sơ" },
+    { "id": "t-acc-retry", "from": "account-profile.error", "to": "account-profile.loading", "trigger": "ON_CLICK", "label": "Thử lại" },
+    { "id": "t-acc-mem", "from": "account-profile", "to": "membership-packages.loading", "trigger": "ON_CLICK", "label": "Mở Gói Hội viên" },
+    { "id": "t-acc-home", "from": "account-profile", "to": "home-customer", "trigger": "ON_CLICK", "label": "Về Trang chủ" },
+    { "id": "t-acc-logout", "from": "account-profile", "to": "auth-login", "trigger": "ON_CLICK", "label": "Đăng xuất" },
+
+    { "id": "t-mem-loaded", "from": "membership-packages.loading", "to": "membership-packages", "trigger": "AFTER_DELAY", "label": "Hiển thị gói hội viên" },
+    { "id": "t-mem-empty-load", "from": "membership-packages.loading", "to": "membership-packages.empty", "trigger": "AFTER_DELAY", "label": "Chưa có gói khả dụng" },
+    { "id": "t-mem-err", "from": "membership-packages.loading", "to": "membership-packages.error", "trigger": "AFTER_DELAY", "label": "Lỗi tải gói" },
+    { "id": "t-mem-retry", "from": "membership-packages.error", "to": "membership-packages.loading", "trigger": "ON_CLICK", "label": "Thử lại" },
+    { "id": "t-mem-pay", "from": "membership-packages", "to": "payment-checkout", "trigger": "ON_CLICK", "label": "Đăng ký gói hội viên" },
+    { "id": "t-mem-back", "from": "membership-packages", "to": "account-profile", "trigger": "ON_CLICK", "label": "Quay lại Tài khoản" },
+    { "id": "t-mem-empty", "from": "membership-packages.empty", "to": "account-profile", "trigger": "ON_CLICK", "label": "Quay lại" },
+
+    { "id": "t-drv-refresh", "from": "driver-home", "to": "driver-home.loading", "trigger": "ON_CLICK", "label": "Làm mới trạng thái tài xế" },
+    { "id": "t-drv-loaded", "from": "driver-home.loading", "to": "driver-home", "trigger": "AFTER_DELAY", "label": "Sẵn sàng nhận chuyến" },
+    { "id": "t-drv-err", "from": "driver-home.loading", "to": "driver-home.error", "trigger": "AFTER_DELAY", "label": "Mất kết nối GPS" },
+    { "id": "t-drv-retry", "from": "driver-home.error", "to": "driver-home.loading", "trigger": "ON_CLICK", "label": "Kết nối lại" },
+    { "id": "t-drv-accept", "from": "driver-home", "to": "driver-accept-trip", "trigger": "ON_CLICK", "label": "Xem chuyến mới" },
+    { "id": "t-dacc-submit", "from": "driver-accept-trip", "to": "driver-accept-trip.loading", "trigger": "ON_SUBMIT", "async": true, "label": "Nhận chuyến" },
+    { "id": "t-dacc-err", "from": "driver-accept-trip.loading", "to": "driver-accept-trip.error", "trigger": "AFTER_DELAY", "label": "Chuyến đã có tài xế khác" },
+    { "id": "t-dacc-retry", "from": "driver-accept-trip.error", "to": "driver-home", "trigger": "ON_CLICK", "label": "Quay lại màn hình tài xế" },
+    { "id": "t-dacc-ok", "from": "driver-accept-trip.loading", "to": "driver-accept-trip.success", "trigger": "AFTER_DELAY", "label": "Nhận chuyến thành công" },
+    { "id": "t-dacc-back", "from": "driver-accept-trip.success", "to": "driver-home", "trigger": "AFTER_DELAY", "label": "Chuyển sang trạng thái đang chạy" }
+  ]
+}

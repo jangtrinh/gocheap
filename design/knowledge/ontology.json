@@ -1,0 +1,2182 @@
+{
+  "schema": "design-os-ontology/1",
+  "nodes": [
+    {
+      "id": "component:Action",
+      "kind": "component",
+      "name": "Action",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Icon"
+      ]
+    },
+    {
+      "id": "component:Airport",
+      "kind": "component",
+      "name": "Airport",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Back",
+      "kind": "component",
+      "name": "Back",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Bottom navigation",
+      "kind": "component",
+      "name": "Bottom navigation",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Brand 3.0 / Button",
+      "kind": "component",
+      "name": "Brand 3.0 / Button",
+      "area": "page:Design System",
+      "category": "Brand 3.0",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "State=Default",
+        "State=Disabled",
+        "Tone=Primary",
+        "Tone=Secondary"
+      ]
+    },
+    {
+      "id": "component:Brand 3.0 / Consent Checkbox",
+      "kind": "component",
+      "name": "Brand 3.0 / Consent Checkbox",
+      "area": "page:Design System",
+      "category": "Brand 3.0",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Checked=False",
+        "Checked=True",
+        "State=Default",
+        "State=Disabled"
+      ]
+    },
+    {
+      "id": "component:Brand/Logo GOCheap",
+      "kind": "component",
+      "name": "Brand/Logo GOCheap",
+      "area": "page:Design System",
+      "category": "Brand",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Button",
+      "kind": "component",
+      "name": "Button",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=1",
+        "Property 1=2"
+      ]
+    },
+    {
+      "id": "component:Button Small",
+      "kind": "component",
+      "name": "Button Small",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "id": "component:Button/Primary Orange",
+      "kind": "component",
+      "name": "Button/Primary Orange",
+      "area": "page:Design System",
+      "category": "Button",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Button/Secondary Indigo",
+      "kind": "component",
+      "name": "Button/Secondary Indigo",
+      "area": "page:Design System",
+      "category": "Button",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Complete info",
+      "kind": "component",
+      "name": "Complete info",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Driver",
+        "Property 1=Info",
+        "Property 1=My car",
+        "Property 1=Payment",
+        "Property 1=Rate",
+        "Property 1=Rating",
+        "Property 1=Rent Vehicle"
+      ]
+    },
+    {
+      "id": "component:Compliance/Consent Checkbox (Unchecked)",
+      "kind": "component",
+      "name": "Compliance/Consent Checkbox (Unchecked)",
+      "area": "page:Design System",
+      "category": "Compliance",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Compliance/Legal Entity Strip",
+      "kind": "component",
+      "name": "Compliance/Legal Entity Strip",
+      "area": "page:Design System",
+      "category": "Compliance",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Compliance/Sensitive Data Banner",
+      "kind": "component",
+      "name": "Compliance/Sensitive Data Banner",
+      "area": "page:Design System",
+      "category": "Compliance",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Compliance/Verified Driver Badge",
+      "kind": "component",
+      "name": "Compliance/Verified Driver Badge",
+      "area": "page:Design System",
+      "category": "Compliance",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Component 1/Mess",
+      "kind": "component",
+      "name": "Component 1/Mess",
+      "area": "page:Design System",
+      "category": "Component 1",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Driver",
+      "kind": "component",
+      "name": "Driver",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Icon",
+        "Property 1=Mpa",
+        "Property 1=Xe HĐ"
+      ]
+    },
+    {
+      "id": "component:Dịch vụ",
+      "kind": "component",
+      "name": "Dịch vụ",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Lái xe hộ",
+        "Property 1=Xe HĐ",
+        "Property 1=Xe SB"
+      ]
+    },
+    {
+      "id": "component:Finding-Driver",
+      "kind": "component",
+      "name": "Finding-Driver",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Button",
+        "Property 1=Code",
+        "Property 1=Driver is coming",
+        "Property 1=Fee",
+        "Property 1=Finding",
+        "Property 1=LXH",
+        "Property 1=Vehicle",
+        "Property 1=Xe HĐ",
+        "Property 1=distance"
+      ]
+    },
+    {
+      "id": "component:History",
+      "kind": "component",
+      "name": "History",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Cancel",
+        "Property 1=Done"
+      ]
+    },
+    {
+      "id": "component:History/Location",
+      "kind": "component",
+      "name": "History/Location",
+      "area": "page:Design System",
+      "category": "History",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Icons",
+      "kind": "component",
+      "name": "Icons",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Back",
+        "Property 1=Banking",
+        "Property 1=Calendar",
+        "Property 1=Call",
+        "Property 1=Camera",
+        "Property 1=Card",
+        "Property 1=Change",
+        "Property 1=Check",
+        "Property 1=Check1",
+        "Property 1=Clock",
+        "Property 1=Close",
+        "Property 1=Cmt",
+        "Property 1=Copy",
+        "Property 1=Delete",
+        "Property 1=Discount",
+        "Property 1=Down",
+        "Property 1=Edit",
+        "Property 1=Email",
+        "Property 1=Female",
+        "Property 1=Filter",
+        "Property 1=Gift",
+        "Property 1=Home",
+        "Property 1=Like",
+        "Property 1=Location",
+        "Property 1=Location1",
+        "Property 1=Love",
+        "Property 1=MMenu",
+        "Property 1=Male",
+        "Property 1=Member",
+        "Property 1=Money",
+        "Property 1=My Location",
+        "Property 1=My Vehicle",
+        "Property 1=Noti",
+        "Property 1=Off",
+        "Property 1=Paper",
+        "Property 1=Play",
+        "Property 1=Plus",
+        "Property 1=Point",
+        "Property 1=Profile",
+        "Property 1=Right1",
+        "Property 1=Search",
+        "Property 1=Setting",
+        "Property 1=Star",
+        "Property 1=Support",
+        "Property 1=Tag",
+        "Property 1=Timing",
+        "Property 1=Up",
+        "Property 1=Variant40",
+        "Property 1=Variant45",
+        "Property 1=Wallet"
+      ]
+    },
+    {
+      "id": "component:Icons / T3.2025",
+      "kind": "component",
+      "name": "Icons / T3.2025",
+      "area": "page:Design System",
+      "category": "Icons",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Accessories",
+        "Property 1=Clb",
+        "Property 1=Cleaning",
+        "Property 1=Health",
+        "Property 1=Insurance",
+        "Property 1=Legal",
+        "Property 1=Maintance",
+        "Property 1=Mechanic",
+        "Property 1=Mua xe cũ",
+        "Property 1=Parking",
+        "Property 1=Purchase",
+        "Property 1=Travel",
+        "Property 1=Đầu tư"
+      ]
+    },
+    {
+      "id": "component:Input",
+      "kind": "component",
+      "name": "Input",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Filled",
+        "Property 1=Pressing",
+        "Property 1=Typing"
+      ]
+    },
+    {
+      "id": "component:Loại dịch vụ",
+      "kind": "component",
+      "name": "Loại dịch vụ",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "id": "component:Member Voucher",
+      "kind": "component",
+      "name": "Member Voucher",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Out of stock"
+      ]
+    },
+    {
+      "id": "component:Membership",
+      "kind": "component",
+      "name": "Membership",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Member-Năm",
+        "Property 1=Member-Tháng",
+        "Property 1=Sắp HH-Năm2",
+        "Property 1=Sắp HH-Tháng",
+        "Property 1=Sắpp H-Năm1",
+        "Property 1=VIP Member-Năm",
+        "Property 1=VIP Member-Tháng"
+      ]
+    },
+    {
+      "id": "component:Menu icon",
+      "kind": "component",
+      "name": "Menu icon",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Chat1",
+        "Property 1=History",
+        "Property 1=Home",
+        "Property 1=Noti",
+        "Property 1=Profile",
+        "Property 1=Promotion",
+        "Property 1=Variant10",
+        "Property 1=Variant11",
+        "Property 1=Variant12",
+        "Property 1=Variant7",
+        "Property 1=Variant8",
+        "Property 1=Variant9"
+      ]
+    },
+    {
+      "id": "component:Method",
+      "kind": "component",
+      "name": "Method",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default",
+        "Property 1=Icon"
+      ]
+    },
+    {
+      "id": "component:Method logo",
+      "kind": "component",
+      "name": "Method logo",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Apple",
+        "Property 1=Cash",
+        "Property 1=Credit",
+        "Property 1=Credit-Add",
+        "Property 1=Momo",
+        "Property 1=VN Pay",
+        "Property 1=VVP",
+        "Property 1=Vietcom",
+        "Property 1=Zalo"
+      ]
+    },
+    {
+      "id": "component:Nav/App Header",
+      "kind": "component",
+      "name": "Nav/App Header",
+      "area": "page:Design System",
+      "category": "Nav",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Nav/Bottom Customer",
+      "kind": "component",
+      "name": "Nav/Bottom Customer",
+      "area": "page:Design System",
+      "category": "Nav",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Nav/Bottom Driver",
+      "kind": "component",
+      "name": "Nav/Bottom Driver",
+      "area": "page:Design System",
+      "category": "Nav",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:News",
+      "kind": "component",
+      "name": "News",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:News / T3.2025",
+      "kind": "component",
+      "name": "News / T3.2025",
+      "area": "page:Design System",
+      "category": "News",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Noti",
+      "kind": "component",
+      "name": "Noti",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Read",
+        "Property 1=Unread"
+      ]
+    },
+    {
+      "id": "component:Package",
+      "kind": "component",
+      "name": "Package",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=1",
+        "Property 1=2",
+        "Property 1=3",
+        "Property 1=4"
+      ]
+    },
+    {
+      "id": "component:Pick up location",
+      "kind": "component",
+      "name": "Pick up location",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Default",
+        "Property 1=My Location"
+      ]
+    },
+    {
+      "id": "component:Popup",
+      "kind": "component",
+      "name": "Popup",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Result",
+      "kind": "component",
+      "name": "Result",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose time",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "id": "component:Service",
+      "kind": "component",
+      "name": "Service",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Choose",
+        "Property 1=Default"
+      ]
+    },
+    {
+      "id": "component:Status",
+      "kind": "component",
+      "name": "Status",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Cancel",
+        "Property 1=Done"
+      ]
+    },
+    {
+      "id": "component:Switch",
+      "kind": "component",
+      "name": "Switch",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Off",
+        "Property 1=On"
+      ]
+    },
+    {
+      "id": "component:System/StatusBar iOS",
+      "kind": "component",
+      "name": "System/StatusBar iOS",
+      "area": "page:Design System",
+      "category": "System",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "component:Tab",
+      "kind": "component",
+      "name": "Tab",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=1",
+        "Property 1=2"
+      ]
+    },
+    {
+      "id": "component:Text Fields",
+      "kind": "component",
+      "name": "Text Fields",
+      "area": "page:Design System",
+      "category": "COMPONENT_SET",
+      "origin": "registry",
+      "scope": "local",
+      "variants": [
+        "Property 1=Default",
+        "Property 1=Disable",
+        "Property 1=Filled",
+        "Property 1=Note",
+        "Property 1=Note P",
+        "Property 1=Pressing"
+      ]
+    },
+    {
+      "id": "component:Voucher",
+      "kind": "component",
+      "name": "Voucher",
+      "area": "page:Design System",
+      "category": "COMPONENT",
+      "origin": "registry",
+      "scope": "local"
+    },
+    {
+      "id": "gate:a11y",
+      "kind": "gate",
+      "name": "a11y",
+      "checks": [
+        "dead-link-href",
+        "document-title",
+        "focus-outline-removed",
+        "heading-empty",
+        "heading-no-h1",
+        "heading-skip",
+        "html-lang",
+        "icon-control-unnamed",
+        "img-missing-alt",
+        "input-unlabeled",
+        "low-contrast",
+        "paste-blocked",
+        "positive-tabindex",
+        "skip-link-missing",
+        "viewport-meta-missing",
+        "viewport-zoom-blocked"
+      ]
+    },
+    {
+      "id": "gate:autofix",
+      "kind": "gate",
+      "name": "autofix",
+      "checks": [
+        "autofix-not-clean",
+        "cdn-urls",
+        "duplicate-ids",
+        "focus-outline-restore",
+        "font-display-swap",
+        "hover-media-guard",
+        "img-onerror",
+        "lucide-createicons",
+        "table-tabular-nums",
+        "viewport-meta"
+      ]
+    },
+    {
+      "id": "gate:content",
+      "kind": "gate",
+      "name": "content",
+      "checks": [
+        "all-caps-shout",
+        "aphoristic-cadence",
+        "bare-confirm-button",
+        "click-here-link",
+        "dumb-punctuation",
+        "em-dash-overuse",
+        "error-code-alone",
+        "exclamation-overload",
+        "favicon-missing",
+        "insensitive-terms",
+        "lorem-ipsum",
+        "marketing-buzzword",
+        "placeholder-copy",
+        "placeholder-name",
+        "plural-s-hack",
+        "prompt-leak-metadata",
+        "seo-meta-missing",
+        "text-in-image",
+        "theater-slop-phrase",
+        "window-alert"
+      ]
+    },
+    {
+      "id": "gate:ds-usage",
+      "kind": "gate",
+      "name": "ds-usage",
+      "checks": [
+        "hardcoded-color",
+        "off-system-font",
+        "off-system-token",
+        "undeclared-token"
+      ]
+    },
+    {
+      "id": "gate:layout",
+      "kind": "gate",
+      "name": "layout",
+      "checks": [
+        "absolute-without-relative",
+        "avoidable-screenshot-crop",
+        "clickable-no-pointer",
+        "css-100vw-width",
+        "dvh-over-100vh",
+        "edge-bar-no-safe-area",
+        "empty-flex-grid",
+        "fixed-width-overflow",
+        "font-display-missing",
+        "img-no-dimensions",
+        "input-font-below-16",
+        "missing-body",
+        "missing-doctype",
+        "missing-html-root",
+        "nested-scroll-container",
+        "root-overflow-x-hidden",
+        "sticky-hover-unguarded",
+        "tap-spacing-cramped",
+        "unclosed-structural-tag",
+        "viewport-unit-on-body"
+      ]
+    },
+    {
+      "id": "gate:taste",
+      "kind": "gate",
+      "name": "taste",
+      "checks": [
+        "ai-cliche-gradient",
+        "animation-no-reduced-motion",
+        "container-nesting-depth",
+        "data-numbers-not-tabular",
+        "equal-nested-radii",
+        "focus-ring-animates-in",
+        "font-scale-sprawl",
+        "gsap-dev-markers-shipped",
+        "gsap-no-reduced-motion",
+        "gsap-permanent-will-change",
+        "gsap-plugin-unregistered",
+        "gsap-scrub-and-toggle",
+        "gsap-transforms-pinned-el",
+        "italic-display-heading",
+        "keyframes-layout-props",
+        "linear-easing",
+        "mixed-icon-families",
+        "mode-invisible-surface",
+        "off-grid-spacing",
+        "overshoot-easing",
+        "pure-black-shadow",
+        "radius-sprawl",
+        "raw-hex-when-token-exists",
+        "safe-area-viewport-fit",
+        "scroll-listener-unthrottled",
+        "tap-target-undersized",
+        "text-arrow-as-interface-icon",
+        "tiny-body-text",
+        "transition-all",
+        "uppercase-tight-line-height",
+        "video-poster-missing",
+        "video-scrub-attrs",
+        "video-scrub-no-reduced-motion",
+        "z-index-inflation",
+        "z-index-off-ladder"
+      ]
+    },
+    {
+      "id": "gate:tell",
+      "kind": "gate",
+      "name": "tell",
+      "checks": [
+        "ai-color-palette",
+        "blinking-cursor",
+        "body-text-viewport-edge",
+        "border-accent-on-rounded",
+        "broken-image",
+        "codex-grid-background",
+        "content-hidden-at-rest",
+        "cramped-padding",
+        "cream-palette",
+        "dark-glow",
+        "edge-flush-cards",
+        "extreme-negative-tracking",
+        "first-viewport-column-overflow",
+        "flat-type-hierarchy",
+        "gpt-thin-border-wide-shadow",
+        "gradient-text",
+        "gray-on-color",
+        "heading-rhythm",
+        "hero-eyebrow-chip",
+        "icon-tile-stack",
+        "image-hover-transform",
+        "justified-text",
+        "kicker-above-heading",
+        "line-length",
+        "marquee",
+        "monotonous-spacing",
+        "nested-cards",
+        "numbered-section-labels",
+        "oversized-h1",
+        "overused-font",
+        "pulsing-dot",
+        "radial-halo",
+        "radial-spotlight-glow",
+        "repeated-container-text",
+        "repeating-stripes-gradient",
+        "script-error",
+        "shape-assembled-illustration",
+        "side-tab",
+        "text-occlusion",
+        "text-overflow",
+        "tight-leading",
+        "undersized-ui-text",
+        "wide-tracking"
+      ]
+    },
+    {
+      "id": "project:root",
+      "kind": "project",
+      "name": "project"
+    },
+    {
+      "id": "rule:convention:color.token-bound-fills",
+      "kind": "rule",
+      "name": "Bind solid fills to a colour token",
+      "category": "color",
+      "measured": {
+        "of": 15835,
+        "on": 249
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:convention:components.most-used",
+      "kind": "rule",
+      "name": "Build with Icons",
+      "category": "components",
+      "measured": {
+        "of": 1413,
+        "on": 453,
+        "value": "Icons"
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:convention:layout.auto-layout",
+      "kind": "rule",
+      "name": "Build frames with auto-layout",
+      "category": "layout",
+      "measured": {
+        "of": 3263,
+        "on": 1922
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:convention:radius.dominant",
+      "kind": "rule",
+      "name": "Use the dominant corner radius (0px)",
+      "category": "radius",
+      "measured": {
+        "of": 18040,
+        "on": 16514,
+        "value": 0
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:convention:spacing.dominant",
+      "kind": "rule",
+      "name": "Use the dominant spacing step (8px)",
+      "category": "spacing",
+      "measured": {
+        "of": 1794,
+        "on": 570,
+        "value": 8
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:convention:typography.dominant",
+      "kind": "rule",
+      "name": "Set text in Be Vietnam Pro",
+      "category": "typography",
+      "measured": {
+        "of": 1725,
+        "on": 1402,
+        "value": "Be Vietnam Pro"
+      },
+      "origin": "convention"
+    },
+    {
+      "id": "rule:soul:always:302eca26707b",
+      "kind": "rule",
+      "name": "Enforce Brand Book 3.0 hierarchy: `GO Yellow Gold` (`#F9A11B`, ink `#000000`) for primary CTAs & `Lái xe hộ`; `GO Royal Indigo` (`#47118D`, ink `#FFFFFF`) for trust surfaces & `Xe hợp đồng`; `GO Blue-Violet` (`#9968D8`) for `Xe sân bay`.",
+      "origin": "soul",
+      "section": "always"
+    },
+    {
+      "id": "rule:soul:always:358fcfebe959",
+      "kind": "rule",
+      "name": "Use only the 3 official GOCheap services: `Lái xe hộ`, `Xe sân bay`, `Xe hợp đồng`, with booking lead time `Đặt trước 30–60 phút`.",
+      "origin": "soul",
+      "section": "always"
+    },
+    {
+      "id": "rule:soul:always:40b356af5916",
+      "kind": "rule",
+      "name": "Display mandatory compliance cues where applicable: sensitive GPS data retention notice (raw GPS auto-deleted after 90 days), un-checked consent control, masked phone format (`09xx xxx 141`), verified driver badge (`Đã xác minh GPLX & Lý lịch tư pháp`), and legal entity strip (`CÔNG TY CỔ PHẦN GOCHEAP · MSDN: 0110738576 · Hotline: 024 7300 0636 · Email: hotro@gocheap.vn · gocheap.vn`).",
+      "origin": "soul",
+      "section": "always"
+    },
+    {
+      "id": "rule:soul:always:89dbff209786",
+      "kind": "rule",
+      "name": "Build responsive Auto Layout frames on a `4px` spacing grid with explicit touch targets (`>= 44×44pt`) and semantic tokens bound to Figma Variables.",
+      "origin": "soul",
+      "section": "always"
+    },
+    {
+      "id": "rule:soul:never:1d0b4103795b",
+      "kind": "rule",
+      "name": "Never pre-check personal data consent checkboxes (`Luật BVDLCN 91/2025`, `NĐ 356/2025`), expose unmasked customer/driver phone numbers in shared cards, or show cancellation fees (`Hủy chuyến (Miễn phí)`).",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "rule:soul:never:36fc8570a152",
+      "kind": "rule",
+      "name": "Never use muted text darker-than-minimum failure `#7F7F7F` (`4.0:1`) for readable body/caption copy on white; use `color.muted-foreground` (`#5E5E5E`, `6.5:1`).",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "rule:soul:never:58b6e69c870b",
+      "kind": "rule",
+      "name": "Never use off-brand fonts (`Plus Jakarta Sans`, `Gopher Display`, `DM Serif Display`, `SF Pro` on product UI copy); every text style and layer uses `Be Vietnam Pro`.",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "rule:soul:never:62d95e8cfd4f",
+      "kind": "rule",
+      "name": "Never place white `#FFFFFF` text on `GO Yellow Gold` (`#F9A11B`) or `GO Yellow` (`#FFC630`) / `GO Lime` (`#FFFD6D`) surfaces; use `#000000` (`>= 10.1:1` WCAG AAA).",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "rule:soul:never:b97f202a5227",
+      "kind": "rule",
+      "name": "Never use banned service names (`Taxi`, `Xe ghép`, `DriverX`) or invent unapproved hotline/email contacts.",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "rule:soul:never:d3ff2dc7785b",
+      "kind": "rule",
+      "name": "Never use raw inline hex colors, off-grid spacing, or > 4 distinct non-zero border radii.",
+      "origin": "soul",
+      "section": "never"
+    },
+    {
+      "id": "token:color.accent",
+      "kind": "token",
+      "name": "color.accent",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFC630"
+    },
+    {
+      "id": "token:color.accent-foreground",
+      "kind": "token",
+      "name": "color.accent-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#000000"
+    },
+    {
+      "id": "token:color.background",
+      "kind": "token",
+      "name": "color.background",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.background-subtle",
+      "kind": "token",
+      "name": "color.background-subtle",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    {
+      "id": "token:color.border",
+      "kind": "token",
+      "name": "color.border",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#D2D2D7"
+    },
+    {
+      "id": "token:color.border-strong",
+      "kind": "token",
+      "name": "color.border-strong",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#B3BBBF"
+    },
+    {
+      "id": "token:color.border-subtle",
+      "kind": "token",
+      "name": "color.border-subtle",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#F5F5F5"
+    },
+    {
+      "id": "token:color.card",
+      "kind": "token",
+      "name": "color.card",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.card-foreground",
+      "kind": "token",
+      "name": "color.card-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    {
+      "id": "token:color.destructive",
+      "kind": "token",
+      "name": "color.destructive",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#DC2626"
+    },
+    {
+      "id": "token:color.destructive-foreground",
+      "kind": "token",
+      "name": "color.destructive-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.destructive-surface",
+      "kind": "token",
+      "name": "color.destructive-surface",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FEE2E2"
+    },
+    {
+      "id": "token:color.foreground",
+      "kind": "token",
+      "name": "color.foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    {
+      "id": "token:color.foreground-strong",
+      "kind": "token",
+      "name": "color.foreground-strong",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#000000"
+    },
+    {
+      "id": "token:color.info",
+      "kind": "token",
+      "name": "color.info",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#1D4ED8"
+    },
+    {
+      "id": "token:color.info-foreground",
+      "kind": "token",
+      "name": "color.info-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.info-surface",
+      "kind": "token",
+      "name": "color.info-surface",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#DBEAFE"
+    },
+    {
+      "id": "token:color.input",
+      "kind": "token",
+      "name": "color.input",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#E3E6E8"
+    },
+    {
+      "id": "token:color.muted",
+      "kind": "token",
+      "name": "color.muted",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    {
+      "id": "token:color.muted-foreground",
+      "kind": "token",
+      "name": "color.muted-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#5E5E5E"
+    },
+    {
+      "id": "token:color.neutral",
+      "kind": "token",
+      "name": "color.neutral",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#4A4A4A"
+    },
+    {
+      "id": "token:color.popover",
+      "kind": "token",
+      "name": "color.popover",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.popover-foreground",
+      "kind": "token",
+      "name": "color.popover-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    {
+      "id": "token:color.primary",
+      "kind": "token",
+      "name": "color.primary",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#F9A11B"
+    },
+    {
+      "id": "token:color.primary-foreground",
+      "kind": "token",
+      "name": "color.primary-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#000000"
+    },
+    {
+      "id": "token:color.primary-hover",
+      "kind": "token",
+      "name": "color.primary-hover",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#E5900F"
+    },
+    {
+      "id": "token:color.ring",
+      "kind": "token",
+      "name": "color.ring",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#47118D"
+    },
+    {
+      "id": "token:color.secondary",
+      "kind": "token",
+      "name": "color.secondary",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#47118D"
+    },
+    {
+      "id": "token:color.secondary-foreground",
+      "kind": "token",
+      "name": "color.secondary-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.service-airport",
+      "kind": "token",
+      "name": "color.service-airport",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#9968D8"
+    },
+    {
+      "id": "token:color.service-promo",
+      "kind": "token",
+      "name": "color.service-promo",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFD6D"
+    },
+    {
+      "id": "token:color.success",
+      "kind": "token",
+      "name": "color.success",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#15803D"
+    },
+    {
+      "id": "token:color.success-foreground",
+      "kind": "token",
+      "name": "color.success-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.success-surface",
+      "kind": "token",
+      "name": "color.success-surface",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#DCFCE7"
+    },
+    {
+      "id": "token:color.surface-gold-tint",
+      "kind": "token",
+      "name": "color.surface-gold-tint",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FEECD1"
+    },
+    {
+      "id": "token:color.surface-indigo-tint",
+      "kind": "token",
+      "name": "color.surface-indigo-tint",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#EDE7F4"
+    },
+    {
+      "id": "token:color.warning",
+      "kind": "token",
+      "name": "color.warning",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#B45309"
+    },
+    {
+      "id": "token:color.warning-foreground",
+      "kind": "token",
+      "name": "color.warning-foreground",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:color.warning-surface",
+      "kind": "token",
+      "name": "color.warning-surface",
+      "area": "tokens:color",
+      "type": "color",
+      "value": "#FEF3C7"
+    },
+    {
+      "id": "token:duration.base",
+      "kind": "token",
+      "name": "duration.base",
+      "area": "tokens:duration",
+      "type": "duration",
+      "value": "240ms"
+    },
+    {
+      "id": "token:duration.fast",
+      "kind": "token",
+      "name": "duration.fast",
+      "area": "tokens:duration",
+      "type": "duration",
+      "value": "150ms"
+    },
+    {
+      "id": "token:duration.slow",
+      "kind": "token",
+      "name": "duration.slow",
+      "area": "tokens:duration",
+      "type": "duration",
+      "value": "360ms"
+    },
+    {
+      "id": "token:font-family.body",
+      "kind": "token",
+      "name": "font-family.body",
+      "area": "tokens:font-family",
+      "type": "fontFamily",
+      "value": "'Be Vietnam Pro', system-ui, -apple-system, sans-serif"
+    },
+    {
+      "id": "token:font-family.display",
+      "kind": "token",
+      "name": "font-family.display",
+      "area": "tokens:font-family",
+      "type": "fontFamily",
+      "value": "'Be Vietnam Pro', system-ui, -apple-system, sans-serif"
+    },
+    {
+      "id": "token:font-size.4xl",
+      "kind": "token",
+      "name": "font-size.4xl",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:font-size.body",
+      "kind": "token",
+      "name": "font-size.body",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "14px"
+    },
+    {
+      "id": "token:font-size.body-lg",
+      "kind": "token",
+      "name": "font-size.body-lg",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "16px"
+    },
+    {
+      "id": "token:font-size.caption",
+      "kind": "token",
+      "name": "font-size.caption",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "12px"
+    },
+    {
+      "id": "token:font-size.display",
+      "kind": "token",
+      "name": "font-size.display",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:font-size.h1",
+      "kind": "token",
+      "name": "font-size.h1",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "20px"
+    },
+    {
+      "id": "token:font-size.h2",
+      "kind": "token",
+      "name": "font-size.h2",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "18px"
+    },
+    {
+      "id": "token:font-size.lg",
+      "kind": "token",
+      "name": "font-size.lg",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "18px"
+    },
+    {
+      "id": "token:font-size.md",
+      "kind": "token",
+      "name": "font-size.md",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "16px"
+    },
+    {
+      "id": "token:font-size.micro",
+      "kind": "token",
+      "name": "font-size.micro",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "11px"
+    },
+    {
+      "id": "token:font-size.sm",
+      "kind": "token",
+      "name": "font-size.sm",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "14px"
+    },
+    {
+      "id": "token:font-size.title",
+      "kind": "token",
+      "name": "font-size.title",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "16px"
+    },
+    {
+      "id": "token:font-size.xs",
+      "kind": "token",
+      "name": "font-size.xs",
+      "area": "tokens:font-size",
+      "type": "dimension",
+      "value": "12px"
+    },
+    {
+      "id": "token:font-weight.bold",
+      "kind": "token",
+      "name": "font-weight.bold",
+      "area": "tokens:font-weight",
+      "type": "fontWeight",
+      "value": 700
+    },
+    {
+      "id": "token:font-weight.medium",
+      "kind": "token",
+      "name": "font-weight.medium",
+      "area": "tokens:font-weight",
+      "type": "fontWeight",
+      "value": 500
+    },
+    {
+      "id": "token:font-weight.regular",
+      "kind": "token",
+      "name": "font-weight.regular",
+      "area": "tokens:font-weight",
+      "type": "fontWeight",
+      "value": 400
+    },
+    {
+      "id": "token:font-weight.semibold",
+      "kind": "token",
+      "name": "font-weight.semibold",
+      "area": "tokens:font-weight",
+      "type": "fontWeight",
+      "value": 600
+    },
+    {
+      "id": "token:font.sans",
+      "kind": "token",
+      "name": "font.sans",
+      "area": "tokens:font",
+      "type": "fontFamily",
+      "value": "'Be Vietnam Pro', system-ui, -apple-system, sans-serif"
+    },
+    {
+      "id": "token:line-height.body",
+      "kind": "token",
+      "name": "line-height.body",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "20px"
+    },
+    {
+      "id": "token:line-height.body-lg",
+      "kind": "token",
+      "name": "line-height.body-lg",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:line-height.caption",
+      "kind": "token",
+      "name": "line-height.caption",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "16px"
+    },
+    {
+      "id": "token:line-height.display",
+      "kind": "token",
+      "name": "line-height.display",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "32px"
+    },
+    {
+      "id": "token:line-height.h1",
+      "kind": "token",
+      "name": "line-height.h1",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "28px"
+    },
+    {
+      "id": "token:line-height.h2",
+      "kind": "token",
+      "name": "line-height.h2",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "26px"
+    },
+    {
+      "id": "token:line-height.micro",
+      "kind": "token",
+      "name": "line-height.micro",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "14px"
+    },
+    {
+      "id": "token:line-height.title",
+      "kind": "token",
+      "name": "line-height.title",
+      "area": "tokens:line-height",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:primitive.amber-100",
+      "kind": "token",
+      "name": "primitive.amber-100",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FEF3C7"
+    },
+    {
+      "id": "token:primitive.amber-700",
+      "kind": "token",
+      "name": "primitive.amber-700",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#B45309"
+    },
+    {
+      "id": "token:primitive.blue-100",
+      "kind": "token",
+      "name": "primitive.blue-100",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#DBEAFE"
+    },
+    {
+      "id": "token:primitive.blue-700",
+      "kind": "token",
+      "name": "primitive.blue-700",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#1D4ED8"
+    },
+    {
+      "id": "token:primitive.brand-gold",
+      "kind": "token",
+      "name": "primitive.brand-gold",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#F9A11B"
+    },
+    {
+      "id": "token:primitive.brand-gold-hover",
+      "kind": "token",
+      "name": "primitive.brand-gold-hover",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#E5900F"
+    },
+    {
+      "id": "token:primitive.brand-gold-tint",
+      "kind": "token",
+      "name": "primitive.brand-gold-tint",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FEECD1"
+    },
+    {
+      "id": "token:primitive.brand-indigo",
+      "kind": "token",
+      "name": "primitive.brand-indigo",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#47118D"
+    },
+    {
+      "id": "token:primitive.brand-indigo-tint",
+      "kind": "token",
+      "name": "primitive.brand-indigo-tint",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#EDE7F4"
+    },
+    {
+      "id": "token:primitive.brand-lime",
+      "kind": "token",
+      "name": "primitive.brand-lime",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FFFD6D"
+    },
+    {
+      "id": "token:primitive.brand-violet",
+      "kind": "token",
+      "name": "primitive.brand-violet",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#9968D8"
+    },
+    {
+      "id": "token:primitive.brand-yellow",
+      "kind": "token",
+      "name": "primitive.brand-yellow",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FFC630"
+    },
+    {
+      "id": "token:primitive.green-100",
+      "kind": "token",
+      "name": "primitive.green-100",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#DCFCE7"
+    },
+    {
+      "id": "token:primitive.green-700",
+      "kind": "token",
+      "name": "primitive.green-700",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#15803D"
+    },
+    {
+      "id": "token:primitive.neutral-0",
+      "kind": "token",
+      "name": "primitive.neutral-0",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    {
+      "id": "token:primitive.neutral-100",
+      "kind": "token",
+      "name": "primitive.neutral-100",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    {
+      "id": "token:primitive.neutral-150",
+      "kind": "token",
+      "name": "primitive.neutral-150",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#F5F5F5"
+    },
+    {
+      "id": "token:primitive.neutral-200",
+      "kind": "token",
+      "name": "primitive.neutral-200",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#E3E6E8"
+    },
+    {
+      "id": "token:primitive.neutral-300",
+      "kind": "token",
+      "name": "primitive.neutral-300",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#D2D2D7"
+    },
+    {
+      "id": "token:primitive.neutral-400",
+      "kind": "token",
+      "name": "primitive.neutral-400",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#B3BBBF"
+    },
+    {
+      "id": "token:primitive.neutral-50",
+      "kind": "token",
+      "name": "primitive.neutral-50",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#F8F9FA"
+    },
+    {
+      "id": "token:primitive.neutral-500",
+      "kind": "token",
+      "name": "primitive.neutral-500",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#A0A0A0"
+    },
+    {
+      "id": "token:primitive.neutral-600",
+      "kind": "token",
+      "name": "primitive.neutral-600",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#8A8A8A"
+    },
+    {
+      "id": "token:primitive.neutral-650",
+      "kind": "token",
+      "name": "primitive.neutral-650",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#7F7F7F"
+    },
+    {
+      "id": "token:primitive.neutral-700",
+      "kind": "token",
+      "name": "primitive.neutral-700",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#5E5E5E"
+    },
+    {
+      "id": "token:primitive.neutral-800",
+      "kind": "token",
+      "name": "primitive.neutral-800",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#4A4A4A"
+    },
+    {
+      "id": "token:primitive.neutral-900",
+      "kind": "token",
+      "name": "primitive.neutral-900",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    {
+      "id": "token:primitive.neutral-950",
+      "kind": "token",
+      "name": "primitive.neutral-950",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#000000"
+    },
+    {
+      "id": "token:primitive.red-100",
+      "kind": "token",
+      "name": "primitive.red-100",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#FEE2E2"
+    },
+    {
+      "id": "token:primitive.red-600",
+      "kind": "token",
+      "name": "primitive.red-600",
+      "area": "tokens:primitive",
+      "type": "color",
+      "value": "#DC2626"
+    },
+    {
+      "id": "token:radius.button",
+      "kind": "token",
+      "name": "radius.button",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "8px"
+    },
+    {
+      "id": "token:radius.card",
+      "kind": "token",
+      "name": "radius.card",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "12px"
+    },
+    {
+      "id": "token:radius.full",
+      "kind": "token",
+      "name": "radius.full",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "9999px"
+    },
+    {
+      "id": "token:radius.lg",
+      "kind": "token",
+      "name": "radius.lg",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "12px"
+    },
+    {
+      "id": "token:radius.md",
+      "kind": "token",
+      "name": "radius.md",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "8px"
+    },
+    {
+      "id": "token:radius.pill",
+      "kind": "token",
+      "name": "radius.pill",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "9999px"
+    },
+    {
+      "id": "token:radius.sm",
+      "kind": "token",
+      "name": "radius.sm",
+      "area": "tokens:radius",
+      "type": "dimension",
+      "value": "4px"
+    },
+    {
+      "id": "token:space.6",
+      "kind": "token",
+      "name": "space.6",
+      "area": "tokens:space",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:spacing.1",
+      "kind": "token",
+      "name": "spacing.1",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "4px"
+    },
+    {
+      "id": "token:spacing.10",
+      "kind": "token",
+      "name": "spacing.10",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "40px"
+    },
+    {
+      "id": "token:spacing.12",
+      "kind": "token",
+      "name": "spacing.12",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "48px"
+    },
+    {
+      "id": "token:spacing.2",
+      "kind": "token",
+      "name": "spacing.2",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "8px"
+    },
+    {
+      "id": "token:spacing.3",
+      "kind": "token",
+      "name": "spacing.3",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "12px"
+    },
+    {
+      "id": "token:spacing.4",
+      "kind": "token",
+      "name": "spacing.4",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "16px"
+    },
+    {
+      "id": "token:spacing.5",
+      "kind": "token",
+      "name": "spacing.5",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "20px"
+    },
+    {
+      "id": "token:spacing.6",
+      "kind": "token",
+      "name": "spacing.6",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "24px"
+    },
+    {
+      "id": "token:spacing.8",
+      "kind": "token",
+      "name": "spacing.8",
+      "area": "tokens:spacing",
+      "type": "dimension",
+      "value": "32px"
+    }
+  ],
+  "links": [
+    {
+      "kind": "constrains",
+      "from": "rule:convention:color.token-bound-fills",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:convention:components.most-used",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:convention:layout.auto-layout",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:convention:radius.dominant",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:convention:spacing.dominant",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:convention:typography.dominant",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:always:302eca26707b",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:always:358fcfebe959",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:always:40b356af5916",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:always:89dbff209786",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:1d0b4103795b",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:36fc8570a152",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:58b6e69c870b",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:62d95e8cfd4f",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:b97f202a5227",
+      "to": "project:root"
+    },
+    {
+      "kind": "constrains",
+      "from": "rule:soul:never:d3ff2dc7785b",
+      "to": "project:root"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "project",
+      "status": "read",
+      "nodes": 1,
+      "note": "always one node"
+    },
+    {
+      "kind": "token",
+      "status": "read",
+      "nodes": 117,
+      "note": "117 from the sealed token store"
+    },
+    {
+      "kind": "component",
+      "status": "read",
+      "nodes": 48,
+      "note": "48 from the sealed component registry"
+    },
+    {
+      "kind": "screen",
+      "status": "not-sensed",
+      "nodes": 0,
+      "note": "Figma: the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames; code: no app root found; the code door is not read",
+      "doors": [
+        {
+          "door": "figma",
+          "status": "not-sensed",
+          "nodes": 0,
+          "note": "the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames"
+        },
+        {
+          "door": "code",
+          "status": "missing",
+          "nodes": 0,
+          "note": "no app root found; the code door is not read"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "status": "read",
+      "nodes": 16,
+      "note": "soul: 10 ratified; adherence: no promoted rule file; conventions: 6 measured; 3 adherence and 11 soul proposal(s) waiting, not nodes"
+    },
+    {
+      "kind": "gate",
+      "status": "read",
+      "nodes": 7,
+      "note": "7 gate families of the kernel"
+    },
+    {
+      "kind": "ruling",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no design/knowledge/rulings.json"
+    },
+    {
+      "kind": "principle",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no design/principles.json"
+    },
+    {
+      "kind": "term",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no CONTEXT.md"
+    },
+    {
+      "kind": "pattern",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no design/patterns/"
+    },
+    {
+      "kind": "app",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no design/knowledge/screens.meta.json"
+    },
+    {
+      "kind": "feature",
+      "status": "missing",
+      "nodes": 0,
+      "note": "no design/knowledge/screens.meta.json"
+    }
+  ],
+  "linkReports": [
+    {
+      "link": "belongs-to",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": []
+    },
+    {
+      "link": "checked-by",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": [
+        "16 rule(s) are evaluated by no gate family: they get no checked-by link"
+      ],
+      "notChecked": 16
+    },
+    {
+      "link": "constrains",
+      "written": 16,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": []
+    },
+    {
+      "link": "consumes-token",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 48,
+      "details": [],
+      "notSensedReason": "48 component(s) have no bound-variable entry in the scan: re-scan with figma-agent scan-design-system --out design/ds.json"
+    },
+    {
+      "link": "defines",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": []
+    },
+    {
+      "link": "governs",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": []
+    },
+    {
+      "link": "superseded-by",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": []
+    },
+    {
+      "link": "uses-component",
+      "written": 0,
+      "unresolved": 0,
+      "notSensed": 0,
+      "details": [],
+      "notSensedReason": "the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames"
+    }
+  ],
+  "proposals": {
+    "rules": 3,
+    "soul": 11
+  },
+  "uncovered": [
+    {
+      "kind": "component",
+      "count": 48
+    },
+    {
+      "kind": "token",
+      "count": 117
+    }
+  ]
+}

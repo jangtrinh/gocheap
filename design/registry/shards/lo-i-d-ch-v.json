@@ -1,0 +1,12 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Choose,Default)",
+  "markup": "",
+  "name": "Loại dịch vụ",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Choose",
+    "Property 1=Default"
+  ]
+}

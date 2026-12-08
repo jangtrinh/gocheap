@@ -1,0 +1,950 @@
+{
+ "generatedAt": "2026-12-08T13:00:29.847Z",
+ "file": "GOCheap - Audit by JANG",
+ "page": "Design",
+ "dsScanAt": "2026-12-08T12:58:49.658Z",
+ "counts": {
+  "components": 67,
+  "withProperties": 37,
+  "ambiguousNames": 8
+ },
+ "components": {
+  "Brand/Logo GOCheap": {
+   "id": "5009:16607",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "System/StatusBar iOS": {
+   "id": "5009:16634",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Nav/App Header": {
+   "id": "5009:16646",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Button/Primary Orange": {
+   "id": "5009:16652",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Button/Secondary Indigo": {
+   "id": "5009:16654",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Compliance/Sensitive Data Banner": {
+   "id": "5009:16656",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Compliance/Consent Checkbox (Unchecked)": {
+   "id": "5009:16663",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Nav/Bottom Customer": {
+   "id": "5009:16666",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Nav/Bottom Driver": {
+   "id": "5009:16685",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Compliance/Verified Driver Badge": {
+   "id": "5009:16709",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Compliance/Legal Entity Strip": {
+   "id": "5009:16714",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Brand 3.0 / Button": {
+   "id": "7002:25448",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Tone": {
+     "type": "VARIANT",
+     "options": [
+      "Primary",
+      "Secondary"
+     ]
+    },
+    "State": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Disabled"
+     ]
+    }
+   }
+  },
+  "Brand 3.0 / Consent Checkbox": {
+   "id": "7002:25463",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Checked": {
+     "type": "VARIANT",
+     "options": [
+      "False",
+      "True"
+     ]
+    },
+    "State": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Disabled"
+     ]
+    }
+   }
+  },
+  "Icons": {
+   "id": "8:14053",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Back",
+      "Calendar",
+      "Call",
+      "Camera",
+      "Card",
+      "Check",
+      "Clock",
+      "Cmt",
+      "Delete",
+      "Discount",
+      "Edit",
+      "Email",
+      "Female",
+      "Filter",
+      "Gift",
+      "Home",
+      "Like",
+      "Location",
+      "Love",
+      "Male",
+      "Member",
+      "Money",
+      "My Vehicle",
+      "Noti",
+      "Paper",
+      "Play",
+      "Point",
+      "Profile",
+      "Setting",
+      "Star",
+      "Support",
+      "Tag",
+      "Wallet",
+      "Down",
+      "Check1",
+      "Change",
+      "Location1",
+      "My Location",
+      "Close",
+      "Variant40",
+      "Search",
+      "MMenu",
+      "Copy",
+      "Banking",
+      "Variant45",
+      "Timing",
+      "Plus",
+      "Off",
+      "Up",
+      "Right1"
+     ]
+    }
+   },
+   "usesOnPage": 463
+  },
+  "Icon fill": {
+   "id": "37:23758",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "To",
+      "My locatio",
+      "Call",
+      "Sale",
+      "Change UI",
+      "Birthday",
+      "Noctice",
+      "L-Purple",
+      "Chat",
+      "FAQ",
+      "hotline"
+     ]
+    }
+   },
+   "usesOnPage": 32
+  },
+  "Icon": {
+   "id": "36:16089",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Icon",
+      "Logo"
+     ]
+    }
+   },
+   "usesOnPage": 27,
+   "ambiguousIds": [
+    "36:16089",
+    "2:38",
+    "2:926",
+    "42:43077"
+   ]
+  },
+  "Back": {
+   "id": "31:17801",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 54
+  },
+  "Icons / T3.2025": {
+   "id": "448:22808",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Accessories",
+      "Cleaning",
+      "Health",
+      "Insurance",
+      "Legal",
+      "Maintance",
+      "Mechanic",
+      "Parking",
+      "Purchase",
+      "Travel",
+      "Mua xe cũ",
+      "Đầu tư",
+      "Clb"
+     ]
+    }
+   }
+  },
+  "Menu icon": {
+   "id": "530:2375",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "History",
+      "Home",
+      "Noti",
+      "Profile",
+      "Promotion",
+      "Chat1",
+      "Variant10",
+      "Variant11",
+      "Variant12",
+      "Variant7",
+      "Variant8",
+      "Variant9"
+     ]
+    }
+   }
+  },
+  "Dịch vụ": {
+   "id": "2:32346",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Lái xe hộ",
+      "Xe SB",
+      "Xe HĐ"
+     ]
+    }
+   },
+   "usesOnPage": 45
+  },
+  "Switch": {
+   "id": "32:14704",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Off",
+      "On"
+     ]
+    }
+   },
+   "usesOnPage": 4
+  },
+  "Text Fields": {
+   "id": "2:30964",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Disable",
+      "Pressing",
+      "Filled",
+      "Note",
+      "Note P"
+     ]
+    }
+   },
+   "usesOnPage": 46,
+   "ambiguousIds": [
+    "2:30964",
+    "2:1433"
+   ]
+  },
+  "Input": {
+   "id": "31:14736",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Pressing",
+      "Typing",
+      "Filled"
+     ]
+    }
+   },
+   "usesOnPage": 10
+  },
+  "Button": {
+   "id": "36:15778",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "2",
+      "1"
+     ]
+    }
+   },
+   "usesOnPage": 5,
+   "ambiguousIds": [
+    "36:15778",
+    "2:276"
+   ]
+  },
+  "Button Small": {
+   "id": "31:14673",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Choose"
+     ]
+    }
+   },
+   "usesOnPage": 11
+  },
+  "Action": {
+   "id": "650:19222",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Choose",
+      "Icon"
+     ]
+    }
+   }
+  },
+  "Tab": {
+   "id": "31:18357",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "2",
+      "1"
+     ]
+    }
+   },
+   "usesOnPage": 4,
+   "ambiguousIds": [
+    "31:18357",
+    "2:200"
+   ]
+  },
+  "Bottom navigation": {
+   "id": "8:14353",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 10
+  },
+  "Service": {
+   "id": "8:16242",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Choose",
+      "Default"
+     ]
+    }
+   }
+  },
+  "Loại dịch vụ": {
+   "id": "25:16408",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Choose",
+      "Default"
+     ]
+    }
+   },
+   "usesOnPage": 32
+  },
+  "Pick up location": {
+   "id": "22:10620",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "My Location"
+     ]
+    }
+   },
+   "usesOnPage": 27,
+   "ambiguousIds": [
+    "22:10620",
+    "2:395"
+   ]
+  },
+  "Airport": {
+   "id": "32:12071",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 5
+  },
+  "Result": {
+   "id": "32:13781",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Choose time"
+     ]
+    }
+   },
+   "usesOnPage": 2
+  },
+  "Driver": {
+   "id": "34:18927",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Mpa",
+      "Icon",
+      "Xe HĐ"
+     ]
+    }
+   },
+   "usesOnPage": 31
+  },
+  "Complete info": {
+   "id": "34:20215",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Driver",
+      "Info",
+      "Payment",
+      "Rating",
+      "Rate",
+      "My car",
+      "Rent Vehicle"
+     ]
+    }
+   },
+   "usesOnPage": 30
+  },
+  "Finding-Driver": {
+   "id": "34:20425",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Button",
+      "Code",
+      "Fee",
+      "Finding",
+      "distance",
+      "Vehicle",
+      "Driver is coming",
+      "Xe HĐ",
+      "LXH"
+     ]
+    }
+   },
+   "usesOnPage": 40
+  },
+  "Status": {
+   "id": "34:23697",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Done",
+      "Cancel"
+     ]
+    }
+   },
+   "usesOnPage": 4,
+   "ambiguousIds": [
+    "34:23697",
+    "2:1421"
+   ]
+  },
+  "History": {
+   "id": "34:23939",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Done",
+      "Cancel"
+     ]
+    }
+   },
+   "usesOnPage": 4
+  },
+  "History/Location": {
+   "id": "42:36277",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 5
+  },
+  "Noti": {
+   "id": "34:24632",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Read",
+      "Unread"
+     ]
+    }
+   },
+   "usesOnPage": 4,
+   "ambiguousIds": [
+    "34:24632",
+    "2:2314"
+   ]
+  },
+  "Popup": {
+   "id": "31:15776",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 4
+  },
+  "News": {
+   "id": "2:31153",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 19
+  },
+  "News / T3.2025": {
+   "id": "441:22638",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Voucher": {
+   "id": "31:14365",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {},
+   "usesOnPage": 27,
+   "ambiguousIds": [
+    "31:14365",
+    "2:1121"
+   ]
+  },
+  "Member Voucher": {
+   "id": "58:18754",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Out of stock"
+     ]
+    }
+   },
+   "usesOnPage": 2
+  },
+  "Package": {
+   "id": "42:47785",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "usesOnPage": 9
+  },
+  "Method logo": {
+   "id": "261:18458",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Apple",
+      "Momo",
+      "Zalo",
+      "Cash",
+      "VN Pay",
+      "VVP",
+      "Vietcom",
+      "Credit",
+      "Credit-Add"
+     ]
+    }
+   },
+   "usesOnPage": 14
+  },
+  "Method": {
+   "id": "261:18535",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Default",
+      "Choose",
+      "Icon"
+     ]
+    }
+   },
+   "usesOnPage": 14
+  },
+  "Component 1/Mess": {
+   "id": "536:2606",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "properties": {}
+  },
+  "Membership": {
+   "id": "42:45523",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Sắp HH-Năm2",
+      "Member-Tháng",
+      "VIP Member-Tháng",
+      "Member-Năm",
+      "VIP Member-Năm",
+      "Sắp HH-Tháng",
+      "Sắpp H-Năm1"
+     ]
+    }
+   }
+  },
+  "System / iOS / Status Bar": {
+   "id": "2:19",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 84,
+   "properties": {}
+  },
+  "System": {
+   "id": "2:32",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 107,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "iOS"
+     ]
+    },
+    "Property 2": {
+     "type": "VARIANT",
+     "options": [
+      "Black",
+      "White"
+     ]
+    }
+   }
+  },
+  "Services icon": {
+   "id": "2:287",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 17,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "LXH",
+      "XTC",
+      "XHĐ",
+      "XSB"
+     ]
+    }
+   }
+  },
+  "Overlay": {
+   "id": "2:393",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 15,
+   "properties": {}
+  },
+  "Frame 835": {
+   "id": "25:18287",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 8,
+   "properties": {}
+  },
+  "Button Bottom": {
+   "id": "2:916",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 11,
+   "properties": {}
+  },
+  "Iconly/Bulk/Show": {
+   "id": "2:209",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 38,
+   "properties": {}
+  },
+  "iOS Keyboards": {
+   "id": "2:426",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 19,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Keyboard"
+     ]
+    },
+    "Property 2": {
+     "type": "VARIANT",
+     "options": [
+      "Light"
+     ]
+    },
+    "Property 3": {
+     "type": "VARIANT",
+     "options": [
+      "Alphabetic",
+      "Dictation",
+      "Emoji",
+      "Numeric"
+     ]
+    }
+   }
+  },
+  "Vehicle": {
+   "id": "2:1069",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 12,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Car",
+      "Motor",
+      "SH"
+     ]
+    }
+   }
+  },
+  "GOCheap Point": {
+   "id": "2:1063",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 30,
+   "properties": {}
+  },
+  "trang chủ DG": {
+   "id": "2:1470",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 14,
+   "properties": {}
+  },
+  "Language": {
+   "id": "2:1426",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 1,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "EN",
+      "VN"
+     ]
+    }
+   }
+  },
+  "country_flag": {
+   "id": "2:1467",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 16,
+   "properties": {}
+  },
+  "Avatars": {
+   "id": "2:1722",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 10,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "104x104",
+      "24x24",
+      "40x40",
+      "56x56",
+      "72x72",
+      "80x80"
+     ]
+    }
+   }
+  },
+  "logo": {
+   "id": "2:1488",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 2,
+   "properties": {}
+  },
+  "Voucher icon": {
+   "id": "2:1277",
+   "type": "COMPONENT_SET",
+   "local": true,
+   "usesOnPage": 1,
+   "properties": {
+    "Property 1": {
+     "type": "VARIANT",
+     "options": [
+      "Sad",
+      "Happy"
+     ]
+    }
+   }
+  },
+  "Name/Package": {
+   "id": "42:43164",
+   "type": "COMPONENT",
+   "local": true,
+   "usesOnPage": 10,
+   "properties": {}
+  }
+ }
+}

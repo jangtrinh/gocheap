@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "onboard": {
+    "rulings": [
+      {
+        "kind": "figma-library-pages",
+        "fingerprint": "503a283f768581f81a4bb8c87ddf9f2276b07f8c182b32dd55c7ef94ecb55b34",
+        "choice": [
+          "review-individually"
+        ],
+        "covers": [
+          "0:1",
+          "22:12497",
+          "410:16684",
+          "42:31292"
+        ],
+        "members": {
+          "42:31292": "keep",
+          "0:1": "keep",
+          "410:16684": "keep",
+          "22:12497": "drop"
+        },
+        "actor": "owner",
+        "at": "2026-12-08T12:52:00.748Z"
+      },
+      {
+        "kind": "duplicate-component-names",
+        "fingerprint": "1fc74f9fdce5cc39ab5b23127bdc3e7c250659bc2844d109a810c5f1e1792dbf",
+        "choice": "rename-all",
+        "covers": [
+          "Icons#448:22808,8:14053",
+          "News#2:31153,441:22638"
+        ],
+        "members": {
+          "Icons#448:22808,8:14053": "rename-all",
+          "News#2:31153,441:22638": "rename-all"
+        },
+        "actor": "owner",
+        "at": "2026-12-08T12:52:11.370Z"
+      },
+      {
+        "kind": "app-roots",
+        "fingerprint": "b47d69d6951b818e5c04b2221356016921ba0f99ebedbe4cd6900ba3655fe4ad",
+        "choice": [
+          "review-individually"
+        ],
+        "covers": [
+          "plans/01-figma-ds-onboard/ingest-after/registry/shards",
+          "plans/01-figma-ds-onboard/ingest-baseline/registry/shards"
+        ],
+        "members": {
+          "plans/01-figma-ds-onboard/ingest-after/registry/shards": "drop",
+          "plans/01-figma-ds-onboard/ingest-baseline/registry/shards": "drop"
+        },
+        "actor": "owner",
+        "at": "2026-12-08T12:59:24.144Z"
+      }
+    ]
+  }
+}

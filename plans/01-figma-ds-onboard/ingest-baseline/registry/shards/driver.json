@@ -1,0 +1,13 @@
+{
+  "category": "COMPONENT_SET",
+  "description": "Figma COMPONENT_SET · props: Property 1(Mpa,Icon,Xe HĐ)",
+  "markup": "",
+  "name": "Driver",
+  "scope": "local",
+  "tokensUsed": [],
+  "variants": [
+    "Property 1=Icon",
+    "Property 1=Mpa",
+    "Property 1=Xe HĐ"
+  ]
+}
