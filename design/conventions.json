@@ -25,18 +25,18 @@
     ]
   },
   "totals": {
-    "sections": 12,
-    "walkedSections": 12,
-    "screens": 97,
-    "nodesWalked": 28089,
-    "autoFrames": 1922,
+    "sections": 11,
+    "walkedSections": 11,
+    "screens": 95,
+    "nodesWalked": 28051,
+    "autoFrames": 1904,
     "rawFrames": 1341,
-    "boundFills": 249,
-    "rawFills": 15586,
+    "boundFills": 3564,
+    "rawFills": 12233,
     "spacing": [
       [
         0,
-        41
+        36
       ],
       [
         1,
@@ -44,11 +44,11 @@
       ],
       [
         2,
-        7
+        2
       ],
       [
         4,
-        301
+        300
       ],
       [
         5,
@@ -56,7 +56,7 @@
       ],
       [
         8,
-        570
+        569
       ],
       [
         10,
@@ -68,7 +68,7 @@
       ],
       [
         12,
-        74
+        69
       ],
       [
         14,
@@ -80,7 +80,7 @@
       ],
       [
         16,
-        208
+        207
       ],
       [
         24,
@@ -178,7 +178,7 @@
     "radius": [
       [
         0,
-        16514
+        16504
       ],
       [
         1,
@@ -198,11 +198,7 @@
       ],
       [
         8,
-        286
-      ],
-      [
-        10,
-        1
+        281
       ],
       [
         12,
@@ -210,7 +206,7 @@
       ],
       [
         16,
-        141
+        139
       ],
       [
         18,
@@ -234,37 +230,25 @@
       ],
       [
         60,
-        41
+        8
       ],
       [
         80,
-        84
+        60
       ],
       [
         100,
         123
       ],
       [
-        690,
-        1
+        9999,
+        58
       ]
     ],
     "fonts": [
       [
         "Be Vietnam Pro",
-        1402
-      ],
-      [
-        "DM Serif Display",
-        8
-      ],
-      [
-        "Gopher Display",
-        20
-      ],
-      [
-        "Plus Jakarta Sans",
-        214
+        1633
       ],
       [
         "SF Pro",
@@ -305,7 +289,7 @@
         31
       ],
       [
-        "Dịch vụ ",
+        "Dịch vụ",
         30
       ],
       [
@@ -429,7 +413,7 @@
         "screens": 19,
         "nodesWalked": 5929,
         "truncated": false,
-        "tokenizedPct": 1,
+        "tokenizedPct": 20,
         "autoPct": 66
       },
       {
@@ -437,7 +421,7 @@
         "screens": 11,
         "nodesWalked": 2166,
         "truncated": false,
-        "tokenizedPct": 1,
+        "tokenizedPct": 24,
         "autoPct": 64
       },
       {
@@ -445,7 +429,7 @@
         "screens": 10,
         "nodesWalked": 1777,
         "truncated": false,
-        "tokenizedPct": 1,
+        "tokenizedPct": 28,
         "autoPct": 67
       },
       {
@@ -453,7 +437,7 @@
         "screens": 7,
         "nodesWalked": 1381,
         "truncated": false,
-        "tokenizedPct": 0,
+        "tokenizedPct": 26,
         "autoPct": 55
       },
       {
@@ -461,7 +445,7 @@
         "screens": 4,
         "nodesWalked": 1573,
         "truncated": false,
-        "tokenizedPct": 3,
+        "tokenizedPct": 17,
         "autoPct": 43
       },
       {
@@ -469,7 +453,7 @@
         "screens": 3,
         "nodesWalked": 1172,
         "truncated": false,
-        "tokenizedPct": 0,
+        "tokenizedPct": 14,
         "autoPct": 74
       },
       {
@@ -477,7 +461,7 @@
         "screens": 3,
         "nodesWalked": 818,
         "truncated": false,
-        "tokenizedPct": 0,
+        "tokenizedPct": 10,
         "autoPct": 58
       },
       {
@@ -485,7 +469,7 @@
         "screens": 10,
         "nodesWalked": 1461,
         "truncated": false,
-        "tokenizedPct": 1,
+        "tokenizedPct": 38,
         "autoPct": 66
       },
       {
@@ -493,7 +477,7 @@
         "screens": 6,
         "nodesWalked": 1675,
         "truncated": false,
-        "tokenizedPct": 0,
+        "tokenizedPct": 16,
         "autoPct": 37
       },
       {
@@ -501,7 +485,7 @@
         "screens": 7,
         "nodesWalked": 5929,
         "truncated": false,
-        "tokenizedPct": 6,
+        "tokenizedPct": 24,
         "autoPct": 42
       },
       {
@@ -509,28 +493,20 @@
         "screens": 15,
         "nodesWalked": 4170,
         "truncated": false,
-        "tokenizedPct": 3,
+        "tokenizedPct": 27,
         "autoPct": 69
-      },
-      {
-        "name": "00. Brand 3.0 & Compliance UI Kit",
-        "screens": 2,
-        "nodesWalked": 38,
-        "truncated": false,
-        "tokenizedPct": 0,
-        "autoPct": 100
       }
     ]
   },
-  "deviations": 35466,
+  "deviations": 32021,
   "rules": [
     {
       "id": "layout.auto-layout",
       "category": "layout",
       "statement": "Build frames with auto-layout",
       "measured": {
-        "on": 1922,
-        "of": 3263
+        "on": 1904,
+        "of": 3245
       }
     },
     {
@@ -538,8 +514,8 @@
       "category": "color",
       "statement": "Bind solid fills to a colour token",
       "measured": {
-        "on": 249,
-        "of": 15835
+        "on": 3564,
+        "of": 15797
       }
     },
     {
@@ -547,8 +523,8 @@
       "category": "spacing",
       "statement": "Use the dominant spacing step (8px)",
       "measured": {
-        "on": 570,
-        "of": 1794,
+        "on": 569,
+        "of": 1776,
         "value": 8
       }
     },
@@ -557,8 +533,8 @@
       "category": "radius",
       "statement": "Use the dominant corner radius (0px)",
       "measured": {
-        "on": 16514,
-        "of": 18040,
+        "on": 16504,
+        "of": 18022,
         "value": 0
       }
     },
@@ -567,8 +543,8 @@
       "category": "typography",
       "statement": "Set text in Be Vietnam Pro",
       "measured": {
-        "on": 1402,
-        "of": 1725,
+        "on": 1633,
+        "of": 1714,
         "value": "Be Vietnam Pro"
       }
     },

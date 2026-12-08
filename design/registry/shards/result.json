@@ -4,7 +4,16 @@
   "markup": "",
   "name": "Result",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.accent",
+    "color.background",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary-foreground",
+    "primitive.neutral-650",
+    "radius.md",
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Choose time",
     "Property 1=Default"

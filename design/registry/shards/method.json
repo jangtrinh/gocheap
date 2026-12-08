@@ -4,7 +4,13 @@
   "markup": "",
   "name": "Method",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.primary",
+    "radius.sm"
+  ],
   "variants": [
     "Property 1=Choose",
     "Property 1=Default",

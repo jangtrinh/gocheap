@@ -2,6 +2,16 @@
   "schema": "design-os-ontology/1",
   "nodes": [
     {
+      "id": "app:customer",
+      "kind": "app",
+      "name": "customer"
+    },
+    {
+      "id": "app:driver",
+      "kind": "app",
+      "name": "driver"
+    },
+    {
       "id": "component:Action",
       "kind": "component",
       "name": "Action",
@@ -654,6 +664,81 @@
       "scope": "local"
     },
     {
+      "id": "feature:customer/Chuyến đi",
+      "kind": "feature",
+      "name": "Chuyến đi"
+    },
+    {
+      "id": "feature:customer/Gói Hội viên",
+      "kind": "feature",
+      "name": "Gói Hội viên"
+    },
+    {
+      "id": "feature:customer/Khuyến mãi",
+      "kind": "feature",
+      "name": "Khuyến mãi"
+    },
+    {
+      "id": "feature:customer/Lái xe hộ",
+      "kind": "feature",
+      "name": "Lái xe hộ"
+    },
+    {
+      "id": "feature:customer/Nhập địa điểm",
+      "kind": "feature",
+      "name": "Nhập địa điểm"
+    },
+    {
+      "id": "feature:customer/Thanh toán",
+      "kind": "feature",
+      "name": "Thanh toán"
+    },
+    {
+      "id": "feature:customer/Thông báo",
+      "kind": "feature",
+      "name": "Thông báo"
+    },
+    {
+      "id": "feature:customer/Trang chủ",
+      "kind": "feature",
+      "name": "Trang chủ"
+    },
+    {
+      "id": "feature:customer/Tài khoản",
+      "kind": "feature",
+      "name": "Tài khoản"
+    },
+    {
+      "id": "feature:customer/Xe hợp đồng",
+      "kind": "feature",
+      "name": "Xe hợp đồng"
+    },
+    {
+      "id": "feature:customer/Xe sân bay",
+      "kind": "feature",
+      "name": "Xe sân bay"
+    },
+    {
+      "id": "feature:customer/Đăng nhập",
+      "kind": "feature",
+      "name": "Đăng nhập"
+    },
+    {
+      "id": "feature:driver/Tài xế - Nhận chuyến",
+      "kind": "feature",
+      "name": "Tài xế - Nhận chuyến"
+    },
+    {
+      "id": "feature:driver/Tài xế - Trang chủ",
+      "kind": "feature",
+      "name": "Tài xế - Trang chủ"
+    },
+    {
+      "id": "feature:driver/Tài xế - Xe & Cài đặt",
+      "kind": "feature",
+      "name": "Tài xế - Xe & Cài đặt"
+    },
+    {
       "id": "gate:a11y",
       "kind": "gate",
       "name": "a11y",
@@ -851,6 +936,80 @@
       ]
     },
     {
+      "id": "pattern:booking-flow",
+      "kind": "pattern",
+      "name": "Luồng đặt chuyến đa bước (Booking Flow)"
+    },
+    {
+      "id": "pattern:compliance-consent-notice",
+      "kind": "pattern",
+      "name": "Thông báo tuân thủ & Đồng ý dữ liệu cá nhân (Compliance Consent Notice)"
+    },
+    {
+      "id": "pattern:driver-trip-lifecycle",
+      "kind": "pattern",
+      "name": "Vòng đời nhận & thực hiện chuyến của Tài xế (Driver Trip Lifecycle)"
+    },
+    {
+      "id": "pattern:payment-method-picker",
+      "kind": "pattern",
+      "name": "Bộ chọn phương thức thanh toán & Ưu đãi (Payment Method Picker)"
+    },
+    {
+      "id": "pattern:service-selector-card",
+      "kind": "pattern",
+      "name": "Thẻ chọn dịch vụ Brand 3.0 (Service Selector Card)"
+    },
+    {
+      "id": "principle:P1",
+      "kind": "principle",
+      "name": "Thứ bậc màu Brand 3.0 & Tương phản WCAG AAA",
+      "test": "Dùng `token:color.primary` (`#F9A11B`) với chữ `token:color.primary-foreground` (`#000000`, `>= 10.1:1`) cho `component:Brand 3.0 / Button` (`Tone=Primary`) và `Lái xe hộ`; dùng `token:color.secondary` (`#47118D`) với chữ `token:color.secondary-foreground` (`#FFFFFF`) cho bề mặt tin cậy & `Xe hợp đồng`; dùng `token:color.service-airport` (`#9968D8`) cho `Xe sân bay` theo `pattern:service-selector-card`. Tuyệt đối không đặt chữ trắng trên nền vàng.",
+      "yieldsWhen": "Áp dụng màu thương hiệu, nút CTA hoặc thẻ chọn dịch vụ trên bất kỳ màn hình nào của `customer` và `driver`."
+    },
+    {
+      "id": "principle:P2",
+      "kind": "principle",
+      "name": "Một họ chữ duy nhất Be Vietnam Pro & Tương phản chữ phụ",
+      "test": "Mọi lớp chữ đều dùng `token:font.sans`, `token:font-family.body` và `token:font-family.display` (`Be Vietnam Pro`), chữ chính dùng `token:color.foreground` (`#1A1A1A`) và chữ phụ dùng `token:color.muted-foreground` (`#5E5E5E`, `6.5:1`), không dùng màu xám mờ `#7F7F7F` hay các họ chữ ngoài hệ thống.",
+      "yieldsWhen": "Hiển thị tiêu đề, nội dung biểu mẫu, nhãn trạng thái hoặc chú thích trên màn hình."
+    },
+    {
+      "id": "principle:P3",
+      "kind": "principle",
+      "name": "Tuân thủ BCA PDPL — Đồng ý chủ động & Che số điện thoại",
+      "test": "Luôn dùng `component:Brand 3.0 / Consent Checkbox` (`Checked=False`) hoặc `component:Compliance/Consent Checkbox (Unchecked)` chưa tích sẵn kèm `component:Compliance/Sensitive Data Banner` (`token:color.info-surface` & `token:color.info`, nêu rõ dữ liệu GPS thô tự động xóa sau 90 ngày) và định dạng số điện thoại ẩn (`09xx xxx 141`) theo `pattern:compliance-consent-notice`.",
+      "yieldsWhen": "Thu thập dữ liệu cá nhân, xác thực OTP, cài đặt tài khoản hoặc hiển thị thẻ tài xế/khách hàng."
+    },
+    {
+      "id": "principle:P4",
+      "kind": "principle",
+      "name": "Minh bạch BCT — Pháp nhân, Xác minh tài xế & Hủy miễn phí",
+      "test": "Gắn `component:Compliance/Verified Driver Badge` (`token:color.success-surface`, `token:color.success`), dải thông tin pháp nhân `component:Compliance/Legal Entity Strip` và nhãn `Hủy chuyến (Miễn phí)` đúng với `pattern:compliance-consent-notice` và `pattern:booking-flow`, tuyệt đối không thu phí ẩn hay dùng từ ngữ bị cấm.",
+      "yieldsWhen": "Hiển thị thông tin chuyến đi, hồ sơ tài xế, thanh toán hoặc biên lai hoàn thành."
+    },
+    {
+      "id": "principle:P5",
+      "kind": "principle",
+      "name": "Ba dịch vụ chính thức & Khung đặt trước 30–60 phút",
+      "test": "Chỉ cung cấp 3 dịch vụ chính thức (`Lái xe hộ`, `Xe sân bay`, `Xe hợp đồng`) thông qua `component:Dịch vụ`, `component:Loại dịch vụ`, `component:Service` và `component:Pick up location` kèm khung thời gian chuẩn `Đặt trước 30–60 phút` theo `pattern:service-selector-card` và `pattern:booking-flow`.",
+      "yieldsWhen": "Thiết kế màn hình Trang chủ, chọn dịch vụ, nhập điểm đón trả hoặc đặt lịch."
+    },
+    {
+      "id": "principle:P6",
+      "kind": "principle",
+      "name": "Hệ lưới 4px, 4 bước bo góc & Vùng chạm tối thiểu 44pt",
+      "test": "Mọi khoảng cách bám bội số `4px` (`token:spacing.1`, `token:spacing.2`, `token:spacing.4`), bo góc thuộc đúng 4 bậc (`token:radius.sm`, `token:radius.button`, `token:radius.card`, `token:radius.pill`), thanh điều hướng dùng `component:Nav/Bottom Customer` hoặc `component:Nav/Bottom Driver` với vùng chạm `>= 44×44pt`.",
+      "yieldsWhen": "Sắp xếp bố cục Auto Layout, thanh điều hướng dưới hoặc danh sách tương tác."
+    },
+    {
+      "id": "principle:P7",
+      "kind": "principle",
+      "name": "Vòng đời thanh toán & Điều phối tài xế đầy đủ trạng thái",
+      "test": "Thanh toán dùng `component:Method` và `component:Method logo` theo `pattern:payment-method-picker`; luồng tài xế dùng `component:Finding-Driver`, `component:Driver` và `component:Status` theo `pattern:driver-trip-lifecycle`, khai báo đủ các trạng thái `default`, `loading`, `error` và `success`.",
+      "yieldsWhen": "Xây dựng luồng thanh toán đơn hàng, gói hội viên hoặc nhận chuyến của tài xế."
+    },
+    {
       "id": "project:root",
       "kind": "project",
       "name": "project"
@@ -861,8 +1020,8 @@
       "name": "Bind solid fills to a colour token",
       "category": "color",
       "measured": {
-        "of": 15835,
-        "on": 249
+        "of": 15797,
+        "on": 3564
       },
       "origin": "convention"
     },
@@ -884,8 +1043,8 @@
       "name": "Build frames with auto-layout",
       "category": "layout",
       "measured": {
-        "of": 3263,
-        "on": 1922
+        "of": 3245,
+        "on": 1904
       },
       "origin": "convention"
     },
@@ -895,8 +1054,8 @@
       "name": "Use the dominant corner radius (0px)",
       "category": "radius",
       "measured": {
-        "of": 18040,
-        "on": 16514,
+        "of": 18022,
+        "on": 16504,
         "value": 0
       },
       "origin": "convention"
@@ -907,8 +1066,8 @@
       "name": "Use the dominant spacing step (8px)",
       "category": "spacing",
       "measured": {
-        "of": 1794,
-        "on": 570,
+        "of": 1776,
+        "on": 569,
         "value": 8
       },
       "origin": "convention"
@@ -919,8 +1078,8 @@
       "name": "Set text in Be Vietnam Pro",
       "category": "typography",
       "measured": {
-        "of": 1725,
-        "on": 1402,
+        "of": 1714,
+        "on": 1633,
         "value": "Be Vietnam Pro"
       },
       "origin": "convention"
@@ -994,6 +1153,1700 @@
       "name": "Never use raw inline hex colors, off-grid spacing, or > 4 distinct non-zero border radii.",
       "origin": "soul",
       "section": "never"
+    },
+    {
+      "id": "ruling:R-001",
+      "kind": "ruling",
+      "name": "R-001",
+      "area": "rulings:naming-language",
+      "category": "naming-language",
+      "text": "Expose only the three official GOCheap services (`Lái xe hộ`, `Xe sân bay`, `Xe hợp đồng`) and standard lead time `Đặt trước 30–60 phút` using `component:Dịch vụ`, `component:Loại dịch vụ`, `component:Service`, and `pattern:service-selector-card`; never use unapproved ride-hailing or rideshare terminology prohibited in `design/soul.md`."
+    },
+    {
+      "id": "ruling:R-002",
+      "kind": "ruling",
+      "name": "R-002",
+      "area": "rulings:component-reuse",
+      "category": "component-reuse",
+      "text": "Replace legacy button variants (`component:Button`, `component:Button/Primary Orange`, `component:Button/Secondary Indigo`) with `component:Brand 3.0 / Button`, pairing `token:color.primary` (`#F9A11B`) with `token:color.primary-foreground` (`#000000`, never `#FFFFFF`) and `token:color.secondary` (`#47118D`) with `token:color.secondary-foreground` (`#FFFFFF`)."
+    },
+    {
+      "id": "ruling:R-003",
+      "kind": "ruling",
+      "name": "R-003",
+      "area": "rulings:shell-chrome",
+      "category": "shell-chrome",
+      "text": "Customer app top-level destinations use `component:System/StatusBar iOS`, `component:Nav/App Header`, `component:Brand/Logo GOCheap`, and `component:Nav/Bottom Customer` over `token:color.background`, replacing unstandardized `component:Bottom navigation` instances."
+    },
+    {
+      "id": "ruling:R-004",
+      "kind": "ruling",
+      "name": "R-004",
+      "area": "rulings:shell-chrome",
+      "category": "shell-chrome",
+      "text": "Driver app screens (`Tài xế - Trang chủ`, `Tài xế - Nhận chuyến`, `Tài xế - Xe & Cài đặt`) must standardize chrome on `component:System/StatusBar iOS`, `component:Nav/App Header`, and `component:Nav/Bottom Driver` with `token:color.secondary` trust accents."
+    },
+    {
+      "id": "ruling:R-005",
+      "kind": "ruling",
+      "name": "R-005",
+      "area": "rulings:forms-inputs",
+      "category": "forms-inputs",
+      "text": "Data-collection and authentication forms require `component:Brand 3.0 / Consent Checkbox` (`Checked=False` default) or `component:Compliance/Consent Checkbox (Unchecked)` alongside `component:Compliance/Sensitive Data Banner` (`token:color.info-surface`, `token:color.info`) and `component:Text Fields` / `component:Input`, following `pattern:compliance-consent-notice` under BCA PDPL (`Luật BVDLCN 91/2025`, `NĐ 356/2025`)."
+    },
+    {
+      "id": "ruling:R-006",
+      "kind": "ruling",
+      "name": "R-006",
+      "area": "rulings:screen-composition",
+      "category": "screen-composition",
+      "text": "Service booking flows follow `pattern:booking-flow` and `pattern:service-selector-card`, composing `component:Pick up location`, `component:Airport`, `component:Finding-Driver`, `component:Driver`, `component:Compliance/Verified Driver Badge`, and masked phone numbers (`09xx xxx 141`), with `token:color.service-airport` (`#9968D8`) reserved for `Xe sân bay`."
+    },
+    {
+      "id": "ruling:R-007",
+      "kind": "ruling",
+      "name": "R-007",
+      "area": "rulings:status-vocabulary",
+      "category": "status-vocabulary",
+      "text": "Checkout, receipts, and trip history use `component:Status`, `component:History`, `component:Complete info`, `component:Method`, `component:Method logo`, and `pattern:payment-method-picker` with semantic feedback (`token:color.success`, `token:color.warning`, `token:color.destructive`), free cancellation label `Hủy chuyến (Miễn phí)`, and `component:Compliance/Legal Entity Strip`."
+    },
+    {
+      "id": "ruling:R-008",
+      "kind": "ruling",
+      "name": "R-008",
+      "area": "rulings:section-layout",
+      "category": "section-layout",
+      "text": "Every screen frame uses Auto Layout on the 4px spacing scale (`token:spacing.1`, `token:spacing.2`, `token:spacing.3`, `token:spacing.4`, `token:spacing.6`), `token:font.sans` (`Be Vietnam Pro`), `token:color.muted-foreground` (`#5E5E5E` instead of `#7F7F7F`), and the four declared radii (`token:radius.sm`, `token:radius.md`, `token:radius.lg`, `token:radius.pill`)."
+    },
+    {
+      "id": "ruling:R-009",
+      "kind": "ruling",
+      "name": "R-009",
+      "area": "rulings:screen-composition",
+      "category": "screen-composition",
+      "text": "Driver availability and trip acceptance follow `pattern:driver-trip-lifecycle` with `component:Driver`, `component:Finding-Driver`, `component:Status`, `component:Switch`, and `component:Action`, displaying masked passenger phones (`09xx xxx 141`) and full `loading`/`error`/`success` feedback."
+    },
+    {
+      "id": "screen:142:15676",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "Design",
+        "purpose": "Màn hình chọn gói xe và loại phương tiện khi đặt dịch vụ Lái xe hộ."
+      },
+      "page": "Design"
+    },
+    {
+      "id": "screen:22:15401",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "Design",
+        "purpose": "Màn hình chọn gói xe và loại phương tiện khi đặt dịch vụ Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:257:18006",
+      "kind": "screen",
+      "name": "Thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình chọn phương thức thanh toán và xác nhận chi phí chuyến đi minh bạch."
+      },
+      "page": "Design"
+    },
+    {
+      "id": "screen:25:17209",
+      "kind": "screen",
+      "name": "Thời gian đón",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thời gian đón",
+        "page": "Design",
+        "purpose": "Màn hình bộ chọn ngày giờ đón cho chuyến Lái xe hộ đặt trước 30–60 phút."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:25:17847",
+      "kind": "screen",
+      "name": "Danh sách xe/Chọn thời gian",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe/Chọn thời gian",
+        "page": "Design",
+        "purpose": "Màn hình danh sách xe Lái xe hộ cho phép chọn thời gian đón dự kiến."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:25:18331",
+      "kind": "screen",
+      "name": "Thời gian đón/Chọn lại",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thời gian đón/Chọn lại",
+        "page": "Design",
+        "purpose": "Màn hình cho phép khách hàng thay đổi lại thời gian đón chuyến Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:266:18689",
+      "kind": "screen",
+      "name": "Thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình thanh toán mở rộng hiển thị đầy đủ phương thức ví điện tử, thẻ và tiền mặt."
+      },
+      "page": "Design"
+    },
+    {
+      "id": "screen:2:11584",
+      "kind": "screen",
+      "name": "Khuyến mãi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Khuyến mãi",
+        "page": "Design",
+        "purpose": "Màn hình danh sách mã khuyến mãi khả dụng cho đơn đặt chuyến của khách hàng."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:2:12247",
+      "kind": "screen",
+      "name": "Khuyến mãi/Nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Khuyến mãi/Nhập",
+        "page": "Design",
+        "purpose": "Màn hình nhập mã khuyến mãi ở trạng thái bắt đầu gõ ký tự."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:2:13575",
+      "kind": "screen",
+      "name": "Khuyến mãi/Nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Khuyến mãi/Nhập",
+        "page": "Design",
+        "purpose": "Màn hình nhập mã khuyến mãi đang điền mã ưu đãi với bàn phím iOS."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:2:16234",
+      "kind": "screen",
+      "name": "Khuyến mãi/Không có",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Khuyến mãi/Không có",
+        "page": "Design",
+        "purpose": "Màn hình trạng thái trống khi không có mã khuyến mãi khả dụng."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:2:17204",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình bản đồ tìm tài xế Xe sân bay quanh điểm đón."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:2:17876",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình chờ ghép tài xế Xe sân bay kèm thông tin tuyến sân bay đã chọn."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:2:17949",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết chuyến Xe sân bay đã hoàn thành và thanh toán thành công."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:2:18098",
+      "kind": "screen",
+      "name": "Đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình đánh giá trải nghiệm đưa đón Xe sân bay."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:2:18594",
+      "kind": "screen",
+      "name": "On boarding",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "On boarding",
+        "page": "Design",
+        "purpose": "Màn hình giới thiệu tổng quan 3 dịch vụ chính thức khi mở ứng dụng lần đầu."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:18887",
+      "kind": "screen",
+      "name": "On boarding",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "On boarding",
+        "page": "Design",
+        "purpose": "Màn hình giới thiệu tính năng và cam kết an toàn dịch vụ GOCheap bước tiếp theo."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19026",
+      "kind": "screen",
+      "name": "Đăng nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Đăng nhập",
+        "page": "Design",
+        "purpose": "Màn hình nhập số điện thoại đăng nhập kèm chọn ngôn ngữ và đồng ý BCA PDPL."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19040",
+      "kind": "screen",
+      "name": "OTP",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "OTP",
+        "page": "Design",
+        "purpose": "Màn hình nhập mã xác thực OTP gửi về số điện thoại đăng ký."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19062",
+      "kind": "screen",
+      "name": "OTP",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "OTP",
+        "page": "Design",
+        "purpose": "Màn hình nhập mã xác thực OTP đã điền đủ ký tự để kích hoạt đăng nhập."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19086",
+      "kind": "screen",
+      "name": "Welcome",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Welcome",
+        "page": "Design",
+        "purpose": "Màn hình chào mừng sau xác thực OTP để hoàn thiện hồ sơ người dùng mới."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19224",
+      "kind": "screen",
+      "name": "Welcome",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Welcome",
+        "page": "Design",
+        "purpose": "Màn hình hoàn tất cập nhật họ tên và thông tin chào mừng tài khoản mới."
+      },
+      "page": "Design",
+      "section": "Đăng nhập"
+    },
+    {
+      "id": "screen:2:19363",
+      "kind": "screen",
+      "name": "Home",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home",
+        "page": "Design",
+        "purpose": "Màn hình Trang chủ khách hàng hiển thị 3 dịch vụ chính thức, điểm thưởng và tin tức."
+      },
+      "page": "Design",
+      "section": "Trang chủ"
+    },
+    {
+      "id": "screen:2:19662",
+      "kind": "screen",
+      "name": "Tin tức",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tin tức",
+        "page": "Design",
+        "purpose": "Màn hình danh sách tin tức, ưu đãi và thông báo dịch vụ từ GOCheap."
+      },
+      "page": "Design",
+      "section": "Trang chủ"
+    },
+    {
+      "id": "screen:2:19718",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình đọc chi tiết bài viết tin tức hoặc thông tin chương trình GOCheap."
+      },
+      "page": "Design",
+      "section": "Trang chủ"
+    },
+    {
+      "id": "screen:2:19759",
+      "kind": "screen",
+      "name": "Hỗ trợ ",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hỗ trợ ",
+        "page": "Design",
+        "purpose": "Màn hình trung tâm hỗ trợ khách hàng và thông tin liên hệ chính thức GOCheap."
+      },
+      "page": "Design",
+      "section": "Trang chủ"
+    },
+    {
+      "id": "screen:2:20117",
+      "kind": "screen",
+      "name": "Chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình tổng quan danh sách chuyến đi đang chạy và lịch sử đặt xe."
+      },
+      "page": "Design",
+      "section": "Chuyến đi"
+    },
+    {
+      "id": "screen:2:20477",
+      "kind": "screen",
+      "name": "Chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình danh sách lịch sử chuyến đi theo trạng thái Hoàn thành và Đã hủy."
+      },
+      "page": "Design",
+      "section": "Chuyến đi"
+    },
+    {
+      "id": "screen:2:20502",
+      "kind": "screen",
+      "name": "Chi tiết thông báo",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết thông báo",
+        "page": "Design",
+        "purpose": "Màn hình xem nội dung chi tiết của một thông báo chuyến đi hoặc khuyến mãi."
+      },
+      "page": "Design",
+      "section": "Thông báo"
+    },
+    {
+      "id": "screen:2:20518",
+      "kind": "screen",
+      "name": "Thông báo",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thông báo",
+        "page": "Design",
+        "purpose": "Màn hình trạng thái trống khi khách hàng chưa có thông báo mới."
+      },
+      "page": "Design",
+      "section": "Thông báo"
+    },
+    {
+      "id": "screen:2:21324",
+      "kind": "screen",
+      "name": "Thông báo",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thông báo",
+        "page": "Design",
+        "purpose": "Màn hình danh sách thông báo đã đọc và chưa đọc của tài khoản khách hàng."
+      },
+      "page": "Design",
+      "section": "Thông báo"
+    },
+    {
+      "id": "screen:2:21353",
+      "kind": "screen",
+      "name": "Thêm xe máy",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thêm xe máy",
+        "page": "Design",
+        "purpose": "Màn hình biểu mẫu thêm thông tin xe máy cá nhân vào danh sách phương tiện của khách hàng."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:21386",
+      "kind": "screen",
+      "name": "Thông tin cá nhân",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thông tin cá nhân",
+        "page": "Design",
+        "purpose": "Màn hình xem và chỉnh sửa thông tin hồ sơ cá nhân của khách hàng."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:21417",
+      "kind": "screen",
+      "name": "Phương tiện của tôi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Phương tiện của tôi",
+        "page": "Design",
+        "purpose": "Màn hình danh sách phương tiện cá nhân đã lưu phục vụ dịch vụ Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:21432",
+      "kind": "screen",
+      "name": "Điểm/Chưa có",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Điểm/Chưa có",
+        "page": "Design",
+        "purpose": "Màn hình trạng thái trống khi khách hàng chưa tích lũy GOCheap Point."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:21457",
+      "kind": "screen",
+      "name": "Điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Điểm",
+        "page": "Design",
+        "purpose": "Màn hình hiển thị số dư GOCheap Point và các ưu đãi quy đổi."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:21573",
+      "kind": "screen",
+      "name": "Tài khoản",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tài khoản",
+        "page": "Design",
+        "purpose": "Màn hình tổng quan Tài khoản khách hàng với hồ sơ, phương tiện và GOCheap Point."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:2:6116",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình bản đồ tìm kiếm tài xế Lái xe hộ đang kết nối quanh điểm đón."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:2:6788",
+      "kind": "screen",
+      "name": "Có tài xế nhận",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Có tài xế nhận",
+        "page": "Design",
+        "purpose": "Màn hình thông báo đã ghép tài xế Lái xe hộ thành công kèm thông tin xác minh."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:2:8315",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình chờ ghép tài xế Lái xe hộ kèm thông tin gói dịch vụ đã chọn."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:31:14818",
+      "kind": "screen",
+      "name": "Không hợp lệ",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Không hợp lệ",
+        "page": "Design",
+        "purpose": "Màn hình thông báo lỗi khi mã khuyến mãi nhập vào không hợp lệ hoặc hết hạn."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:31:15787",
+      "kind": "screen",
+      "name": "Khuyến mãi/Nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Khuyến mãi/Nhập",
+        "page": "Design",
+        "purpose": "Màn hình nhập mã khuyến mãi sẵn sàng kiểm tra hiệu lực áp dụng."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:31:16710",
+      "kind": "screen",
+      "name": "Tìm thấy kết quả",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm thấy kết quả",
+        "page": "Design",
+        "purpose": "Màn hình hiển thị mã khuyến mãi khớp kết quả tìm kiếm để khách hàng chọn áp dụng."
+      },
+      "page": "Design",
+      "section": "Khuyến mãi"
+    },
+    {
+      "id": "screen:32:14622",
+      "kind": "screen",
+      "name": "Cài đặt",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt",
+        "page": "Design",
+        "purpose": "Màn hình thiết lập tùy chọn bổ sung và ghi chú trước khi đặt Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:34:20426",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình xác nhận đã hoàn thành chuyến Xe sân bay."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:34:20608",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình kết thúc chuyến Xe sân bay kèm ô nhập nhận xét chi tiết."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:34:20921",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết chuyến Xe sân bay sau khi đã đánh giá tài xế."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:34:22568",
+      "kind": "screen",
+      "name": "Hoàn thành",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành",
+        "page": "Design",
+        "purpose": "Màn hình xem lại chi tiết chuyến đi đã hoàn thành trong lịch sử."
+      },
+      "page": "Design",
+      "section": "Chuyến đi"
+    },
+    {
+      "id": "screen:36:15396",
+      "kind": "screen",
+      "name": "Phương tiện của tôi/Menu",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Phương tiện của tôi/Menu",
+        "page": "Design",
+        "purpose": "Màn hình mở trình đơn tùy chọn chỉnh sửa hoặc xóa phương tiện cá nhân."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:36:15582",
+      "kind": "screen",
+      "name": "Xoá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Xoá",
+        "page": "Design",
+        "purpose": "Màn hình hộp thoại xác nhận xóa phương tiện khỏi tài khoản khách hàng."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:36:16421",
+      "kind": "screen",
+      "name": "Điểm/Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Điểm/Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình lớp phủ chi tiết điều kiện quy đổi điểm GOCheap Point."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:36:16622",
+      "kind": "screen",
+      "name": "Tài khoản",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tài khoản",
+        "page": "Design",
+        "purpose": "Màn hình Tài khoản hiển thị hộp thoại xác nhận đăng xuất hoặc thao tác hệ thống."
+      },
+      "page": "Design",
+      "section": "Tài khoản"
+    },
+    {
+      "id": "screen:37:23257",
+      "kind": "screen",
+      "name": "Phương tiện của bạn",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Phương tiện của bạn",
+        "page": "Design",
+        "purpose": "Màn hình chọn phương tiện cá nhân đã lưu để tài xế Lái xe hộ điều khiển."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:25154",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình lớp phủ xác nhận thao tác trong lúc đang tìm tài xế Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:25430",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập điểm đón và điểm đến mặc định dùng chung cho 3 dịch vụ."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:27870",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập địa điểm với danh sách kết quả tìm kiếm địa chỉ tự động."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:28079",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập địa điểm xác nhận chọn vị trí đón từ gợi ý bản đồ."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:28780",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập địa điểm hiển thị gợi ý điểm đón gần đây cho 3 dịch vụ."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:29213",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập địa điểm khi chọn đồng thời điểm đón và điểm trả trên bản đồ."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:30023",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập địa điểm hoàn tất cả hai đầu lộ trình trước khi chuyển sang chọn xe."
+      },
+      "page": "Design",
+      "section": "Nhập địa điểm/Chung cho 3 dịch vụ"
+    },
+    {
+      "id": "screen:42:30325",
+      "kind": "screen",
+      "name": "Lái xe hộ/Chưa có xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Lái xe hộ/Chưa có xe",
+        "page": "Design",
+        "purpose": "Màn hình trạng thái trống nhắc khách hàng thêm phương tiện khi đặt Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:30790",
+      "kind": "screen",
+      "name": "Lái xe hộ/Đã có xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Lái xe hộ/Đã có xe",
+        "page": "Design",
+        "purpose": "Màn hình hiển thị phương tiện đã chọn sẵn sàng đặt chuyến Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:34741",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình biên lai hoàn thành chuyến Lái xe hộ đã thanh toán và tích điểm GOCheap Point."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:34762",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình xác nhận kết thúc hành trình Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:34792",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình hoàn tất chuyến Lái xe hộ kèm ô nhập góp ý hoặc tiền thưởng tài xế."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:35341",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết chuyến Lái xe hộ sau khi khách hàng đã hoàn tất đánh giá."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:35362",
+      "kind": "screen",
+      "name": "Đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình gửi đánh giá chất lượng phục vụ của tài xế sau chuyến Lái xe hộ."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:35923",
+      "kind": "screen",
+      "name": "Cài đặt/Nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt/Nhập",
+        "page": "Design",
+        "purpose": "Màn hình nhập ghi chú chi tiết cho tài xế Lái xe hộ kèm bàn phím iOS."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:36398",
+      "kind": "screen",
+      "name": "Danh sách xe/Chọn thời gian",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe/Chọn thời gian",
+        "page": "Design",
+        "purpose": "Màn hình chọn gói xe Lái xe hộ sau khi đã ấn định khung giờ đặt trước 30–60 phút."
+      },
+      "page": "Design",
+      "section": "Lái xe hộ"
+    },
+    {
+      "id": "screen:42:38569",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình chọn điểm đón nội thành và điểm đến sân bay cho dịch vụ Xe sân bay."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:42:38606",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập điểm đón sân bay và địa chỉ trả khách với gợi ý ga đi/đến."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:42:39623",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "Design",
+        "purpose": "Màn hình chọn hạng xe và xem báo giá cố định cho tuyến Xe sân bay."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:42:39884",
+      "kind": "screen",
+      "name": "Cài đặt",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt",
+        "page": "Design",
+        "purpose": "Màn hình thiết lập ghi chú hành lý, mã chuyến bay và tùy chọn Xe sân bay."
+      },
+      "page": "Design",
+      "section": "Xe sân bay"
+    },
+    {
+      "id": "screen:42:39950",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình bản đồ theo dõi quá trình điều phối tài xế Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:39969",
+      "kind": "screen",
+      "name": "Tìm tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tìm tài xế",
+        "page": "Design",
+        "purpose": "Màn hình chờ xác nhận tài xế Xe hợp đồng kèm chi tiết gói thuê theo tuyến."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:39997",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết chuyến Xe hợp đồng đã hoàn thành và thanh toán."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40018",
+      "kind": "screen",
+      "name": "Hoàn thành/Đã đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành/Đã đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết chuyến Xe hợp đồng sau khi khách hàng đã đánh giá."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40038",
+      "kind": "screen",
+      "name": "Đánh giá",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Đánh giá",
+        "page": "Design",
+        "purpose": "Màn hình đánh giá chất lượng dịch vụ Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40063",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình xác nhận kết thúc lộ trình Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40093",
+      "kind": "screen",
+      "name": "Hoàn thành chuyến đi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Hoàn thành chuyến đi",
+        "page": "Design",
+        "purpose": "Màn hình hoàn tất chuyến Xe hợp đồng kèm ô nhập phản hồi dịch vụ."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40133",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "Design",
+        "purpose": "Màn hình nhập lộ trình điểm đi, điểm đến cho chuyến Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40203",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "Design",
+        "purpose": "Màn hình chọn dòng xe và gói thuê theo lịch trình Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:40224",
+      "kind": "screen",
+      "name": "Cài đặt",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt",
+        "page": "Design",
+        "purpose": "Màn hình thiết lập yêu cầu riêng cho chuyến Xe hợp đồng."
+      },
+      "page": "Design",
+      "section": "Xe hợp đồng"
+    },
+    {
+      "id": "screen:42:43750",
+      "kind": "screen",
+      "name": "Gói Hội viên",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói Hội viên",
+        "page": "Design",
+        "purpose": "Màn hình tổng quan Gói Hội viên hiển thị quyền lợi và gói đang sử dụng."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:43916",
+      "kind": "screen",
+      "name": "Gói Hội viên/Chưa có ",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói Hội viên/Chưa có ",
+        "page": "Design",
+        "purpose": "Màn hình trạng thái trống khi khách hàng chưa sở hữu Gói Hội viên nào."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:44284",
+      "kind": "screen",
+      "name": "Gói Hội viên/Sắp hết hạn",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói Hội viên/Sắp hết hạn",
+        "page": "Design",
+        "purpose": "Màn hình cảnh báo Gói Hội viên sắp hết hạn kèm nút gia hạn ngay."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:44664",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết quyền lợi và điều khoản áp dụng của Gói Hội viên."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:44793",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết gói hội viên hiển thị danh sách ưu đãi đi kèm."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:44920",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết gói hội viên với nút đăng ký nâng cấp gói."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:44992",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết gói hội viên biến thể kích thước hiển thị mở rộng."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:45150",
+      "kind": "screen",
+      "name": "Thanh toán",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Thanh toán",
+        "page": "Design",
+        "purpose": "Màn hình thanh toán đăng ký hoặc gia hạn Gói Hội viên GOCheap."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:42:45910",
+      "kind": "screen",
+      "name": "Gói ưu đãi",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói ưu đãi",
+        "page": "Design",
+        "purpose": "Màn hình kho voucher ưu đãi dành riêng cho thành viên Gói Hội viên."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:456:23129",
+      "kind": "screen",
+      "name": "Home/Tài xế",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home/Tài xế",
+        "page": "T3.2025",
+        "purpose": "Màn hình Trang chủ ứng dụng Tài xế hiển thị trạng thái trực tuyến, chuyến gợi ý và tin tức đối tác."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:488:24398",
+      "kind": "screen",
+      "name": "Home/User",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home/User",
+        "page": "T3.2025",
+        "purpose": "Màn hình Trang chủ khách hàng bản mở rộng hiển thị 3 dịch vụ, điểm GOCheap Point và tin tức."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:58:16559",
+      "kind": "screen",
+      "name": "Tài khoản",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tài khoản",
+        "page": "Design",
+        "purpose": "Màn hình Tài khoản tích hợp lối vào quản lý Gói Hội viên."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:58:16843",
+      "kind": "screen",
+      "name": "Tài khoản",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Tài khoản",
+        "page": "Design",
+        "purpose": "Màn hình Tài khoản hiển thị huy hiệu trạng thái Hội viên đang hoạt động."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:58:17254",
+      "kind": "screen",
+      "name": "Gói Hội viên",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói Hội viên",
+        "page": "Design",
+        "purpose": "Màn hình danh sách Gói Hội viên đang mở bán theo chu kỳ tháng và năm."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:58:17759",
+      "kind": "screen",
+      "name": "Gói Hội viên/Chưa có ",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Gói Hội viên/Chưa có ",
+        "page": "Design",
+        "purpose": "Màn hình Gói Hội viên khi chưa đăng ký, kèm danh sách gói gợi ý nâng hạng."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:58:18360",
+      "kind": "screen",
+      "name": "Chi tiết",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Chi tiết",
+        "page": "Design",
+        "purpose": "Màn hình chi tiết gói hội viên phiên bản cập nhật quyền lợi ưu đãi."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:58:19419",
+      "kind": "screen",
+      "name": "Home",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home",
+        "page": "Design",
+        "purpose": "Màn hình Trang chủ hiển thị điểm chạm quảng bá Gói Hội viên cho khách hàng."
+      },
+      "page": "Design",
+      "section": "Gói Hội viên"
+    },
+    {
+      "id": "screen:733:22572",
+      "kind": "screen",
+      "name": "Home/icon",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home/icon",
+        "page": "T3.2025",
+        "purpose": "Màn hình Trang chủ khách hàng nhấn mạnh bộ biểu tượng dịch vụ và điều hướng nhanh."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:807:19539",
+      "kind": "screen",
+      "name": "Nhận chuyến",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhận chuyến",
+        "page": "T3.2025",
+        "purpose": "Màn hình hiển thị yêu cầu chuyến mới để Tài xế xem chi tiết và xác nhận nhận chuyến."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:908:998",
+      "kind": "screen",
+      "name": "Nhận chuyến/3",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhận chuyến/3",
+        "page": "T3.2025",
+        "purpose": "Màn hình bước xác nhận và theo dõi lộ trình đón khách sau khi Tài xế nhận chuyến."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:946:17343",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "T3.2025",
+        "purpose": "Màn hình danh sách xe và gói dịch vụ áp dụng trên luồng Tài xế."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:946:17800",
+      "kind": "screen",
+      "name": "Cài đặt",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt",
+        "page": "T3.2025",
+        "purpose": "Màn hình cài đặt thông số hoạt động và tùy chọn nhận chuyến của Tài xế."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:946:17821",
+      "kind": "screen",
+      "name": "Cài đặt/Nhập",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Cài đặt/Nhập",
+        "page": "T3.2025",
+        "purpose": "Màn hình nhập thiết lập và bật tắt chế độ hoạt động của Tài xế kèm bàn phím iOS."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:946:19024",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "T3.2025",
+        "purpose": "Màn hình quản lý danh sách phương tiện và lịch sử vị trí hoạt động của Tài xế."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:987:18041",
+      "kind": "screen",
+      "name": "Home",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home",
+        "page": "T3.2025",
+        "purpose": "Màn hình Trang chủ khách hàng hiển thị dịch vụ nổi bật, điểm thưởng và tin tức."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:987:19898",
+      "kind": "screen",
+      "name": "Home",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Home",
+        "page": "T3.2025",
+        "purpose": "Màn hình Trang chủ khách hàng hiển thị lớp phủ hộp thoại trên giao diện chính."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:987:20623",
+      "kind": "screen",
+      "name": "Nhập địa điểm",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Nhập địa điểm",
+        "page": "T3.2025",
+        "purpose": "Màn hình nhập điểm đón và điểm đến dùng chung cho hành trình đặt chuyến của khách hàng."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "screen:987:20821",
+      "kind": "screen",
+      "name": "Danh sách xe",
+      "door": "figma",
+      "meta": {
+        "kind": "screen",
+        "name": "Danh sách xe",
+        "page": "T3.2025",
+        "purpose": "Màn hình biến thể danh sách xe và cấu hình dịch vụ phục vụ trên ứng dụng Tài xế."
+      },
+      "page": "T3.2025"
+    },
+    {
+      "id": "term:Dịch vụ Lái xe hộ",
+      "kind": "term",
+      "name": "Dịch vụ Lái xe hộ",
+      "definition": "Dịch vụ cốt lõi của GOCheap cung cấp tài xế chuyên nghiệp đến điều khiển chính phương tiện (ô tô hoặc xe máy) của khách hàng theo lộ trình đặt trước."
+    },
+    {
+      "id": "term:Dịch vụ Xe hợp đồng",
+      "kind": "term",
+      "name": "Dịch vụ Xe hợp đồng",
+      "definition": "Dịch vụ thuê xe kèm tài xế theo hợp đồng hành trình định sẵn, gắn nhận diện màu tin cậy `GO Royal Indigo` (`#47118D`)."
+    },
+    {
+      "id": "term:Dịch vụ Xe sân bay",
+      "kind": "term",
+      "name": "Dịch vụ Xe sân bay",
+      "definition": "Dịch vụ đưa đón sân bay có xe và tài xế theo giá niêm yết trọn gói, gắn nhận diện màu `GO Blue-Violet` (`#9968D8`)."
+    },
+    {
+      "id": "term:GO Blue-Violet",
+      "kind": "term",
+      "name": "GO Blue-Violet",
+      "definition": "Màu nhận diện thứ cấp (`#9968D8`) dành riêng cho điểm nhấn dịch vụ `Xe sân bay`."
+    },
+    {
+      "id": "term:GO Royal Indigo",
+      "kind": "term",
+      "name": "GO Royal Indigo",
+      "definition": "Màu thương hiệu tin cậy (`#47118D`) dành cho bề mặt xác thực, nút phụ quan trọng và dịch vụ `Xe hợp đồng`, đi kèm chữ trắng `#FFFFFF`."
+    },
+    {
+      "id": "term:GO Yellow Gold",
+      "kind": "term",
+      "name": "GO Yellow Gold",
+      "definition": "Màu thương hiệu chính (`#F9A11B`) dành cho CTA chính và dịch vụ `Lái xe hộ`, luôn đi kèm chữ đen `#000000` để đạt tương phản tối thiểu `10.1:1` (WCAG AAA)."
+    },
+    {
+      "id": "term:GOCheap Brand 3.0",
+      "kind": "term",
+      "name": "GOCheap Brand 3.0",
+      "definition": "Bộ nhận diện thương hiệu chuẩn hóa của GOCheap sử dụng phông chữ duy nhất `Be Vietnam Pro`, hệ lưới `4px`, bốn bước bo góc và các cặp màu tương phản đạt WCAG AA/AAA."
+    },
+    {
+      "id": "term:Hủy chuyến miễn phí (Free Cancellation)",
+      "kind": "term",
+      "name": "Hủy chuyến miễn phí (Free Cancellation)",
+      "definition": "Chính sách và nhãn giao diện chuẩn `Hủy chuyến (Miễn phí)` bảo đảm không thu phí ẩn khi khách hàng hủy trước khi chuyến bắt đầu."
+    },
+    {
+      "id": "term:Thời gian đặt trước (Booking Lead Time)",
+      "kind": "term",
+      "name": "Thời gian đặt trước (Booking Lead Time)",
+      "definition": "Khung thời gian chuẩn `Đặt trước 30–60 phút` được truyền thông nhất quán khi đặt cả ba dịch vụ chính thức của GOCheap."
+    },
+    {
+      "id": "term:Tuân thủ BCA PDPL (Luật BVDLCN 91/2025 & NĐ 356/2025)",
+      "kind": "term",
+      "name": "Tuân thủ BCA PDPL (Luật BVDLCN 91/2025 & NĐ 356/2025)",
+      "definition": "Bộ quy tắc bảo vệ dữ liệu cá nhân của Bộ Công An bắt buộc ô đồng ý không được tích sẵn, thông báo dữ liệu GPS thô tự động xóa sau 90 ngày và che số điện thoại trên thẻ hiển thị chung."
+    },
+    {
+      "id": "term:Tuân thủ BCT (Luật TMĐT 122/2025 & NĐ 248/2026)",
+      "kind": "term",
+      "name": "Tuân thủ BCT (Luật TMĐT 122/2025 & NĐ 248/2026)",
+      "definition": "Bộ quy tắc minh bạch thương mại điện tử của Bộ Công Thương yêu cầu hiển thị dải pháp nhân `CÔNG TY CỔ PHẦN GOCHEAP · MSDN: 0110738576 · Hotline: 024 7300 0636 · Email: hotro@gocheap.vn · gocheap.vn` và huy hiệu `Đã xác minh GPLX & Lý lịch tư pháp`."
+    },
+    {
+      "id": "term:Ẩn số điện thoại (Masked Phone)",
+      "kind": "term",
+      "name": "Ẩn số điện thoại (Masked Phone)",
+      "definition": "Quy chuẩn hiển thị số liên hệ dạng che giữa (`09xx xxx 141`) trên thẻ thông tin tài xế và khách hàng nhằm bảo vệ dữ liệu cá nhân."
+    },
+    {
+      "id": "term:Ứng dụng Khách hàng (Customer App)",
+      "kind": "term",
+      "name": "Ứng dụng Khách hàng (Customer App)",
+      "definition": "Phía ứng dụng dành cho người đặt chuyến GOCheap bao gồm trang chủ, chọn dịch vụ, nhập địa điểm, thanh toán, khuyến mãi, gói hội viên, lịch sử chuyến đi, thông báo và tài khoản."
+    },
+    {
+      "id": "term:Ứng dụng Tài xế (Driver App)",
+      "kind": "term",
+      "name": "Ứng dụng Tài xế (Driver App)",
+      "definition": "Phía ứng dụng dành cho đối tác tài xế GOCheap bao gồm trang chủ nhận lệnh, tiếp nhận chuyến đi, danh sách phương tiện và cài đặt hoạt động."
     },
     {
       "id": "token:color.accent",
@@ -1934,6 +3787,646 @@
   ],
   "links": [
     {
+      "kind": "belongs-to",
+      "from": "app:customer",
+      "to": "project:root"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "app:driver",
+      "to": "project:root"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Chuyến đi",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Gói Hội viên",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Khuyến mãi",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Lái xe hộ",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Nhập địa điểm",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Thanh toán",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Thông báo",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Trang chủ",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Tài khoản",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Xe hợp đồng",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Xe sân bay",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:customer/Đăng nhập",
+      "to": "app:customer"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:driver/Tài xế - Nhận chuyến",
+      "to": "app:driver"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:driver/Tài xế - Trang chủ",
+      "to": "app:driver"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "feature:driver/Tài xế - Xe & Cài đặt",
+      "to": "app:driver"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:142:15676",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:22:15401",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:257:18006",
+      "to": "feature:customer/Thanh toán"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:25:17209",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:25:17847",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:25:18331",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:266:18689",
+      "to": "feature:customer/Thanh toán"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:11584",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:12247",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:13575",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:16234",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:17204",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:17876",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:17949",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:18098",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:18594",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:18887",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19026",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19040",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19062",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19086",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19224",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19363",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19662",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19718",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:19759",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:20117",
+      "to": "feature:customer/Chuyến đi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:20477",
+      "to": "feature:customer/Chuyến đi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:20502",
+      "to": "feature:customer/Thông báo"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:20518",
+      "to": "feature:customer/Thông báo"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21324",
+      "to": "feature:customer/Thông báo"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21353",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21386",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21417",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21432",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21457",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:21573",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:6116",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:6788",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:2:8315",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:31:14818",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:31:15787",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:31:16710",
+      "to": "feature:customer/Khuyến mãi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:32:14622",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:34:20426",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:34:20608",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:34:20921",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:34:22568",
+      "to": "feature:customer/Chuyến đi"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:36:15396",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:36:15582",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:36:16421",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:36:16622",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:37:23257",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:25154",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:25430",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:27870",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:28079",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:28780",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:29213",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:30023",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:30325",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:30790",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:34741",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:34762",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:34792",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:35341",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:35362",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:35923",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:36398",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:38569",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:38606",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:39623",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:39884",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:39950",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:39969",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:39997",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40018",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40038",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40063",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40093",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40133",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40203",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:40224",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:43750",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:43916",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:44284",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:44664",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:44793",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:44920",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:44992",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:45150",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:42:45910",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:456:23129",
+      "to": "feature:driver/Tài xế - Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:488:24398",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:16559",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:16843",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:17254",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:17759",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:18360",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:58:19419",
+      "to": "feature:customer/Gói Hội viên"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:733:22572",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:807:19539",
+      "to": "feature:driver/Tài xế - Nhận chuyến"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:908:998",
+      "to": "feature:driver/Tài xế - Nhận chuyến"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:946:17343",
+      "to": "feature:driver/Tài xế - Xe & Cài đặt"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:946:17800",
+      "to": "feature:driver/Tài xế - Xe & Cài đặt"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:946:17821",
+      "to": "feature:driver/Tài xế - Xe & Cài đặt"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:946:19024",
+      "to": "feature:driver/Tài xế - Xe & Cài đặt"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:987:18041",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:987:19898",
+      "to": "feature:customer/Trang chủ"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:987:20623",
+      "to": "feature:customer/Nhập địa điểm"
+    },
+    {
+      "kind": "belongs-to",
+      "from": "screen:987:20821",
+      "to": "feature:driver/Tài xế - Xe & Cài đặt"
+    },
+    {
       "kind": "constrains",
       "from": "rule:convention:color.token-bound-fills",
       "to": "project:root"
@@ -2012,6 +4505,3271 @@
       "kind": "constrains",
       "from": "rule:soul:never:d3ff2dc7785b",
       "to": "project:root"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Action",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Action",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Action",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Airport",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Airport",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Airport",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Airport",
+      "to": "token:primitive.neutral-650"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Back",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Bottom navigation",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Bottom navigation",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.secondary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Button",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Brand 3.0 / Consent Checkbox",
+      "to": "token:radius.sm"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button Small",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button Small",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button Small",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button Small",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button/Primary Orange",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button/Primary Orange",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button/Secondary Indigo",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button/Secondary Indigo",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Button/Secondary Indigo",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Complete info",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Complete info",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Complete info",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Complete info",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Consent Checkbox (Unchecked)",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Consent Checkbox (Unchecked)",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Legal Entity Strip",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Sensitive Data Banner",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Sensitive Data Banner",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Sensitive Data Banner",
+      "to": "token:color.surface-indigo-tint"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Sensitive Data Banner",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Compliance/Verified Driver Badge",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.accent"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:color.service-promo"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Finding-Driver",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:History/Location",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Icons / T3.2025",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Icons / T3.2025",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Input",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Loại dịch vụ",
+      "to": "token:color.accent"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Loại dịch vụ",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Loại dịch vụ",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Loại dịch vụ",
+      "to": "token:primitive.neutral-650"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Loại dịch vụ",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Member Voucher",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method",
+      "to": "token:radius.sm"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method logo",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method logo",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method logo",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Method logo",
+      "to": "token:radius.sm"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/App Header",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/App Header",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/Bottom Customer",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/Bottom Customer",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/Bottom Driver",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Nav/Bottom Driver",
+      "to": "token:color.background-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News / T3.2025",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News / T3.2025",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:News / T3.2025",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Noti",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Noti",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Noti",
+      "to": "token:primitive.neutral-650"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Package",
+      "to": "token:color.service-promo"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Pick up location",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Pick up location",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Popup",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:color.accent"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:primitive.neutral-650"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Result",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Service",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Service",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Service",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Status",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Switch",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Switch",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Switch",
+      "to": "token:color.service-promo"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Switch",
+      "to": "token:primitive.neutral-650"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Switch",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Tab",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Tab",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Tab",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.border"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.input"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:primitive.neutral-500"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Text Fields",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:color.border-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:color.border-subtle"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:color.foreground-strong"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "consumes-token",
+      "from": "component:Voucher",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "pattern:service-selector-card"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "token:color.secondary-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P1",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P2",
+      "to": "token:color.foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P2",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P2",
+      "to": "token:font-family.body"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P2",
+      "to": "token:font-family.display"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P2",
+      "to": "token:font.sans"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "component:Compliance/Consent Checkbox (Unchecked)"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "component:Compliance/Sensitive Data Banner"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "pattern:compliance-consent-notice"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "token:color.info"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P3",
+      "to": "token:color.info-surface"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "component:Compliance/Verified Driver Badge"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "pattern:booking-flow"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "pattern:compliance-consent-notice"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "token:color.success"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P4",
+      "to": "token:color.success-surface"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "component:Service"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "pattern:booking-flow"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P5",
+      "to": "pattern:service-selector-card"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "component:Nav/Bottom Customer"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "component:Nav/Bottom Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:radius.button"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:radius.card"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:radius.sm"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:spacing.1"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:spacing.2"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P6",
+      "to": "token:spacing.4"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "component:Method"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "component:Method logo"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "component:Status"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "pattern:driver-trip-lifecycle"
+    },
+    {
+      "kind": "governs",
+      "from": "principle:P7",
+      "to": "pattern:payment-method-picker"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-001",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-001",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-001",
+      "to": "component:Service"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-001",
+      "to": "pattern:service-selector-card"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-001",
+      "to": "project:root"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "component:Brand 3.0 / Button"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "component:Button"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "component:Button/Primary Orange"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "component:Button/Secondary Indigo"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "project:root"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "token:color.primary"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "token:color.primary-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-002",
+      "to": "token:color.secondary-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "app:customer"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "component:Brand/Logo GOCheap"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "component:Nav/App Header"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "component:Nav/Bottom Customer"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-003",
+      "to": "token:color.background"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-004",
+      "to": "app:driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-004",
+      "to": "component:Nav/App Header"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-004",
+      "to": "component:Nav/Bottom Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-004",
+      "to": "component:System/StatusBar iOS"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-004",
+      "to": "token:color.secondary"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "app:customer"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "component:Brand 3.0 / Consent Checkbox"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "component:Compliance/Consent Checkbox (Unchecked)"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "component:Compliance/Sensitive Data Banner"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "component:Input"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "feature:customer/Tài khoản"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "feature:customer/Đăng nhập"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "pattern:compliance-consent-notice"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "token:color.info"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-005",
+      "to": "token:color.info-surface"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "app:customer"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "component:Airport"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "component:Compliance/Verified Driver Badge"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "pattern:booking-flow"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "pattern:service-selector-card"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-006",
+      "to": "token:color.service-airport"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "app:customer"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:Compliance/Legal Entity Strip"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:History"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:Method"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:Method logo"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "component:Status"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "feature:customer/Chuyến đi"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "feature:customer/Lái xe hộ"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "feature:customer/Thanh toán"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "feature:customer/Xe hợp đồng"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "feature:customer/Xe sân bay"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "pattern:payment-method-picker"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "token:color.destructive"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "token:color.success"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-007",
+      "to": "token:color.warning"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "project:root"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:color.muted-foreground"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:font.sans"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:radius.lg"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:radius.md"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:radius.pill"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:radius.sm"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:spacing.1"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:spacing.2"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:spacing.3"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:spacing.4"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-008",
+      "to": "token:spacing.6"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "app:driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "component:Action"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "component:Status"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "feature:driver/Tài xế - Nhận chuyến"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "feature:driver/Tài xế - Trang chủ"
+    },
+    {
+      "kind": "governs",
+      "from": "ruling:R-009",
+      "to": "pattern:driver-trip-lifecycle"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:142:15676",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:142:15676",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:142:15676",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:142:15676",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:22:15401",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:22:15401",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:22:15401",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:22:15401",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:22:15401",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:257:18006",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:257:18006",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:257:18006",
+      "to": "component:Method"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:257:18006",
+      "to": "component:Method logo"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17209",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17209",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17209",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17847",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17847",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17847",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17847",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:17847",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:18331",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:18331",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:25:18331",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:266:18689",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:266:18689",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:266:18689",
+      "to": "component:Method"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:266:18689",
+      "to": "component:Method logo"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:11584",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:11584",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:11584",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:11584",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:12247",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:12247",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:12247",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:12247",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:13575",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:13575",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:13575",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:13575",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:16234",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:16234",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17204",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17204",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17204",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17204",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17876",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17876",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17876",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17876",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17949",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17949",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:17949",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:18098",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:18594",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:18887",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19026",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19026",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19040",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19040",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19062",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19062",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19086",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19086",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19224",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19224",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19363",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19363",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19363",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19363",
+      "to": "component:News"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19662",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19662",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19662",
+      "to": "component:News"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19718",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19718",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19718",
+      "to": "component:News"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19759",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:19759",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20117",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20117",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20117",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20477",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20477",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20477",
+      "to": "component:History"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20477",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20477",
+      "to": "component:Status"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20502",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20502",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20518",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:20518",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21324",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21324",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21324",
+      "to": "component:Noti"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21353",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21353",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21353",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21386",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21386",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21386",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21417",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21417",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21432",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21432",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21432",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21432",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21457",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21457",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21457",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21457",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21457",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21573",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:21573",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6116",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6116",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6116",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6116",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6788",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6788",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:6788",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:8315",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:8315",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:2:8315",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:14818",
+      "to": "component:Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:14818",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:14818",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:14818",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:14818",
+      "to": "component:Popup"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:15787",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:15787",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:15787",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:15787",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:16710",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:16710",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:16710",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:31:16710",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:32:14622",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:32:14622",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:32:14622",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20426",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20608",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20608",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20921",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20921",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:20921",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:22568",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:22568",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:34:22568",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15396",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15396",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15582",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15582",
+      "to": "component:Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15582",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:15582",
+      "to": "component:Popup"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16421",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16421",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16421",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16421",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16421",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16622",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16622",
+      "to": "component:Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16622",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:36:16622",
+      "to": "component:Popup"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:37:23257",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25154",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25154",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25154",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25430",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25430",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:25430",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:27870",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:27870",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:27870",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:27870",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28079",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28079",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28079",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28079",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28780",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28780",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28780",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:28780",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:29213",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:29213",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:29213",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:29213",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30023",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30023",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30023",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30023",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30325",
+      "to": "component:Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30325",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30325",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30325",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30325",
+      "to": "component:Popup"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30790",
+      "to": "component:Button"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30790",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30790",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:30790",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34741",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34741",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34741",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34762",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34792",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:34792",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35341",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35341",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35341",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35362",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35923",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35923",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:35923",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:36398",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:36398",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:36398",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:36398",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:36398",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38569",
+      "to": "component:Airport"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38569",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38569",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38569",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38569",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38606",
+      "to": "component:Airport"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38606",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38606",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:38606",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39623",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39623",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39623",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39623",
+      "to": "component:Result"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39884",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39884",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39884",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39950",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39950",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39950",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39950",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39969",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39969",
+      "to": "component:Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39969",
+      "to": "component:Finding-Driver"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39969",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39997",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39997",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:39997",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40018",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40018",
+      "to": "component:Complete info"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40018",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40038",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40063",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40093",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40093",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40133",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40133",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40133",
+      "to": "component:Pick up location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40133",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40203",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40203",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40203",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40203",
+      "to": "component:Result"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40224",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40224",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:40224",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43750",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43750",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43750",
+      "to": "component:Package"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43750",
+      "to": "component:Tab"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43916",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43916",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:43916",
+      "to": "component:Tab"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44284",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44664",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44664",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44793",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44793",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44920",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44920",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44992",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:44992",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45150",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45150",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45910",
+      "to": "component:Button Small"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45910",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45910",
+      "to": "component:Input"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45910",
+      "to": "component:Member Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:42:45910",
+      "to": "component:Voucher"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:456:23129",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:456:23129",
+      "to": "component:Icons / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:456:23129",
+      "to": "component:Menu icon"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:456:23129",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:488:24398",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:488:24398",
+      "to": "component:Icons / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:488:24398",
+      "to": "component:Menu icon"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:488:24398",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:16559",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:16559",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:16843",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:16843",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17254",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17254",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17254",
+      "to": "component:Package"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17254",
+      "to": "component:Tab"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17759",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17759",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17759",
+      "to": "component:Package"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:17759",
+      "to": "component:Tab"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:18360",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:18360",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:19419",
+      "to": "component:Bottom navigation"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:19419",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:19419",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:58:19419",
+      "to": "component:News"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:733:22572",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:733:22572",
+      "to": "component:Icons / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:733:22572",
+      "to": "component:Menu icon"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:733:22572",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:807:19539",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:807:19539",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:908:998",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17343",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17343",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17343",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17343",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17343",
+      "to": "component:Loại dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17800",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17800",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17821",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17821",
+      "to": "component:Switch"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:17821",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:19024",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:19024",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:946:19024",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:18041",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:18041",
+      "to": "component:Icons / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:18041",
+      "to": "component:Menu icon"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:18041",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:19898",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:19898",
+      "to": "component:Icons / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:19898",
+      "to": "component:Menu icon"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:19898",
+      "to": "component:News / T3.2025"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20623",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20623",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20623",
+      "to": "component:Text Fields"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20821",
+      "to": "component:Back"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20821",
+      "to": "component:Dịch vụ"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20821",
+      "to": "component:History/Location"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20821",
+      "to": "component:Icons"
+    },
+    {
+      "kind": "uses-component",
+      "from": "screen:987:20821",
+      "to": "component:Loại dịch vụ"
     }
   ],
   "sources": [
@@ -2035,15 +7793,15 @@
     },
     {
       "kind": "screen",
-      "status": "not-sensed",
-      "nodes": 0,
-      "note": "Figma: the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames; code: no app root found; the code door is not read",
+      "status": "read",
+      "nodes": 111,
+      "note": "Figma: 111 frame(s) on the pages kept as screen pages; code: no app root found; the code door is not read",
       "doors": [
         {
           "door": "figma",
-          "status": "not-sensed",
-          "nodes": 0,
-          "note": "the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames"
+          "status": "read",
+          "nodes": 111,
+          "note": "111 frame(s) on the pages kept as screen pages"
         },
         {
           "door": "code",
@@ -2067,45 +7825,49 @@
     },
     {
       "kind": "ruling",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no design/knowledge/rulings.json"
+      "status": "read",
+      "nodes": 9,
+      "note": "9 read",
+      "seen": 9
     },
     {
       "kind": "principle",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no design/principles.json"
+      "status": "read",
+      "nodes": 7,
+      "note": "7 read",
+      "seen": 7
     },
     {
       "kind": "term",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no CONTEXT.md"
+      "status": "read",
+      "nodes": 14,
+      "note": "14 term(s) from CONTEXT.md"
     },
     {
       "kind": "pattern",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no design/patterns/"
+      "status": "read",
+      "nodes": 5,
+      "note": "5 pattern file(s)"
     },
     {
       "kind": "app",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no design/knowledge/screens.meta.json"
+      "status": "read",
+      "nodes": 2,
+      "note": "2 app(s) from design/knowledge/screens.meta.json (111 screen entries, 0 unassigned)",
+      "seen": 111
     },
     {
       "kind": "feature",
-      "status": "missing",
-      "nodes": 0,
-      "note": "no design/knowledge/screens.meta.json"
+      "status": "read",
+      "nodes": 15,
+      "note": "15 feature(s) from design/knowledge/screens.meta.json (111 screen entries, 0 unassigned)",
+      "seen": 111
     }
   ],
   "linkReports": [
     {
       "link": "belongs-to",
-      "written": 0,
+      "written": 128,
       "unresolved": 0,
       "notSensed": 0,
       "details": []
@@ -2129,11 +7891,10 @@
     },
     {
       "link": "consumes-token",
-      "written": 0,
+      "written": 175,
       "unresolved": 0,
-      "notSensed": 48,
-      "details": [],
-      "notSensedReason": "48 component(s) have no bound-variable entry in the scan: re-scan with figma-agent scan-design-system --out design/ds.json"
+      "notSensed": 0,
+      "details": []
     },
     {
       "link": "defines",
@@ -2144,7 +7905,7 @@
     },
     {
       "link": "governs",
-      "written": 0,
+      "written": 132,
       "unresolved": 0,
       "notSensed": 0,
       "details": []
@@ -2158,11 +7919,10 @@
     },
     {
       "link": "uses-component",
-      "written": 0,
+      "written": 346,
       "unresolved": 0,
       "notSensed": 0,
-      "details": [],
-      "notSensedReason": "the scan was never sensed for frames: it carries no frames; re-scan with a host that writes frames"
+      "details": []
     }
   ],
   "proposals": {
@@ -2172,11 +7932,15 @@
   "uncovered": [
     {
       "kind": "component",
-      "count": 48
+      "count": 2
+    },
+    {
+      "kind": "term",
+      "count": 14
     },
     {
       "kind": "token",
-      "count": 117
+      "count": 78
     }
   ]
 }

@@ -4,5 +4,9 @@
   "markup": "",
   "name": "News / T3.2025",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.foreground-strong",
+    "primitive.neutral-500",
+    "radius.lg"
+  ]
 }

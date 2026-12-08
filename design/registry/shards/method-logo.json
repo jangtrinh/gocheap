@@ -4,7 +4,12 @@
   "markup": "",
   "name": "Method logo",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "radius.sm"
+  ],
   "variants": [
     "Property 1=Apple",
     "Property 1=Cash",

@@ -4,5 +4,8 @@
   "markup": "",
   "name": "Compliance/Consent Checkbox (Unchecked)",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.secondary"
+  ]
 }

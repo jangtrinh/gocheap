@@ -4,7 +4,12 @@
   "markup": "",
   "name": "Button Small",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.input",
+    "color.primary",
+    "color.primary-foreground",
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Choose",
     "Property 1=Default"

@@ -4,5 +4,7 @@
   "markup": "",
   "name": "Back",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.primary"
+  ]
 }

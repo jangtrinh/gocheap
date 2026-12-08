@@ -1,0 +1,1885 @@
+{
+  "components": [
+    {
+      "id": "5009:16607",
+      "key": "d61bb6c596de7eab6ac7bac3d170688049b6f74b",
+      "name": "Brand/Logo GOCheap",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16634",
+      "key": "c28c37cfa619ff687e5e21a83978f92650c793c0",
+      "name": "System/StatusBar iOS",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16646",
+      "key": "cee1a07cee540dfba0e540d97ffbee3a75c2c26f",
+      "name": "Nav/App Header",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16652",
+      "key": "81be0553862e2738e737ee1c3520a300a05f7c4e",
+      "name": "Button/Primary Orange",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16654",
+      "key": "ef6bbf7e7b222b02bb30677d29ba84b8aeb2c617",
+      "name": "Button/Secondary Indigo",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16656",
+      "key": "4e6b5a489543a5edc487b23b2168a6242d70dc7e",
+      "name": "Compliance/Sensitive Data Banner",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16663",
+      "key": "f7a241a597a502d8bae2e87e01da10562ec46ddf",
+      "name": "Compliance/Consent Checkbox (Unchecked)",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16666",
+      "key": "eff5ed32592d70925bf69760cf40bd8eb83e5f70",
+      "name": "Nav/Bottom Customer",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16685",
+      "key": "ae6f788d61a27d913bf4d81436985fd1c45fd1e5",
+      "name": "Nav/Bottom Driver",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16709",
+      "key": "9e0bc31fba958a89095ff2d4522dd4ae718cfbfa",
+      "name": "Compliance/Verified Driver Badge",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "5009:16714",
+      "key": "85def6724ff9a756941e281a17e8ca4d20334c78",
+      "name": "Compliance/Legal Entity Strip",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "7002:25448",
+      "key": "f91bb5c8fc36b4e9bb7ed1e91afa91774d289f39",
+      "name": "Brand 3.0 / Button",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Tone": [
+          "Primary",
+          "Secondary"
+        ],
+        "State": [
+          "Default",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "id": "7002:25463",
+      "key": "27d02d6c785a1ac62da4bbf77c996d19f89c056a",
+      "name": "Brand 3.0 / Consent Checkbox",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Checked": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "id": "8:14053",
+      "key": "ea95d69e5f64f0e2e2f9f5898142d3919cea8413",
+      "name": "Icons",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Back",
+          "Calendar",
+          "Call",
+          "Camera",
+          "Card",
+          "Check",
+          "Clock",
+          "Cmt",
+          "Delete",
+          "Discount",
+          "Edit",
+          "Email",
+          "Female",
+          "Filter",
+          "Gift",
+          "Home",
+          "Like",
+          "Location",
+          "Love",
+          "Male",
+          "Member",
+          "Money",
+          "My Vehicle",
+          "Noti",
+          "Paper",
+          "Play",
+          "Point",
+          "Profile",
+          "Setting",
+          "Star",
+          "Support",
+          "Tag",
+          "Wallet",
+          "Down",
+          "Check1",
+          "Change",
+          "Location1",
+          "My Location",
+          "Close",
+          "Variant40",
+          "Search",
+          "MMenu",
+          "Copy",
+          "Banking",
+          "Variant45",
+          "Timing",
+          "Plus",
+          "Off",
+          "Up",
+          "Right1"
+        ]
+      }
+    },
+    {
+      "id": "37:23758",
+      "key": "a9eb64cd1bb25acfc4577f31944114e0562e8ca0",
+      "name": "Icon fill",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "To",
+          "My locatio",
+          "Call",
+          "Sale",
+          "Change UI",
+          "Birthday",
+          "Noctice",
+          "L-Purple",
+          "Chat",
+          "FAQ",
+          "hotline"
+        ]
+      }
+    },
+    {
+      "id": "36:16089",
+      "key": "a74ef90d2e90423cde0af63c8e0ed1a935e1b85b",
+      "name": "Icon",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Icon",
+          "Logo"
+        ]
+      }
+    },
+    {
+      "id": "31:17801",
+      "key": "53059506a9576725061549124564c67906d85c14",
+      "name": "Back",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "448:22808",
+      "key": "6658de9d1844f922d283741da73bb0a82a2e59f9",
+      "name": "Icons / T3.2025",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Accessories",
+          "Cleaning",
+          "Health",
+          "Insurance",
+          "Legal",
+          "Maintance",
+          "Mechanic",
+          "Parking",
+          "Purchase",
+          "Travel",
+          "Mua xe cũ",
+          "Đầu tư",
+          "Clb"
+        ]
+      }
+    },
+    {
+      "id": "530:2375",
+      "key": "3f92675358c8af04985819829d64a25ce4ee9b82",
+      "name": "Menu icon",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "History",
+          "Home",
+          "Noti",
+          "Profile",
+          "Promotion",
+          "Chat1",
+          "Variant10",
+          "Variant11",
+          "Variant12",
+          "Variant7",
+          "Variant8",
+          "Variant9"
+        ]
+      }
+    },
+    {
+      "id": "2:32346",
+      "key": "ae640e35c17ec5440f53598e8bdb9db8afa6f94f",
+      "name": "Dịch vụ",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Lái xe hộ",
+          "Xe SB",
+          "Xe HĐ"
+        ]
+      }
+    },
+    {
+      "id": "32:14704",
+      "key": "38a413de628bf20182121e4048eec4ae06d31c93",
+      "name": "Switch",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Off",
+          "On"
+        ]
+      }
+    },
+    {
+      "id": "2:30964",
+      "key": "db6091b5478d93fed3256b67f33ae97024b36626",
+      "name": "Text Fields",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Disable",
+          "Pressing",
+          "Filled",
+          "Note",
+          "Note P"
+        ]
+      }
+    },
+    {
+      "id": "31:14736",
+      "key": "dc52d5a77603055530a39e5eb105c78b46e52bab",
+      "name": "Input",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Pressing",
+          "Typing",
+          "Filled"
+        ]
+      }
+    },
+    {
+      "id": "36:15778",
+      "key": "6d07c0095be2334140614abfdc7f6435e2bac379",
+      "name": "Button",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "2",
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "31:14673",
+      "key": "8fccf11a0488d6ffa4a9e76a3a3095fc9a7e69d2",
+      "name": "Button Small",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose"
+        ]
+      }
+    },
+    {
+      "id": "650:19222",
+      "key": "78488f1ba281b79a02e6ca9241b9dde5e19090c6",
+      "name": "Action",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Icon"
+        ]
+      }
+    },
+    {
+      "id": "31:18357",
+      "key": "7100cb3e56f54e8f5184c6debccae1828e046d13",
+      "name": "Tab",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "2",
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "8:14353",
+      "key": "b1429606490d9a33bbdaf1aed772d183a8974cf4",
+      "name": "Bottom navigation",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "8:16242",
+      "key": "3308b7d2c52d22e40b9fb829a1fd806a6024e933",
+      "name": "Service",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Default"
+        ]
+      }
+    },
+    {
+      "id": "25:16408",
+      "key": "9935924318ad8d96a9351654b5e1bb81d29570a9",
+      "name": "Loại dịch vụ",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Choose",
+          "Default"
+        ]
+      }
+    },
+    {
+      "id": "22:10620",
+      "key": "1ccd0c8dacfefea6362d499d3b74dc1875e1cbb8",
+      "name": "Pick up location",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "My Location"
+        ]
+      }
+    },
+    {
+      "id": "32:12071",
+      "key": "58d24fb678c3a9ab2f69d194a8517520f55ec47b",
+      "name": "Airport",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "32:13781",
+      "key": "715c08675a8f36557f7807a0c3c71be632298bb3",
+      "name": "Result",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose time"
+        ]
+      }
+    },
+    {
+      "id": "34:18927",
+      "key": "4ce5a36c4a425bb91d05599fd39879488c82ee25",
+      "name": "Driver",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Mpa",
+          "Icon",
+          "Xe HĐ"
+        ]
+      }
+    },
+    {
+      "id": "34:20215",
+      "key": "ebe213edf47e5372d8755643e69087298e1baad4",
+      "name": "Complete info",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Driver",
+          "Info",
+          "Payment",
+          "Rating",
+          "Rate",
+          "My car",
+          "Rent Vehicle"
+        ]
+      }
+    },
+    {
+      "id": "34:20425",
+      "key": "3a1027ca6cff6ae65b6352fc6b8b062eec3e8c26",
+      "name": "Finding-Driver",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Button",
+          "Code",
+          "Fee",
+          "Finding",
+          "distance",
+          "Vehicle",
+          "Driver is coming",
+          "Xe HĐ",
+          "LXH"
+        ]
+      }
+    },
+    {
+      "id": "34:23697",
+      "key": "3058d32a04844e852efbc5e57c8864095ec948c5",
+      "name": "Status",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Done",
+          "Cancel"
+        ]
+      }
+    },
+    {
+      "id": "34:23939",
+      "key": "8e0f40fc5fc931e132cdabffa4622af57c9ba028",
+      "name": "History",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Done",
+          "Cancel"
+        ]
+      }
+    },
+    {
+      "id": "42:36277",
+      "key": "8e128e49f9987c3bc350c677b216447bc9e687e7",
+      "name": "History/Location",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "34:24632",
+      "key": "e03899f5636070f2033cbeabbff3f55999ab1339",
+      "name": "Noti",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Read",
+          "Unread"
+        ]
+      }
+    },
+    {
+      "id": "31:15776",
+      "key": "666ca74791675d3ae85bbb5ab68e9b3f66d4b1c8",
+      "name": "Popup",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "2:31153",
+      "key": "d011c69003d92a813c2d30fa5c53a30d2021698d",
+      "name": "News",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "441:22638",
+      "key": "2e81f3e0261f8dcc0e34a53062f7ff68e631e402",
+      "name": "News / T3.2025",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "31:14365",
+      "key": "e68935efd03b7cf509a7e7b98788313db403baa5",
+      "name": "Voucher",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "58:18754",
+      "key": "8229d9c1fd387abfa5eea2547e9911d3b1b66a34",
+      "name": "Member Voucher",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Out of stock"
+        ]
+      }
+    },
+    {
+      "id": "42:47785",
+      "key": "7ab409662bd17c9486bae83523294a318513bcc2",
+      "name": "Package",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "4",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "id": "261:18458",
+      "key": "33de7b526d4abd62dc5e74598ba2b726309764cf",
+      "name": "Method logo",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Apple",
+          "Momo",
+          "Zalo",
+          "Cash",
+          "VN Pay",
+          "VVP",
+          "Vietcom",
+          "Credit",
+          "Credit-Add"
+        ]
+      }
+    },
+    {
+      "id": "261:18535",
+      "key": "eda65fc14fe098224032ad8a358c6f1adb4ff792",
+      "name": "Method",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Default",
+          "Choose",
+          "Icon"
+        ]
+      }
+    },
+    {
+      "id": "536:2606",
+      "key": "3a5cb157832c05d04fd73904bd87c8c3c92e1f87",
+      "name": "Component 1/Mess",
+      "type": "COMPONENT",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      }
+    },
+    {
+      "id": "42:45523",
+      "key": "a98c60d9b6bbaf71f9033bf61696c88307587b81",
+      "name": "Membership",
+      "type": "COMPONENT_SET",
+      "page": {
+        "id": "42:31292",
+        "name": "Design System"
+      },
+      "variantAxes": {
+        "Property 1": [
+          "Sắp HH-Năm2",
+          "Member-Tháng",
+          "VIP Member-Tháng",
+          "Member-Năm",
+          "VIP Member-Năm",
+          "Sắp HH-Tháng",
+          "Sắpp H-Năm1"
+        ]
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "id": "VariableID:7002:25028",
+      "name": "primitive/brand-gold",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9764705896377563,
+        "g": 0.6313725709915161,
+        "b": 0.10588235408067703,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25029",
+      "name": "primitive/brand-gold-hover",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8980392217636108,
+        "g": 0.5647059082984924,
+        "b": 0.05882352963089943,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25030",
+      "name": "primitive/brand-yellow",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 1,
+        "g": 0.7764706015586853,
+        "b": 0.1882352977991104,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25031",
+      "name": "primitive/brand-lime",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 1,
+        "g": 0.9921568632125854,
+        "b": 0.4274509847164154,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25032",
+      "name": "primitive/brand-indigo",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.27843138575553894,
+        "g": 0.06666667014360428,
+        "b": 0.5529412031173706,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25033",
+      "name": "primitive/brand-violet",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.6000000238418579,
+        "g": 0.40784314274787903,
+        "b": 0.8470588326454163,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25034",
+      "name": "primitive/brand-gold-tint",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9960784316062927,
+        "g": 0.9254902005195618,
+        "b": 0.8196078538894653,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25035",
+      "name": "primitive/brand-indigo-tint",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.929411768913269,
+        "g": 0.9058823585510254,
+        "b": 0.95686274766922,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25036",
+      "name": "primitive/neutral-0",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25037",
+      "name": "primitive/neutral-50",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9725490212440491,
+        "g": 0.9764705896377563,
+        "b": 0.9803921580314636,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25038",
+      "name": "primitive/neutral-100",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.95686274766922,
+        "g": 0.95686274766922,
+        "b": 0.95686274766922,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25039",
+      "name": "primitive/neutral-150",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9607843160629272,
+        "g": 0.9607843160629272,
+        "b": 0.9607843160629272,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25040",
+      "name": "primitive/neutral-200",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.9019607901573181,
+        "b": 0.9098039269447327,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25041",
+      "name": "primitive/neutral-300",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8235294222831726,
+        "g": 0.8235294222831726,
+        "b": 0.843137264251709,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25042",
+      "name": "primitive/neutral-400",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.7019608020782471,
+        "g": 0.7333333492279053,
+        "b": 0.7490196228027344,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25043",
+      "name": "primitive/neutral-500",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.6274510025978088,
+        "g": 0.6274510025978088,
+        "b": 0.6274510025978088,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25044",
+      "name": "primitive/neutral-600",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.5411764979362488,
+        "g": 0.5411764979362488,
+        "b": 0.5411764979362488,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25045",
+      "name": "primitive/neutral-650",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.49803921580314636,
+        "g": 0.49803921580314636,
+        "b": 0.49803921580314636,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25046",
+      "name": "primitive/neutral-700",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.3686274588108063,
+        "g": 0.3686274588108063,
+        "b": 0.3686274588108063,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25047",
+      "name": "primitive/neutral-800",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.29019609093666077,
+        "g": 0.29019609093666077,
+        "b": 0.29019609093666077,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25048",
+      "name": "primitive/neutral-900",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.10196078568696976,
+        "g": 0.10196078568696976,
+        "b": 0.10196078568696976,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25049",
+      "name": "primitive/neutral-950",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25050",
+      "name": "primitive/green-700",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.08235294371843338,
+        "g": 0.501960813999176,
+        "b": 0.239215686917305,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25051",
+      "name": "primitive/green-100",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8627451062202454,
+        "g": 0.9882352948188782,
+        "b": 0.9058823585510254,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25052",
+      "name": "primitive/amber-700",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.7058823704719543,
+        "g": 0.32549020648002625,
+        "b": 0.03529411926865578,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25053",
+      "name": "primitive/amber-100",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9960784316062927,
+        "g": 0.9529411792755127,
+        "b": 0.7803921699523926,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25054",
+      "name": "primitive/red-600",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8627451062202454,
+        "g": 0.14901961386203766,
+        "b": 0.14901961386203766,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25055",
+      "name": "primitive/red-100",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.9960784316062927,
+        "g": 0.886274516582489,
+        "b": 0.886274516582489,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25056",
+      "name": "primitive/blue-700",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.11372549086809158,
+        "g": 0.30588236451148987,
+        "b": 0.8470588326454163,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25057",
+      "name": "primitive/blue-100",
+      "type": "COLOR",
+      "collection": "Primitives",
+      "value": {
+        "r": 0.8588235378265381,
+        "g": 0.9176470637321472,
+        "b": 0.9960784316062927,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:7002:25058",
+      "name": "spacing/1",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 4
+    },
+    {
+      "id": "VariableID:7002:25059",
+      "name": "spacing/2",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 8
+    },
+    {
+      "id": "VariableID:7002:25060",
+      "name": "spacing/3",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 12
+    },
+    {
+      "id": "VariableID:7002:25061",
+      "name": "spacing/4",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 16
+    },
+    {
+      "id": "VariableID:7002:25062",
+      "name": "spacing/5",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 20
+    },
+    {
+      "id": "VariableID:7002:25063",
+      "name": "spacing/6",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 24
+    },
+    {
+      "id": "VariableID:7002:25064",
+      "name": "spacing/8",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 32
+    },
+    {
+      "id": "VariableID:7002:25065",
+      "name": "spacing/10",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 40
+    },
+    {
+      "id": "VariableID:7002:25066",
+      "name": "spacing/12",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 48
+    },
+    {
+      "id": "VariableID:7002:25067",
+      "name": "radius/sm",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 4
+    },
+    {
+      "id": "VariableID:7002:25068",
+      "name": "radius/md",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 8
+    },
+    {
+      "id": "VariableID:7002:25069",
+      "name": "radius/lg",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 12
+    },
+    {
+      "id": "VariableID:7002:25070",
+      "name": "radius/pill",
+      "type": "FLOAT",
+      "collection": "Primitives",
+      "value": 9999
+    },
+    {
+      "id": "VariableID:7002:25071",
+      "name": "color/background",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25072",
+      "name": "color/foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25048"
+      }
+    },
+    {
+      "id": "VariableID:7002:25073",
+      "name": "color/background-subtle",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25038"
+      }
+    },
+    {
+      "id": "VariableID:7002:25074",
+      "name": "color/foreground-strong",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25049"
+      }
+    },
+    {
+      "id": "VariableID:7002:25075",
+      "name": "color/card",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25076",
+      "name": "color/card-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25048"
+      }
+    },
+    {
+      "id": "VariableID:7002:25077",
+      "name": "color/popover",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25078",
+      "name": "color/popover-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25048"
+      }
+    },
+    {
+      "id": "VariableID:7002:25079",
+      "name": "color/primary",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25028"
+      }
+    },
+    {
+      "id": "VariableID:7002:25080",
+      "name": "color/primary-hover",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25029"
+      }
+    },
+    {
+      "id": "VariableID:7002:25081",
+      "name": "color/primary-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25049"
+      }
+    },
+    {
+      "id": "VariableID:7002:25082",
+      "name": "color/secondary",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25032"
+      }
+    },
+    {
+      "id": "VariableID:7002:25083",
+      "name": "color/secondary-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25084",
+      "name": "color/muted",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25038"
+      }
+    },
+    {
+      "id": "VariableID:7002:25085",
+      "name": "color/muted-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25046"
+      }
+    },
+    {
+      "id": "VariableID:7002:25086",
+      "name": "color/accent",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25030"
+      }
+    },
+    {
+      "id": "VariableID:7002:25087",
+      "name": "color/accent-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25049"
+      }
+    },
+    {
+      "id": "VariableID:7002:25088",
+      "name": "color/border",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25041"
+      }
+    },
+    {
+      "id": "VariableID:7002:25089",
+      "name": "color/border-subtle",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25039"
+      }
+    },
+    {
+      "id": "VariableID:7002:25090",
+      "name": "color/border-strong",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25042"
+      }
+    },
+    {
+      "id": "VariableID:7002:25091",
+      "name": "color/input",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25040"
+      }
+    },
+    {
+      "id": "VariableID:7002:25092",
+      "name": "color/ring",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25032"
+      }
+    },
+    {
+      "id": "VariableID:7002:25093",
+      "name": "color/destructive",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25054"
+      }
+    },
+    {
+      "id": "VariableID:7002:25094",
+      "name": "color/destructive-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25095",
+      "name": "color/destructive-surface",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25055"
+      }
+    },
+    {
+      "id": "VariableID:7002:25096",
+      "name": "color/success",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25050"
+      }
+    },
+    {
+      "id": "VariableID:7002:25097",
+      "name": "color/success-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25098",
+      "name": "color/success-surface",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25051"
+      }
+    },
+    {
+      "id": "VariableID:7002:25099",
+      "name": "color/warning",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25052"
+      }
+    },
+    {
+      "id": "VariableID:7002:25100",
+      "name": "color/warning-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25101",
+      "name": "color/warning-surface",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25053"
+      }
+    },
+    {
+      "id": "VariableID:7002:25102",
+      "name": "color/info",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25056"
+      }
+    },
+    {
+      "id": "VariableID:7002:25103",
+      "name": "color/info-foreground",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25036"
+      }
+    },
+    {
+      "id": "VariableID:7002:25104",
+      "name": "color/info-surface",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25057"
+      }
+    },
+    {
+      "id": "VariableID:7002:25105",
+      "name": "color/neutral",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25047"
+      }
+    },
+    {
+      "id": "VariableID:7002:25106",
+      "name": "color/surface-gold-tint",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25034"
+      }
+    },
+    {
+      "id": "VariableID:7002:25107",
+      "name": "color/surface-indigo-tint",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25035"
+      }
+    },
+    {
+      "id": "VariableID:7002:25108",
+      "name": "color/service-airport",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25033"
+      }
+    },
+    {
+      "id": "VariableID:7002:25109",
+      "name": "color/service-promo",
+      "type": "COLOR",
+      "collection": "Semantic",
+      "value": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:7002:25031"
+      }
+    }
+  ],
+  "styles": [
+    {
+      "id": "S:8741c4b818fce44907cd36005b3df0730cd1fca6,",
+      "name": "Gradient/GO Yellow",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:3d63cdc3cef72e2820368b5278da8576528a303c,",
+      "name": "Gradient/GO Blue-Violet",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:e9ae2b46ebccb6174572d5d63c1da4ef46eb905a,",
+      "name": "Secondary/P2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:992adfa70427d22e448ae55c669e1d3ec6970234,",
+      "name": "Secondary/P1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:df5debc8502b7e1f949e22d5e06f7cd812180b44,",
+      "name": "Secondary/Y2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:84f9dbe5be0ffefe5c60768ce22dddc9fffffb06,",
+      "name": "Secondary/Y1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:d34ea1f1c8d019ea9d6b43a696ec4256dcb32f36,",
+      "name": "Primary/White",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:48b8f4ac1ea08772e9ac12b327cd183c8ed0a99d,",
+      "name": "Primary/Black",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:c6c714261466691735da89a15caf4915b3a62859,",
+      "name": "Primary/Yellow",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:5ba41a87c03664379dfda3d2f35c8980d8ba7b92,",
+      "name": "Gray/1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:13bbd1d248720f6f10cbcdd816302281c4bcf94a,",
+      "name": "Gray/2",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:717c9a22e7de783c580eef46d07bc265dcadcfbf,",
+      "name": "Gray/3",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:ba25fbe86d2a9c0a1a044fd4344fe6adce750626,",
+      "name": "Gray/4",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:9a75fc4b7565e4f197eb3837faa3d39950c92a5d,",
+      "name": "Gray/5",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:41c61b7352498e78d3dd7232badda693f5423f6f,",
+      "name": "Bg/Button",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:617a2c4a2757bd868891bb13099ad668d02539f9,",
+      "name": "Line/1",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:68b19f5d0d5aeff7da1ad958bdac6c0c820de95e,",
+      "name": "Brand 3.0/Primary Gold",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:3be460762a60b169f7376ae15db1b9804a2d36bf,",
+      "name": "Brand 3.0/Royal Indigo",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:6dd470c711dcd09d1e90a9634c035bafa634ae23,",
+      "name": "Brand 3.0/Blue Violet",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:a257112dbfabd7305a0378d6fdea50b6197f7ffc,",
+      "name": "Brand 3.0/Accent Yellow",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:bee153a8710f1b3c56f46b264af4dc5dc22c3818,",
+      "name": "Brand 3.0/Ink Primary",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:8d2f72f2df51d834492a3e45f4f5e558c25ea31b,",
+      "name": "Brand 3.0/Ink Secondary",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:6c55143c68c8c289abb28114326afa013b96f0bb,",
+      "name": "Brand 3.0/Ink Muted",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:12c874b5943a4b823851bfb5cd37697b2824e52c,",
+      "name": "Brand 3.0/Surface Canvas",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:bb0a4f3a97837fe942aaeef3d01c00f55ed7d44a,",
+      "name": "Brand 3.0/Surface Subtle",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:3d9fad2b4245d22707a9ae25e61577dad1f7654c,",
+      "name": "Brand 3.0/Tint Gold",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:d410dcb4cbda7973a430012c890f06bf0c4dbc34,",
+      "name": "Brand 3.0/Tint Indigo",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:0cb2d3479dd6c3e2d26fdb5cb87a03d4b1196522,",
+      "name": "Brand 3.0/Border Default",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:ca4858ff078365f3f845ef69fdccd9e9050baadb,",
+      "name": "Brand 3.0/Status Success",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:143066050ed505d1ded52e3d0a5d6a8b724c62df,",
+      "name": "Brand 3.0/Status Warning",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:055567e113b3829aa08fadf345f15dcca40ba87f,",
+      "name": "Brand 3.0/Status Error",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:36328dce7b1eab2bde25c408f0cef27ac25678b7,",
+      "name": "Brand 3.0/Status Info",
+      "type": "PAINT"
+    },
+    {
+      "id": "S:4d79e706f82e8d8fa6dbefd84eb2cdbd849d25ac,",
+      "name": "Title1/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:833cc8f95206d60a2f623865ef0fceb153152d92,",
+      "name": "Title1/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:30c218722add802f16164b5df4ddc4e0d0a23f85,",
+      "name": "Small text/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:ad596cdcda188507e1b99e0d7b301d5cb6741634,",
+      "name": "Small text/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:5d10adc41fe0a59cb85941cb51fab6d79f1690ed,",
+      "name": "Body 14px/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:782f7754187eac78cccc0cf7cb36c20338f4025e,",
+      "name": "Body 14px/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:f03b5fdc1b5add2c981f587b9a654aa76a875a63,",
+      "name": "Body 16px/Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:0d858f7e7518f7ef2ccdfbc4828c10218e638de1,",
+      "name": "Body 16px/Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:a0de7f90f69a0daa952560be383e1d9e6dccf557,",
+      "name": "Body 16px/Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:f6e7c06636e157cd010f0d9488e7f35389ee580b,",
+      "name": "Body 16px/Light",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:98ce471aaf7b79aa1fec0a84c68210f88fccaac7,",
+      "name": "Subtitle/Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:52285fc1013d48dfe47ead09ebda0be1e361bad7,",
+      "name": "Headline/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:192a7dba6bd04e527736e4611e0ad122f1ddb222,",
+      "name": "Headline1/Bold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:6bb9731260dbe81051be46deedc13acb5b1ba6de,",
+      "name": "Headline1/Semibold",
+      "type": "TEXT"
+    }
+  ],
+  "counts": {
+    "components": 50,
+    "tokens": 82,
+    "styles": 46
+  }
+}

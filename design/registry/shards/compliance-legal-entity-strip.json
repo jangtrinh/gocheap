@@ -4,5 +4,7 @@
   "markup": "",
   "name": "Compliance/Legal Entity Strip",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background-subtle"
+  ]
 }

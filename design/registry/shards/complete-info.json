@@ -4,7 +4,12 @@
   "markup": "",
   "name": "Complete info",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.primary",
+    "primitive.neutral-500"
+  ],
   "variants": [
     "Property 1=Driver",
     "Property 1=Info",

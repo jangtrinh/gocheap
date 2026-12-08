@@ -4,7 +4,14 @@
   "markup": "",
   "name": "Input",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border-strong",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.primary",
+    "color.primary-foreground",
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Default",
     "Property 1=Filled",

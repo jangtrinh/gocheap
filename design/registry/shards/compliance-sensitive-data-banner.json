@@ -4,5 +4,10 @@
   "markup": "",
   "name": "Compliance/Sensitive Data Banner",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.secondary",
+    "color.surface-indigo-tint",
+    "radius.lg"
+  ]
 }

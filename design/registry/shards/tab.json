@@ -4,7 +4,11 @@
   "markup": "",
   "name": "Tab",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border-subtle",
+    "color.primary",
+    "primitive.neutral-500"
+  ],
   "variants": [
     "Property 1=1",
     "Property 1=2"

@@ -4,7 +4,22 @@
   "markup": "",
   "name": "Finding-Driver",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.accent",
+    "color.background",
+    "color.border",
+    "color.border-strong",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.input",
+    "color.muted-foreground",
+    "color.primary",
+    "color.secondary",
+    "color.service-airport",
+    "color.service-promo",
+    "primitive.neutral-500",
+    "radius.md"
+  ],
   "variants": [
     "Property 1=Button",
     "Property 1=Code",

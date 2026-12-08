@@ -4,5 +4,12 @@
   "markup": "",
   "name": "Popup",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary",
+    "color.primary-foreground",
+    "primitive.neutral-500"
+  ]
 }

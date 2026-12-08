@@ -4,5 +4,13 @@
   "markup": "",
   "name": "History/Location",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary",
+    "primitive.neutral-500",
+    "radius.lg",
+    "radius.md"
+  ]
 }

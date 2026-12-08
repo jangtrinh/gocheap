@@ -4,7 +4,15 @@
   "markup": "",
   "name": "History",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary",
+    "primitive.neutral-500",
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Cancel",
     "Property 1=Done"

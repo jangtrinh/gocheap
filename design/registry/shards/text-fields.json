@@ -4,7 +4,16 @@
   "markup": "",
   "name": "Text Fields",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border",
+    "color.border-strong",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary",
+    "primitive.neutral-500",
+    "radius.lg"
+  ],
   "variants": [
     "Property 1=Default",
     "Property 1=Disable",

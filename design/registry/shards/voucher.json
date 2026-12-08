@@ -4,5 +4,12 @@
   "markup": "",
   "name": "Voucher",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.border-strong",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.primary",
+    "radius.md"
+  ]
 }

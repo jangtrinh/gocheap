@@ -4,7 +4,16 @@
   "markup": "",
   "name": "Brand 3.0 / Button",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.input",
+    "color.muted-foreground",
+    "color.primary",
+    "color.primary-foreground",
+    "color.secondary",
+    "color.secondary-foreground",
+    "color.service-airport",
+    "radius.md"
+  ],
   "variants": [
     "State=Default",
     "State=Disabled",

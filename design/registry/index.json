@@ -2,42 +2,42 @@
   "components": [
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-5P_WU70p_kscL22_GYvz1a3S2VxkjWkcunLwhnf8YS0",
+      "hash": "sha256-ThTD0_aTUGtCqnZEtHGvNtdsOt-5Od3aX9Oz-gkGx5c",
       "name": "Action",
       "scope": "local",
       "shard": "shards/action.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-p6lI5Vr7BIhKBZvJlkmVws5a6doVbasUsq1Jh0VORIw",
+      "hash": "sha256-LZwPoL_yv3nNlkHdzYRA5Uw_bP-s9-2gpyHJbF44BaE",
       "name": "Airport",
       "scope": "local",
       "shard": "shards/airport.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-r0yrage6bIu7_xgzPqvEu1gA4octL2u2KvAPdE7YagE",
+      "hash": "sha256-pyh10aefTpYiTRs7WwVAaoggw73yzKK9xvGyzMeKOkY",
       "name": "Back",
       "scope": "local",
       "shard": "shards/back.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-nDi4LLQ_Fd05-zmrwK6G2b-XI3bAb6tVkxs-WZHt43k",
+      "hash": "sha256-IzLGw0BHfLHe-rLtLSI1W3GZ6iVsMszfeHO19JX9PbM",
       "name": "Bottom navigation",
       "scope": "local",
       "shard": "shards/bottom-navigation.json"
     },
     {
       "category": "Brand 3.0",
-      "hash": "sha256-2Lu4k7fEluX5-al_yeuSsYduchRvnEDYtX1PDH0_xz0",
+      "hash": "sha256-dHSrt_58yP5hnbFCfpXpXVPU-D4WqWkmd_kOhLVWOPM",
       "name": "Brand 3.0 / Button",
       "scope": "local",
       "shard": "shards/brand-3-0-button.json"
     },
     {
       "category": "Brand 3.0",
-      "hash": "sha256-ulDK909YojkKEw526MVwbt-bv1Lf9YxQcp_DLw2ht3w",
+      "hash": "sha256-zqwDStvHDCW5WHv7V-usYBHfqjdD6ltfUk9DDrzrN3U",
       "name": "Brand 3.0 / Consent Checkbox",
       "scope": "local",
       "shard": "shards/brand-3-0-consent-checkbox.json"
@@ -51,63 +51,63 @@
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-_XheT_pkFkXnXnC613_CRPAm_BPMQ131iyO2ZOyM44k",
+      "hash": "sha256--torcL_GhpMTpRlKN34y4q0wF-J6FrClpe1BOxIgYeE",
       "name": "Button",
       "scope": "local",
       "shard": "shards/button.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-0-sWiZdk0G6lNb3HXc27llEZ2kz1WsPPOpbjnxwr8mw",
+      "hash": "sha256-yRFgoZFwM_1zIblX4zbua3e-Ex55kzVp89vD6fcT3D0",
       "name": "Button Small",
       "scope": "local",
       "shard": "shards/button-small.json"
     },
     {
       "category": "Button",
-      "hash": "sha256-3IcqskNhDrht72T9vO-QqnqlJqs6UXHFW0AdJrtilpE",
+      "hash": "sha256-wev3oaS76mk8hgEYfS5Dpx43qqrtfzqzmhSF45TQabE",
       "name": "Button/Primary Orange",
       "scope": "local",
       "shard": "shards/button-primary-orange.json"
     },
     {
       "category": "Button",
-      "hash": "sha256-z221TxqmzeDlsGn-bmoySbbL-hwJ3i42Z2uWNMpeTHI",
+      "hash": "sha256-zqIwbhjvXslK8ugg3NYrhDenj6Yox9rWtbs_vn8jGGc",
       "name": "Button/Secondary Indigo",
       "scope": "local",
       "shard": "shards/button-secondary-indigo.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-Lan4Mdra0QYqAF0F-MjhKMDhMojxQw_DhQVKi5mKBbE",
+      "hash": "sha256-s1D944YAP9PbFBhe5cuoQmJowmDs2wIFX0-6b5XT7BA",
       "name": "Complete info",
       "scope": "local",
       "shard": "shards/complete-info.json"
     },
     {
       "category": "Compliance",
-      "hash": "sha256-c4JHk633mxEssUhlgAtnLtHhso1xUkUAjSnT9QV6eAE",
+      "hash": "sha256-FdGqhHJkvFU7S4csP6dn3lh8FH0tbU7ZBzxPXrmS_OQ",
       "name": "Compliance/Consent Checkbox (Unchecked)",
       "scope": "local",
       "shard": "shards/compliance-consent-checkbox-unchecked.json"
     },
     {
       "category": "Compliance",
-      "hash": "sha256-dDwtPu64w8Ks1uB-Eoh6deBysRD5QdVqT1nhQY2PF1s",
+      "hash": "sha256-OnBSmycAqWb56RDldYCYNDA-4p6j8TizsUjwTGYo_xI",
       "name": "Compliance/Legal Entity Strip",
       "scope": "local",
       "shard": "shards/compliance-legal-entity-strip.json"
     },
     {
       "category": "Compliance",
-      "hash": "sha256-BJYwmFfXjVExUNNikAkSgnnJYu4Rg6xCJg1xnLbx1QE",
+      "hash": "sha256-W9Sp86t0GyeMCSL8w8h6TOnSw7FQW7nUvyXplrr4yCc",
       "name": "Compliance/Sensitive Data Banner",
       "scope": "local",
       "shard": "shards/compliance-sensitive-data-banner.json"
     },
     {
       "category": "Compliance",
-      "hash": "sha256-hbIPIqBH1eWDkUryWGr-xpdRasQf49c3mvpY0kMSIkc",
+      "hash": "sha256-PrpA8PmzbvJ293_KrbSOtVs-tM_NrFFDZMnVLrHu08I",
       "name": "Compliance/Verified Driver Badge",
       "scope": "local",
       "shard": "shards/compliance-verified-driver-badge.json"
@@ -135,21 +135,21 @@
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-XWPCsY-HjQXAr5KAaiWgOhXv16BfGnweYpW9bwJOSZQ",
+      "hash": "sha256-WSSbU38o3FljvjX4fy61EB47I4O6SYxUxsq2Ne1uXrM",
       "name": "Finding-Driver",
       "scope": "local",
       "shard": "shards/finding-driver.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-k0ErPgpT3kbJzCjVqB__MSeqWp2jzCUwsvhqVoRtU88",
+      "hash": "sha256-VnZcvLaYLse4wqTozk4j1GTbJpTtg-JHyhmWNHPt8_U",
       "name": "History",
       "scope": "local",
       "shard": "shards/history.json"
     },
     {
       "category": "History",
-      "hash": "sha256-gWvB_XrOmIWPEJfZQy6eO8RDE3-81BUDpXrM7FwyFow",
+      "hash": "sha256-OUTsWghLC_tUGlWDmE55vYQEN8NY68a38cTsdUhm20E",
       "name": "History/Location",
       "scope": "local",
       "shard": "shards/history-location.json"
@@ -163,28 +163,28 @@
     },
     {
       "category": "Icons",
-      "hash": "sha256-rBRNg7RoQYTu1bI2ZypRBuOGOQeIRSxt-cnYtdQk2cg",
+      "hash": "sha256-dGiCccGCIzaLP6pq9y8UvmbDxC8YeBlgDCTnkX65WFk",
       "name": "Icons / T3.2025",
       "scope": "local",
       "shard": "shards/icons-t3-2025.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-d_obPmd-VNRze6RngCnKVXxzfJDWF2fVSYjtaExIUUg",
+      "hash": "sha256-rXP-1Mwji1hsd7j1tdP6T_vETgjYmY56TcVJYN07B4I",
       "name": "Input",
       "scope": "local",
       "shard": "shards/input.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-4C9pDbOjYbni0eaOmJlPs3G8fFlu0n2jAEdM41Bl27o",
+      "hash": "sha256-9rLh-WIvvUt7nxBHgc4d6At-BWe93mhWwx-fXXmeOGE",
       "name": "Loại dịch vụ",
       "scope": "local",
       "shard": "shards/lo-i-d-ch-v.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-Y44a7g3fFJdUyP6WjFF-JUZmufOAQduaOmf7OYdmYTU",
+      "hash": "sha256-NT3Mq1kW6WM1zJrrgAtpGZwI3-UuRDeuoPGtUB6hse0",
       "name": "Member Voucher",
       "scope": "local",
       "shard": "shards/member-voucher.json"
@@ -205,105 +205,105 @@
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-RRh8lHY8KaedJhGJj6ig2axYnLVEgTzwd2lnL4C94VU",
+      "hash": "sha256-e98nc_awHl5JwMS9k55X-x8Zazd3jkd4feM5qwuiFf4",
       "name": "Method",
       "scope": "local",
       "shard": "shards/method.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-s7HzaxbB3eYb6XxRP21QLY7OyavLVHhslYxfxUfJuJc",
+      "hash": "sha256-QsuP6--s7_SiFe889fefz0p44ZSizkUbQK2uYokztPE",
       "name": "Method logo",
       "scope": "local",
       "shard": "shards/method-logo.json"
     },
     {
       "category": "Nav",
-      "hash": "sha256-7-oglyFDIfqIrjwSIqI0hJp6qBVles-slt7nU-SK2os",
+      "hash": "sha256-hepNvmqDeh2LNHm0QLgBQAzGUZ4GPrqTwKpd4LJj8nc",
       "name": "Nav/App Header",
       "scope": "local",
       "shard": "shards/nav-app-header.json"
     },
     {
       "category": "Nav",
-      "hash": "sha256-x4mIVPGys7YhnzxQmLFhReL79uR7jFnMLlkD2vuy8jM",
+      "hash": "sha256-NtrbBb0FjP9FQQ4GDKxhTegAvpCM3closAu556i55O4",
       "name": "Nav/Bottom Customer",
       "scope": "local",
       "shard": "shards/nav-bottom-customer.json"
     },
     {
       "category": "Nav",
-      "hash": "sha256-JqkFSru60Fe_j7EOHXIcPe08TIenm5FctxCkm6o1vx0",
+      "hash": "sha256-i58BcTxyFfBQzDSN08pULlkrWxAALrewXjnZhY_3L8U",
       "name": "Nav/Bottom Driver",
       "scope": "local",
       "shard": "shards/nav-bottom-driver.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-SgLcFK0ju8F-9KD5kov7IAMA4E0g_5By7QHhBMz0gQQ",
+      "hash": "sha256-7NgPE9o45BqtikcCR8DN5gTngd_aDQeuN2Pxt3PKy3o",
       "name": "News",
       "scope": "local",
       "shard": "shards/news.json"
     },
     {
       "category": "News",
-      "hash": "sha256-bapKR2JknDo5ZJbccjX9_qHgoIBIE6Ku1SJQW1c7NJ0",
+      "hash": "sha256-d-Qyf-KUjfHapTAT5aDz8vdbKc0DuMg2ad4NQqF8zEw",
       "name": "News / T3.2025",
       "scope": "local",
       "shard": "shards/news-t3-2025.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-TiPks9nIERhDJjXau0XsmEjsN5Vz4kEagdPqwGoXPDY",
+      "hash": "sha256-2tgWSmkKQstM2Bv5Qxh3JaAHUJQSuJ0r1MygKXlNszc",
       "name": "Noti",
       "scope": "local",
       "shard": "shards/noti.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-zcqHKH04AarGuOMHBSQquLHU4QVzNgzeeAgxEcDUqHk",
+      "hash": "sha256-CwmhLVqXi7dF0kublL2pSP3BM_6QZQb7oKqEh9Qk6xo",
       "name": "Package",
       "scope": "local",
       "shard": "shards/package.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-kRMFR5X7ZNQHeMpR7Ji7W2oO8MMzviaFrwxxfiXrbSU",
+      "hash": "sha256-aYhsWLqGFlyEOSNsG8s7-EhSEzzi3mTJdxbDk8vJPBc",
       "name": "Pick up location",
       "scope": "local",
       "shard": "shards/pick-up-location.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-ed1bw7NXqcix4noLhGWq1dAHX7CYV_SWwoBFmgritS4",
+      "hash": "sha256-TuKCH9zi_dOU4UE8wXK2ohyw4Ll5OFrQnA7Dpfqu-Ww",
       "name": "Popup",
       "scope": "local",
       "shard": "shards/popup.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-IVVC_Sacq9WQTWiGQFYk8Pi291ZM7B-ZzNj9M5AQPKI",
+      "hash": "sha256-yYS_sTpT9FvZDltuY1zSwDGmiYDc8Y6CTv4y1KPzf4A",
       "name": "Result",
       "scope": "local",
       "shard": "shards/result.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-EXqbJJnfnTEK3IGCv3CTZMwPCK9-R_yio4dazYs5TH8",
+      "hash": "sha256-F9GJgSQ-Gg5Rl1QkvYwKql1O3e1L1FtqAYkb-FLiOLI",
       "name": "Service",
       "scope": "local",
       "shard": "shards/service.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-GwhVGj94ghA9idKM8suCs5nGOakTl3Azg-LqPPlM0SI",
+      "hash": "sha256-GWmAvHtUYllBS92qtYLuflfi6GZpjCG6UHYQpzGt7dg",
       "name": "Status",
       "scope": "local",
       "shard": "shards/status.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-37zzuPUJWWeDH46zIo-rdn816HEB43rSjospO9LW9VA",
+      "hash": "sha256-bkHkNBcgAuOA9D_OJN4qGrDmAdUvJRedMiX-wo5cgN0",
       "name": "Switch",
       "scope": "local",
       "shard": "shards/switch.json"
@@ -317,21 +317,21 @@
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-jC0OiSsMomxyP3YKckLMOIJE05Nbrjsi69i_K_PbYng",
+      "hash": "sha256-fxCmUc5nxBMojdDgSb4h8qojxPCzP8DL-hk4-3QSpZ4",
       "name": "Tab",
       "scope": "local",
       "shard": "shards/tab.json"
     },
     {
       "category": "COMPONENT_SET",
-      "hash": "sha256-Snx6AEQ04A_RRU-FL6FVrQm0so7B0OKGHytkRoxmbaQ",
+      "hash": "sha256-sIs76ZqrzXfDBWBqx6PwNnKP_MWGMKY9l89IuIrKkg0",
       "name": "Text Fields",
       "scope": "local",
       "shard": "shards/text-fields.json"
     },
     {
       "category": "COMPONENT",
-      "hash": "sha256-pbdQQo7strbRcvkaQulqHlR18odwD9byxBm-tXA9TpE",
+      "hash": "sha256-dxQ5UyHAyjK56lUpQtHyyh0JL9aSQovBu4LIEKUDeAw",
       "name": "Voucher",
       "scope": "local",
       "shard": "shards/voucher.json"

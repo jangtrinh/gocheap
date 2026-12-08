@@ -4,29 +4,29 @@ Measured house style: how real screens use this design system. Copied verbatim f
 
 ## Layout
 
-<!-- ds-guidelines:generated id=grammar.layout sha=843bf41e6448 -->
-- **DO** — auto-layout frames: **1922** (59%). Auto-layout is the house default.
+<!-- ds-guidelines:generated id=grammar.layout sha=602719875f49 -->
+- **DO** — auto-layout frames: **1904** (59%). Auto-layout is the house default.
 - **DON'T** — raw / absolute (NONE-layout) frames: **1341** (41%). Prefer auto-layout unless a deliberate overlay.
 <!-- /ds-guidelines:generated -->
 
 ## Color token binding
 
-<!-- ds-guidelines:generated id=grammar.color-token-binding sha=d154bd9219d1 -->
-- **DO** — token-bound solid fills: **249** (2%).
-- **DON'T** — raw / unbound solid fills: **15586** (98%) — real deviation: bind to a color token.
+<!-- ds-guidelines:generated id=grammar.color-token-binding sha=2c641102120d -->
+- **DO** — token-bound solid fills: **3564** (23%).
+- **DON'T** — raw / unbound solid fills: **12233** (77%) — real deviation: bind to a color token.
 <!-- /ds-guidelines:generated -->
 
 ## Spacing (grid)
 
-<!-- ds-guidelines:generated id=grammar.spacing-grid sha=a07fe714877b -->
+<!-- ds-guidelines:generated id=grammar.spacing-grid sha=0a9b44e713cc -->
 **DO — on-scale values (match the DS):**
 
 | Value | Uses |
 |---|---|
-| 8px | 570 |
-| 4px | 301 |
-| 16px | 208 |
-| 12px | 74 |
+| 8px | 569 |
+| 4px | 300 |
+| 16px | 207 |
+| 12px | 69 |
 | 32px | 36 |
 | 24px | 20 |
 
@@ -35,9 +35,9 @@ Measured house style: how real screens use this design system. Copied verbatim f
 | Value | Uses |
 |---|---|
 | 10px | 267 |
-| 0px | 41 |
 | 15px | 39 |
 | 158px | 39 |
+| 0px | 36 |
 | 145px | 30 |
 | 14px | 21 |
 | 11px | 17 |
@@ -49,7 +49,6 @@ Measured house style: how real screens use this design system. Copied verbatim f
 | 109px | 9 |
 | 5px | 8 |
 | 37px | 8 |
-| 2px | 7 |
 | 208px | 7 |
 | 42px | 5 |
 | 61px | 5 |
@@ -59,6 +58,7 @@ Measured house style: how real screens use this design system. Copied verbatim f
 | 176px | 4 |
 | 1px | 3 |
 | 224px | 3 |
+| 2px | 2 |
 | 26px | 2 |
 | 36px | 2 |
 | 25px | 1 |
@@ -67,39 +67,38 @@ Measured house style: how real screens use this design system. Copied verbatim f
 
 ## Radius (scale)
 
-<!-- ds-guidelines:generated id=grammar.radius-scale sha=09cd16d9390d -->
+<!-- ds-guidelines:generated id=grammar.radius-scale sha=57913ad7e731 -->
 **DO — on-scale values (match the DS):**
 
 | Value | Uses |
 |---|---|
-| 8px | 286 |
+| 8px | 281 |
 | 4px | 110 |
 | 12px | 74 |
+| 9999px | 58 |
 
 **DON'T — off-scale values (real deviations):**
 
 | Value | Uses |
 |---|---|
-| 0px | 16514 |
+| 0px | 16504 |
 | 5px | 526 |
-| 16px | 141 |
+| 16px | 139 |
 | 100px | 123 |
 | 3px | 95 |
-| 80px | 84 |
-| 60px | 41 |
+| 80px | 60 |
 | 36px | 18 |
 | 1px | 14 |
 | 24px | 9 |
-| 10px | 1 |
+| 60px | 8 |
 | 18px | 1 |
 | 20px | 1 |
 | 26px | 1 |
-| 690px | 1 |
 <!-- /ds-guidelines:generated -->
 
 ## Typography
 
-<!-- ds-guidelines:generated id=grammar.typography sha=db75158b5cc0 -->
+<!-- ds-guidelines:generated id=grammar.typography sha=af562545eccc -->
 **DO — DS font families in use:**
 
 | Family | Uses |
@@ -109,16 +108,13 @@ Measured house style: how real screens use this design system. Copied verbatim f
 
 | Family | Uses |
 |---|---|
-| Be Vietnam Pro | 1402 |
-| Plus Jakarta Sans | 214 |
+| Be Vietnam Pro | 1633 |
 | SF Pro | 81 |
-| Gopher Display | 20 |
-| DM Serif Display | 8 |
 <!-- /ds-guidelines:generated -->
 
 ## Component grammar
 
-<!-- ds-guidelines:generated id=grammar.component-grammar sha=020813b153fc -->
+<!-- ds-guidelines:generated id=grammar.component-grammar sha=7968678dae04 -->
 **DO — the house component vocabulary (most-used first):**
 
 | Component | Instances |
@@ -135,7 +131,7 @@ Measured house style: how real screens use this design system. Copied verbatim f
 | Driver | 31 |
 | Iconly/Bulk/Show | 31 |
 | Complete info | 30 |
-| Dịch vụ  | 30 |
+| Dịch vụ | 30 |
 | Pick up location | 30 |
 | Icon fill | 27 |
 | GOCheap Point | 24 |

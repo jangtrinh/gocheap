@@ -1,0 +1,1004 @@
+{
+  "schema": "screens-meta/1",
+  "screens": {
+    "customer-trang-chu-home-user-488-24398": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "488:24398",
+      "name": "Home/User",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ khách hàng bản mở rộng hiển thị 3 dịch vụ, điểm GOCheap Point và tin tức."
+    },
+    "customer-trang-chu-home-icon-733-22572": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "733:22572",
+      "name": "Home/icon",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ khách hàng nhấn mạnh bộ biểu tượng dịch vụ và điều hướng nhanh."
+    },
+    "customer-trang-chu-home-987-18041": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "987:18041",
+      "name": "Home",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ khách hàng hiển thị dịch vụ nổi bật, điểm thưởng và tin tức."
+    },
+    "customer-trang-chu-home-987-19898": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "987:19898",
+      "name": "Home",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ khách hàng hiển thị lớp phủ hộp thoại trên giao diện chính."
+    },
+    "driver-tai-xe-trang-chu-home-tai-xe-456-23129": {
+      "app": "driver",
+      "feature": "Tài xế - Trang chủ",
+      "figmaId": "456:23129",
+      "name": "Home/Tài xế",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ ứng dụng Tài xế hiển thị trạng thái trực tuyến, chuyến gợi ý và tin tức đối tác."
+    },
+    "driver-tai-xe-nhan-chuyen-nhan-chuyen-807-19539": {
+      "app": "driver",
+      "feature": "Tài xế - Nhận chuyến",
+      "figmaId": "807:19539",
+      "name": "Nhận chuyến",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình hiển thị yêu cầu chuyến mới để Tài xế xem chi tiết và xác nhận nhận chuyến."
+    },
+    "driver-tai-xe-nhan-chuyen-nhan-chuyen-3-908-998": {
+      "app": "driver",
+      "feature": "Tài xế - Nhận chuyến",
+      "figmaId": "908:998",
+      "name": "Nhận chuyến/3",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình bước xác nhận và theo dõi lộ trình đón khách sau khi Tài xế nhận chuyến."
+    },
+    "driver-tai-xe-xe-cai-dat-danh-sach-xe-946-17343": {
+      "app": "driver",
+      "feature": "Tài xế - Xe & Cài đặt",
+      "figmaId": "946:17343",
+      "name": "Danh sách xe",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách xe và gói dịch vụ áp dụng trên luồng Tài xế."
+    },
+    "driver-tai-xe-xe-cai-dat-danh-sach-xe-987-20821": {
+      "app": "driver",
+      "feature": "Tài xế - Xe & Cài đặt",
+      "figmaId": "987:20821",
+      "name": "Danh sách xe",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình biến thể danh sách xe và cấu hình dịch vụ phục vụ trên ứng dụng Tài xế."
+    },
+    "driver-tai-xe-xe-cai-dat-danh-sach-xe-946-19024": {
+      "app": "driver",
+      "feature": "Tài xế - Xe & Cài đặt",
+      "figmaId": "946:19024",
+      "name": "Danh sách xe",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình quản lý danh sách phương tiện và lịch sử vị trí hoạt động của Tài xế."
+    },
+    "driver-tai-xe-xe-cai-dat-cai-dat-946-17800": {
+      "app": "driver",
+      "feature": "Tài xế - Xe & Cài đặt",
+      "figmaId": "946:17800",
+      "name": "Cài đặt",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình cài đặt thông số hoạt động và tùy chọn nhận chuyến của Tài xế."
+    },
+    "driver-tai-xe-xe-cai-dat-cai-dat-nhap-946-17821": {
+      "app": "driver",
+      "feature": "Tài xế - Xe & Cài đặt",
+      "figmaId": "946:17821",
+      "name": "Cài đặt/Nhập",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình nhập thiết lập và bật tắt chế độ hoạt động của Tài xế kèm bàn phím iOS."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-987-20623": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "987:20623",
+      "name": "Nhập địa điểm",
+      "page": "T3.2025",
+      "kind": "screen",
+      "purpose": "Màn hình nhập điểm đón và điểm đến dùng chung cho hành trình đặt chuyến của khách hàng."
+    },
+    "customer-lai-xe-ho-tim-tai-xe-2-6116": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "2:6116",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình bản đồ tìm kiếm tài xế Lái xe hộ đang kết nối quanh điểm đón."
+    },
+    "customer-lai-xe-ho-co-tai-xe-nhan-2-6788": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "2:6788",
+      "name": "Có tài xế nhận",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thông báo đã ghép tài xế Lái xe hộ thành công kèm thông tin xác minh."
+    },
+    "customer-lai-xe-ho-tim-tai-xe-2-8315": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "2:8315",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chờ ghép tài xế Lái xe hộ kèm thông tin gói dịch vụ đã chọn."
+    },
+    "customer-lai-xe-ho-tim-tai-xe-42-25154": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:25154",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình lớp phủ xác nhận thao tác trong lúc đang tìm tài xế Lái xe hộ."
+    },
+    "customer-lai-xe-ho-danh-sach-xe-22-15401": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "22:15401",
+      "name": "Danh sách xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn gói xe và loại phương tiện khi đặt dịch vụ Lái xe hộ."
+    },
+    "customer-lai-xe-ho-danh-sach-xe-chon-thoi-gian-25-17847": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "25:17847",
+      "name": "Danh sách xe/Chọn thời gian",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách xe Lái xe hộ cho phép chọn thời gian đón dự kiến."
+    },
+    "customer-lai-xe-ho-danh-sach-xe-chon-thoi-gian-42-36398": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:36398",
+      "name": "Danh sách xe/Chọn thời gian",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn gói xe Lái xe hộ sau khi đã ấn định khung giờ đặt trước 30–60 phút."
+    },
+    "customer-lai-xe-ho-thoi-gian-don-25-17209": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "25:17209",
+      "name": "Thời gian đón",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình bộ chọn ngày giờ đón cho chuyến Lái xe hộ đặt trước 30–60 phút."
+    },
+    "customer-lai-xe-ho-thoi-gian-don-chon-lai-25-18331": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "25:18331",
+      "name": "Thời gian đón/Chọn lại",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình cho phép khách hàng thay đổi lại thời gian đón chuyến Lái xe hộ."
+    },
+    "customer-lai-xe-ho-cai-dat-32-14622": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "32:14622",
+      "name": "Cài đặt",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thiết lập tùy chọn bổ sung và ghi chú trước khi đặt Lái xe hộ."
+    },
+    "customer-lai-xe-ho-cai-dat-nhap-42-35923": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:35923",
+      "name": "Cài đặt/Nhập",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập ghi chú chi tiết cho tài xế Lái xe hộ kèm bàn phím iOS."
+    },
+    "customer-lai-xe-ho-phuong-tien-cua-ban-37-23257": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "37:23257",
+      "name": "Phương tiện của bạn",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn phương tiện cá nhân đã lưu để tài xế Lái xe hộ điều khiển."
+    },
+    "customer-lai-xe-ho-lai-xe-ho-chua-co-xe-42-30325": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:30325",
+      "name": "Lái xe hộ/Chưa có xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trạng thái trống nhắc khách hàng thêm phương tiện khi đặt Lái xe hộ."
+    },
+    "customer-lai-xe-ho-lai-xe-ho-da-co-xe-42-30790": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:30790",
+      "name": "Lái xe hộ/Đã có xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hiển thị phương tiện đã chọn sẵn sàng đặt chuyến Lái xe hộ."
+    },
+    "customer-lai-xe-ho-hoan-thanh-da-thanh-toan-42-34741": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:34741",
+      "name": "Hoàn thành/Đã thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình biên lai hoàn thành chuyến Lái xe hộ đã thanh toán và tích điểm GOCheap Point."
+    },
+    "customer-lai-xe-ho-hoan-thanh-chuyen-di-42-34762": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:34762",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xác nhận kết thúc hành trình Lái xe hộ."
+    },
+    "customer-lai-xe-ho-hoan-thanh-chuyen-di-42-34792": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:34792",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hoàn tất chuyến Lái xe hộ kèm ô nhập góp ý hoặc tiền thưởng tài xế."
+    },
+    "customer-lai-xe-ho-hoan-thanh-da-danh-gia-42-35341": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:35341",
+      "name": "Hoàn thành/Đã đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết chuyến Lái xe hộ sau khi khách hàng đã hoàn tất đánh giá."
+    },
+    "customer-lai-xe-ho-danh-gia-42-35362": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "42:35362",
+      "name": "Đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình gửi đánh giá chất lượng phục vụ của tài xế sau chuyến Lái xe hộ."
+    },
+    "customer-thanh-toan-thanh-toan-257-18006": {
+      "app": "customer",
+      "feature": "Thanh toán",
+      "figmaId": "257:18006",
+      "name": "Thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn phương thức thanh toán và xác nhận chi phí chuyến đi minh bạch."
+    },
+    "customer-thanh-toan-thanh-toan-266-18689": {
+      "app": "customer",
+      "feature": "Thanh toán",
+      "figmaId": "266:18689",
+      "name": "Thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thanh toán mở rộng hiển thị đầy đủ phương thức ví điện tử, thẻ và tiền mặt."
+    },
+    "customer-xe-san-bay-tim-tai-xe-2-17204": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "2:17204",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình bản đồ tìm tài xế Xe sân bay quanh điểm đón."
+    },
+    "customer-xe-san-bay-tim-tai-xe-2-17876": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "2:17876",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chờ ghép tài xế Xe sân bay kèm thông tin tuyến sân bay đã chọn."
+    },
+    "customer-xe-san-bay-hoan-thanh-da-thanh-toan-2-17949": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "2:17949",
+      "name": "Hoàn thành/Đã thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết chuyến Xe sân bay đã hoàn thành và thanh toán thành công."
+    },
+    "customer-xe-san-bay-hoan-thanh-da-danh-gia-34-20921": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "34:20921",
+      "name": "Hoàn thành/Đã đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết chuyến Xe sân bay sau khi đã đánh giá tài xế."
+    },
+    "customer-xe-san-bay-danh-gia-2-18098": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "2:18098",
+      "name": "Đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình đánh giá trải nghiệm đưa đón Xe sân bay."
+    },
+    "customer-xe-san-bay-hoan-thanh-chuyen-di-34-20426": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "34:20426",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xác nhận đã hoàn thành chuyến Xe sân bay."
+    },
+    "customer-xe-san-bay-hoan-thanh-chuyen-di-34-20608": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "34:20608",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình kết thúc chuyến Xe sân bay kèm ô nhập nhận xét chi tiết."
+    },
+    "customer-xe-san-bay-nhap-dia-diem-42-38569": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "42:38569",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn điểm đón nội thành và điểm đến sân bay cho dịch vụ Xe sân bay."
+    },
+    "customer-xe-san-bay-nhap-dia-diem-42-38606": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "42:38606",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập điểm đón sân bay và địa chỉ trả khách với gợi ý ga đi/đến."
+    },
+    "customer-xe-san-bay-danh-sach-xe-42-39623": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "42:39623",
+      "name": "Danh sách xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn hạng xe và xem báo giá cố định cho tuyến Xe sân bay."
+    },
+    "customer-xe-san-bay-cai-dat-42-39884": {
+      "app": "customer",
+      "feature": "Xe sân bay",
+      "figmaId": "42:39884",
+      "name": "Cài đặt",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thiết lập ghi chú hành lý, mã chuyến bay và tùy chọn Xe sân bay."
+    },
+    "customer-xe-hop-dong-tim-tai-xe-42-39950": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:39950",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình bản đồ theo dõi quá trình điều phối tài xế Xe hợp đồng."
+    },
+    "customer-xe-hop-dong-tim-tai-xe-42-39969": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:39969",
+      "name": "Tìm tài xế",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chờ xác nhận tài xế Xe hợp đồng kèm chi tiết gói thuê theo tuyến."
+    },
+    "customer-xe-hop-dong-hoan-thanh-da-thanh-toan-42-39997": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:39997",
+      "name": "Hoàn thành/Đã thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết chuyến Xe hợp đồng đã hoàn thành và thanh toán."
+    },
+    "customer-xe-hop-dong-hoan-thanh-da-danh-gia-42-40018": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40018",
+      "name": "Hoàn thành/Đã đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết chuyến Xe hợp đồng sau khi khách hàng đã đánh giá."
+    },
+    "customer-xe-hop-dong-danh-gia-42-40038": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40038",
+      "name": "Đánh giá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình đánh giá chất lượng dịch vụ Xe hợp đồng."
+    },
+    "customer-xe-hop-dong-hoan-thanh-chuyen-di-42-40063": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40063",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xác nhận kết thúc lộ trình Xe hợp đồng."
+    },
+    "customer-xe-hop-dong-hoan-thanh-chuyen-di-42-40093": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40093",
+      "name": "Hoàn thành chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hoàn tất chuyến Xe hợp đồng kèm ô nhập phản hồi dịch vụ."
+    },
+    "customer-xe-hop-dong-nhap-dia-diem-42-40133": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40133",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập lộ trình điểm đi, điểm đến cho chuyến Xe hợp đồng."
+    },
+    "customer-xe-hop-dong-danh-sach-xe-42-40203": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40203",
+      "name": "Danh sách xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn dòng xe và gói thuê theo lịch trình Xe hợp đồng."
+    },
+    "customer-xe-hop-dong-cai-dat-42-40224": {
+      "app": "customer",
+      "feature": "Xe hợp đồng",
+      "figmaId": "42:40224",
+      "name": "Cài đặt",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thiết lập yêu cầu riêng cho chuyến Xe hợp đồng."
+    },
+    "customer-dang-nhap-on-boarding-2-18594": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:18594",
+      "name": "On boarding",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình giới thiệu tổng quan 3 dịch vụ chính thức khi mở ứng dụng lần đầu."
+    },
+    "customer-dang-nhap-on-boarding-2-18887": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:18887",
+      "name": "On boarding",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình giới thiệu tính năng và cam kết an toàn dịch vụ GOCheap bước tiếp theo."
+    },
+    "customer-dang-nhap-dang-nhap-2-19026": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:19026",
+      "name": "Đăng nhập",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập số điện thoại đăng nhập kèm chọn ngôn ngữ và đồng ý BCA PDPL."
+    },
+    "customer-dang-nhap-otp-2-19040": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:19040",
+      "name": "OTP",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập mã xác thực OTP gửi về số điện thoại đăng ký."
+    },
+    "customer-dang-nhap-otp-2-19062": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:19062",
+      "name": "OTP",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập mã xác thực OTP đã điền đủ ký tự để kích hoạt đăng nhập."
+    },
+    "customer-dang-nhap-welcome-2-19086": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:19086",
+      "name": "Welcome",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chào mừng sau xác thực OTP để hoàn thiện hồ sơ người dùng mới."
+    },
+    "customer-dang-nhap-welcome-2-19224": {
+      "app": "customer",
+      "feature": "Đăng nhập",
+      "figmaId": "2:19224",
+      "name": "Welcome",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hoàn tất cập nhật họ tên và thông tin chào mừng tài khoản mới."
+    },
+    "customer-trang-chu-home-2-19363": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "2:19363",
+      "name": "Home",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ khách hàng hiển thị 3 dịch vụ chính thức, điểm thưởng và tin tức."
+    },
+    "customer-trang-chu-tin-tuc-2-19662": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "2:19662",
+      "name": "Tin tức",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách tin tức, ưu đãi và thông báo dịch vụ từ GOCheap."
+    },
+    "customer-trang-chu-chi-tiet-2-19718": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "2:19718",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình đọc chi tiết bài viết tin tức hoặc thông tin chương trình GOCheap."
+    },
+    "customer-trang-chu-ho-tro-2-19759": {
+      "app": "customer",
+      "feature": "Trang chủ",
+      "figmaId": "2:19759",
+      "name": "Hỗ trợ ",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trung tâm hỗ trợ khách hàng và thông tin liên hệ chính thức GOCheap."
+    },
+    "customer-chuyen-di-hoan-thanh-34-22568": {
+      "app": "customer",
+      "feature": "Chuyến đi",
+      "figmaId": "34:22568",
+      "name": "Hoàn thành",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xem lại chi tiết chuyến đi đã hoàn thành trong lịch sử."
+    },
+    "customer-chuyen-di-chuyen-di-2-20117": {
+      "app": "customer",
+      "feature": "Chuyến đi",
+      "figmaId": "2:20117",
+      "name": "Chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình tổng quan danh sách chuyến đi đang chạy và lịch sử đặt xe."
+    },
+    "customer-chuyen-di-chuyen-di-2-20477": {
+      "app": "customer",
+      "feature": "Chuyến đi",
+      "figmaId": "2:20477",
+      "name": "Chuyến đi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách lịch sử chuyến đi theo trạng thái Hoàn thành và Đã hủy."
+    },
+    "customer-thong-bao-chi-tiet-thong-bao-2-20502": {
+      "app": "customer",
+      "feature": "Thông báo",
+      "figmaId": "2:20502",
+      "name": "Chi tiết thông báo",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xem nội dung chi tiết của một thông báo chuyến đi hoặc khuyến mãi."
+    },
+    "customer-thong-bao-thong-bao-2-20518": {
+      "app": "customer",
+      "feature": "Thông báo",
+      "figmaId": "2:20518",
+      "name": "Thông báo",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trạng thái trống khi khách hàng chưa có thông báo mới."
+    },
+    "customer-thong-bao-thong-bao-2-21324": {
+      "app": "customer",
+      "feature": "Thông báo",
+      "figmaId": "2:21324",
+      "name": "Thông báo",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách thông báo đã đọc và chưa đọc của tài khoản khách hàng."
+    },
+    "customer-tai-khoan-them-xe-may-2-21353": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21353",
+      "name": "Thêm xe máy",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình biểu mẫu thêm thông tin xe máy cá nhân vào danh sách phương tiện của khách hàng."
+    },
+    "customer-tai-khoan-thong-tin-ca-nhan-2-21386": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21386",
+      "name": "Thông tin cá nhân",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình xem và chỉnh sửa thông tin hồ sơ cá nhân của khách hàng."
+    },
+    "customer-tai-khoan-phuong-tien-cua-toi-2-21417": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21417",
+      "name": "Phương tiện của tôi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách phương tiện cá nhân đã lưu phục vụ dịch vụ Lái xe hộ."
+    },
+    "customer-tai-khoan-phuong-tien-cua-toi-menu-36-15396": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "36:15396",
+      "name": "Phương tiện của tôi/Menu",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình mở trình đơn tùy chọn chỉnh sửa hoặc xóa phương tiện cá nhân."
+    },
+    "customer-tai-khoan-xoa-36-15582": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "36:15582",
+      "name": "Xoá",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hộp thoại xác nhận xóa phương tiện khỏi tài khoản khách hàng."
+    },
+    "customer-tai-khoan-diem-chua-co-2-21432": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21432",
+      "name": "Điểm/Chưa có",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trạng thái trống khi khách hàng chưa tích lũy GOCheap Point."
+    },
+    "customer-tai-khoan-diem-2-21457": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21457",
+      "name": "Điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hiển thị số dư GOCheap Point và các ưu đãi quy đổi."
+    },
+    "customer-tai-khoan-diem-chi-tiet-36-16421": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "36:16421",
+      "name": "Điểm/Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình lớp phủ chi tiết điều kiện quy đổi điểm GOCheap Point."
+    },
+    "customer-tai-khoan-tai-khoan-2-21573": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "2:21573",
+      "name": "Tài khoản",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình tổng quan Tài khoản khách hàng với hồ sơ, phương tiện và GOCheap Point."
+    },
+    "customer-tai-khoan-tai-khoan-36-16622": {
+      "app": "customer",
+      "feature": "Tài khoản",
+      "figmaId": "36:16622",
+      "name": "Tài khoản",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Tài khoản hiển thị hộp thoại xác nhận đăng xuất hoặc thao tác hệ thống."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-25430": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:25430",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập điểm đón và điểm đến mặc định dùng chung cho 3 dịch vụ."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-28780": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:28780",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập địa điểm hiển thị gợi ý điểm đón gần đây cho 3 dịch vụ."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-29213": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:29213",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập địa điểm khi chọn đồng thời điểm đón và điểm trả trên bản đồ."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-27870": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:27870",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập địa điểm với danh sách kết quả tìm kiếm địa chỉ tự động."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-28079": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:28079",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập địa điểm xác nhận chọn vị trí đón từ gợi ý bản đồ."
+    },
+    "customer-nhap-dia-diem-nhap-dia-diem-42-30023": {
+      "app": "customer",
+      "feature": "Nhập địa điểm",
+      "figmaId": "42:30023",
+      "name": "Nhập địa điểm",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập địa điểm hoàn tất cả hai đầu lộ trình trước khi chuyển sang chọn xe."
+    },
+    "customer-lai-xe-ho-danh-sach-xe-142-15676": {
+      "app": "customer",
+      "feature": "Lái xe hộ",
+      "figmaId": "142:15676",
+      "name": "Danh sách xe",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chọn gói xe và loại phương tiện khi đặt dịch vụ Lái xe hộ."
+    },
+    "customer-khuyen-mai-khuyen-mai-2-11584": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "2:11584",
+      "name": "Khuyến mãi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách mã khuyến mãi khả dụng cho đơn đặt chuyến của khách hàng."
+    },
+    "customer-khuyen-mai-khuyen-mai-nhap-2-12247": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "2:12247",
+      "name": "Khuyến mãi/Nhập",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập mã khuyến mãi ở trạng thái bắt đầu gõ ký tự."
+    },
+    "customer-khuyen-mai-khuyen-mai-nhap-2-13575": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "2:13575",
+      "name": "Khuyến mãi/Nhập",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập mã khuyến mãi đang điền mã ưu đãi với bàn phím iOS."
+    },
+    "customer-khuyen-mai-khuyen-mai-nhap-31-15787": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "31:15787",
+      "name": "Khuyến mãi/Nhập",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình nhập mã khuyến mãi sẵn sàng kiểm tra hiệu lực áp dụng."
+    },
+    "customer-khuyen-mai-tim-thay-ket-qua-31-16710": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "31:16710",
+      "name": "Tìm thấy kết quả",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình hiển thị mã khuyến mãi khớp kết quả tìm kiếm để khách hàng chọn áp dụng."
+    },
+    "customer-khuyen-mai-khong-hop-le-31-14818": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "31:14818",
+      "name": "Không hợp lệ",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thông báo lỗi khi mã khuyến mãi nhập vào không hợp lệ hoặc hết hạn."
+    },
+    "customer-khuyen-mai-khuyen-mai-khong-co-2-16234": {
+      "app": "customer",
+      "feature": "Khuyến mãi",
+      "figmaId": "2:16234",
+      "name": "Khuyến mãi/Không có",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trạng thái trống khi không có mã khuyến mãi khả dụng."
+    },
+    "customer-goi-hoi-vien-goi-hoi-vien-42-43750": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:43750",
+      "name": "Gói Hội viên",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình tổng quan Gói Hội viên hiển thị quyền lợi và gói đang sử dụng."
+    },
+    "customer-goi-hoi-vien-goi-hoi-vien-58-17254": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:17254",
+      "name": "Gói Hội viên",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình danh sách Gói Hội viên đang mở bán theo chu kỳ tháng và năm."
+    },
+    "customer-goi-hoi-vien-goi-hoi-vien-chua-co-42-43916": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:43916",
+      "name": "Gói Hội viên/Chưa có ",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình trạng thái trống khi khách hàng chưa sở hữu Gói Hội viên nào."
+    },
+    "customer-goi-hoi-vien-goi-hoi-vien-chua-co-58-17759": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:17759",
+      "name": "Gói Hội viên/Chưa có ",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Gói Hội viên khi chưa đăng ký, kèm danh sách gói gợi ý nâng hạng."
+    },
+    "customer-goi-hoi-vien-goi-hoi-vien-sap-het-han-42-44284": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:44284",
+      "name": "Gói Hội viên/Sắp hết hạn",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình cảnh báo Gói Hội viên sắp hết hạn kèm nút gia hạn ngay."
+    },
+    "customer-goi-hoi-vien-chi-tiet-42-44664": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:44664",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết quyền lợi và điều khoản áp dụng của Gói Hội viên."
+    },
+    "customer-goi-hoi-vien-chi-tiet-42-44793": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:44793",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết gói hội viên hiển thị danh sách ưu đãi đi kèm."
+    },
+    "customer-goi-hoi-vien-chi-tiet-42-44920": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:44920",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết gói hội viên với nút đăng ký nâng cấp gói."
+    },
+    "customer-goi-hoi-vien-chi-tiet-42-44992": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:44992",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết gói hội viên biến thể kích thước hiển thị mở rộng."
+    },
+    "customer-goi-hoi-vien-thanh-toan-42-45150": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:45150",
+      "name": "Thanh toán",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình thanh toán đăng ký hoặc gia hạn Gói Hội viên GOCheap."
+    },
+    "customer-goi-hoi-vien-goi-uu-dai-42-45910": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "42:45910",
+      "name": "Gói ưu đãi",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình kho voucher ưu đãi dành riêng cho thành viên Gói Hội viên."
+    },
+    "customer-goi-hoi-vien-tai-khoan-58-16559": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:16559",
+      "name": "Tài khoản",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Tài khoản tích hợp lối vào quản lý Gói Hội viên."
+    },
+    "customer-goi-hoi-vien-tai-khoan-58-16843": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:16843",
+      "name": "Tài khoản",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Tài khoản hiển thị huy hiệu trạng thái Hội viên đang hoạt động."
+    },
+    "customer-goi-hoi-vien-chi-tiet-58-18360": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:18360",
+      "name": "Chi tiết",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình chi tiết gói hội viên phiên bản cập nhật quyền lợi ưu đãi."
+    },
+    "customer-goi-hoi-vien-home-58-19419": {
+      "app": "customer",
+      "feature": "Gói Hội viên",
+      "figmaId": "58:19419",
+      "name": "Home",
+      "page": "Design",
+      "kind": "screen",
+      "purpose": "Màn hình Trang chủ hiển thị điểm chạm quảng bá Gói Hội viên cho khách hàng."
+    }
+  }
+}

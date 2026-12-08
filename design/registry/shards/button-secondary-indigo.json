@@ -4,5 +4,9 @@
   "markup": "",
   "name": "Button/Secondary Indigo",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.secondary",
+    "radius.lg"
+  ]
 }

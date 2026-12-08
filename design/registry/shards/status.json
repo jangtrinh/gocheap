@@ -4,7 +4,9 @@
   "markup": "",
   "name": "Status",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Cancel",
     "Property 1=Done"

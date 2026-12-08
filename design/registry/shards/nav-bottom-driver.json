@@ -4,5 +4,8 @@
   "markup": "",
   "name": "Nav/Bottom Driver",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.background-subtle"
+  ]
 }

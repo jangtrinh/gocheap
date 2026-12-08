@@ -1,18 +1,21 @@
 # Design guidelines
 
-<!-- ds-guidelines:generated id=overview.identity sha=ed97cc10d9fd -->
+<!-- ds-guidelines:generated id=overview.identity sha=d3ea3126247a -->
 - Design system: gocheap (generation 1)
 - Persona: imported / imported
 - Files:
   - anti-patterns.md — scenario slots (Do/Don't/Why) and measured gaps with the knowledge that answers them
+  - apps/customer.md — owner rulings that bind one app only
+  - apps/driver.md — owner rulings that bind one app only
   - components.md — registered components by category with variants and states, confusable names
   - grammar.md — measured house style: DO/DON'T lines with counts
+  - rulings.md — owner rulings that bind the whole library
   - vocabulary.md — colour roles mapped to this project's own token names, forbidden colour pairs, scales
 <!-- /ds-guidelines:generated -->
 
 ## Design stance
 
-<!-- ds-guidelines:generated id=overview.soul sha=78e3909721a8 -->
+<!-- ds-guidelines:generated id=overview.soul sha=5a244f504cfb -->
 Status: ratified
 
 ## Never
@@ -26,17 +29,17 @@ Status: ratified
 
 ## Never (proposed)
 
-- NS-01 monospace on UI controls or tables — 0 hits in 11 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-03 uppercase micro-tags on badges and chips — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-04 a header bar inside the card that wraps its title and description — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-05 a subtitle under the page title — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-06 row descriptions over 40 characters — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-07 solid brand-filled action buttons inside rows — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-08 KPI stat-card grids with delta badges — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-09 tinted icon tiles — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-10 gradient surfaces or call-to-action buttons — 0 hits in 11 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-11 glow shadows and decorative rings around avatars or icons — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
-- NS-12 billing, credit, upgrade or referral chrome — 0 hits in 9 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-01 monospace on UI controls or tables — 0 hits in 22 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-03 uppercase micro-tags on badges and chips — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-04 a header bar inside the card that wraps its title and description — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-05 a subtitle under the page title — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-06 row descriptions over 40 characters — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-07 solid brand-filled action buttons inside rows — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-08 KPI stat-card grids with delta badges — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-09 tinted icon tiles — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-10 gradient surfaces or call-to-action buttons — 0 hits in 22 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-11 glow shadows and decorative rings around avatars or icons — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
+- NS-12 billing, credit, upgrade or referral chrome — 0 hits in 19 file(s) read under ./; 0 file(s) not read (skipped: unreadable, oversized or symlink); other template/style files met and not read: none
 
 ## Always
 

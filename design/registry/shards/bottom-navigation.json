@@ -4,5 +4,8 @@
   "markup": "",
   "name": "Bottom navigation",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.border-strong"
+  ]
 }

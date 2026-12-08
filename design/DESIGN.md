@@ -21,6 +21,15 @@ Figma COMPONENT_SET · props: Tone(Primary,Secondary), State(Default,Disabled)
 - **Variants:** State=Default, State=Disabled, Tone=Primary, Tone=Secondary
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.input` → #E3E6E8
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `color.secondary` → #47118D
+  - `color.secondary-foreground` → #FFFFFF
+  - `color.service-airport` → #9968D8
+  - `radius.md` → 8px
 
 ### Brand 3.0 / Consent Checkbox
 
@@ -29,6 +38,17 @@ Figma COMPONENT_SET · props: Checked(False,True), State(Default,Disabled)
 - **Variants:** Checked=False, Checked=True, State=Default, State=Disabled
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border` → #D2D2D7
+  - `color.border-strong` → #B3BBBF
+  - `color.foreground` → #1A1A1A
+  - `color.input` → #E3E6E8
+  - `color.muted-foreground` → #5E5E5E
+  - `color.secondary` → #47118D
+  - `color.service-airport` → #9968D8
+  - `radius.md` → 8px
+  - `radius.sm` → 4px
 
 ## Button
 
@@ -39,6 +59,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.primary` → #F9A11B
+  - `radius.lg` → 12px
 
 ### Button/Secondary Indigo
 
@@ -47,6 +70,10 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.secondary` → #47118D
+  - `radius.lg` → 12px
 
 ## Compliance
 
@@ -57,6 +84,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.secondary` → #47118D
 
 ### Compliance/Legal Entity Strip
 
@@ -65,6 +95,8 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background-subtle` → #F4F4F4
 
 ### Compliance/Sensitive Data Banner
 
@@ -73,6 +105,11 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.secondary` → #47118D
+  - `color.surface-indigo-tint` → #EDE7F4
+  - `radius.lg` → 12px
 
 ### Compliance/Verified Driver Badge
 
@@ -81,6 +118,8 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `radius.pill` → 9999px
 
 ## COMPONENT
 
@@ -91,6 +130,11 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border` → #D2D2D7
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `primitive.neutral-650` → #7F7F7F
 
 ### Back
 
@@ -99,6 +143,8 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.primary` → #F9A11B
 
 ### Bottom navigation
 
@@ -107,6 +153,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-strong` → #B3BBBF
 
 ### News
 
@@ -115,6 +164,10 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `radius.md` → 8px
 
 ### Popup
 
@@ -123,6 +176,13 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Voucher
 
@@ -131,6 +191,13 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-strong` → #B3BBBF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `radius.md` → 8px
 
 ## Component 1
 
@@ -151,6 +218,10 @@ Figma COMPONENT_SET · props: Property 1(Choose,Icon)
 - **Variants:** Property 1=Choose, Property 1=Icon
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-subtle` → #F5F5F5
+  - `color.secondary` → #47118D
 
 ### Button
 
@@ -159,6 +230,12 @@ Figma COMPONENT_SET · props: Property 1(2,1)
 - **Variants:** Property 1=1, Property 1=2
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Button Small
 
@@ -167,6 +244,11 @@ Figma COMPONENT_SET · props: Property 1(Default,Choose)
 - **Variants:** Property 1=Choose, Property 1=Default
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `radius.pill` → 9999px
 
 ### Complete info
 
@@ -175,6 +257,11 @@ Figma COMPONENT_SET · props: Property 1(Driver,Info,Payment,Rating,Rate,My car,
 - **Variants:** Property 1=Driver, Property 1=Info, Property 1=My car, Property 1=Payment, Property 1=Rate, Property 1=Rating, Property 1=Rent Vehicle
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Dịch vụ
 
@@ -199,6 +286,21 @@ Figma COMPONENT_SET · props: Property 1(Button,Code,Fee,Finding,distance,Vehicl
 - **Variants:** Property 1=Button, Property 1=Code, Property 1=Driver is coming, Property 1=Fee, Property 1=Finding, Property 1=LXH, Property 1=Vehicle, Property 1=Xe HĐ, Property 1=distance
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.accent` → #FFC630
+  - `color.background` → #FFFFFF
+  - `color.border` → #D2D2D7
+  - `color.border-strong` → #B3BBBF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.muted-foreground` → #5E5E5E
+  - `color.primary` → #F9A11B
+  - `color.secondary` → #47118D
+  - `color.service-airport` → #9968D8
+  - `color.service-promo` → #FFFD6D
+  - `primitive.neutral-500` → #A0A0A0
+  - `radius.md` → 8px
 
 ### History
 
@@ -207,6 +309,14 @@ Figma COMPONENT_SET · props: Property 1(Done,Cancel)
 - **Variants:** Property 1=Cancel, Property 1=Done
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
+  - `radius.pill` → 9999px
 
 ### Icons
 
@@ -223,6 +333,13 @@ Figma COMPONENT_SET · props: Property 1(Default,Pressing,Typing,Filled)
 - **Variants:** Property 1=Default, Property 1=Filled, Property 1=Pressing, Property 1=Typing
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border-strong` → #B3BBBF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `radius.pill` → 9999px
 
 ### Loại dịch vụ
 
@@ -231,6 +348,12 @@ Figma COMPONENT_SET · props: Property 1(Choose,Default)
 - **Variants:** Property 1=Choose, Property 1=Default
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.accent` → #FFC630
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `primitive.neutral-650` → #7F7F7F
+  - `radius.md` → 8px
 
 ### Member Voucher
 
@@ -239,6 +362,13 @@ Figma COMPONENT_SET · props: Property 1(Default,Out of stock)
 - **Variants:** Property 1=Default, Property 1=Out of stock
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-strong` → #B3BBBF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Membership
 
@@ -263,6 +393,12 @@ Figma COMPONENT_SET · props: Property 1(Default,Choose,Icon)
 - **Variants:** Property 1=Choose, Property 1=Default, Property 1=Icon
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.primary` → #F9A11B
+  - `radius.sm` → 4px
 
 ### Method logo
 
@@ -271,6 +407,11 @@ Figma COMPONENT_SET · props: Property 1(Apple,Momo,Zalo,Cash,VN Pay,VVP,Vietcom
 - **Variants:** Property 1=Apple, Property 1=Cash, Property 1=Credit, Property 1=Credit-Add, Property 1=Momo, Property 1=VN Pay, Property 1=VVP, Property 1=Vietcom, Property 1=Zalo
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `radius.sm` → 4px
 
 ### Noti
 
@@ -279,6 +420,10 @@ Figma COMPONENT_SET · props: Property 1(Read,Unread)
 - **Variants:** Property 1=Read, Property 1=Unread
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border-strong` → #B3BBBF
+  - `color.foreground-strong` → #000000
+  - `primitive.neutral-650` → #7F7F7F
 
 ### Package
 
@@ -287,6 +432,15 @@ Figma COMPONENT_SET · props: Property 1(4,1,2,3)
 - **Variants:** Property 1=1, Property 1=2, Property 1=3, Property 1=4
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border` → #D2D2D7
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `color.primary-foreground` → #000000
+  - `color.service-promo` → #FFFD6D
 
 ### Pick up location
 
@@ -295,6 +449,9 @@ Figma COMPONENT_SET · props: Property 1(Default,My Location)
 - **Variants:** Property 1=Default, Property 1=My Location
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border-subtle` → #F5F5F5
+  - `color.foreground-strong` → #000000
 
 ### Result
 
@@ -303,6 +460,15 @@ Figma COMPONENT_SET · props: Property 1(Default,Choose time)
 - **Variants:** Property 1=Choose time, Property 1=Default
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.accent` → #FFC630
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary-foreground` → #000000
+  - `primitive.neutral-650` → #7F7F7F
+  - `radius.md` → 8px
+  - `radius.pill` → 9999px
 
 ### Service
 
@@ -311,6 +477,10 @@ Figma COMPONENT_SET · props: Property 1(Choose,Default)
 - **Variants:** Property 1=Choose, Property 1=Default
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Status
 
@@ -319,6 +489,8 @@ Figma COMPONENT_SET · props: Property 1(Done,Cancel)
 - **Variants:** Property 1=Cancel, Property 1=Done
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `radius.pill` → 9999px
 
 ### Switch
 
@@ -327,6 +499,12 @@ Figma COMPONENT_SET · props: Property 1(Off,On)
 - **Variants:** Property 1=Off, Property 1=On
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border` → #D2D2D7
+  - `color.border-strong` → #B3BBBF
+  - `color.service-promo` → #FFFD6D
+  - `primitive.neutral-650` → #7F7F7F
+  - `radius.pill` → 9999px
 
 ### Tab
 
@@ -335,6 +513,10 @@ Figma COMPONENT_SET · props: Property 1(2,1)
 - **Variants:** Property 1=1, Property 1=2
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.border-subtle` → #F5F5F5
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
 
 ### Text Fields
 
@@ -343,6 +525,15 @@ Figma COMPONENT_SET · props: Property 1(Default,Disable,Pressing,Filled,Note,No
 - **Variants:** Property 1=Default, Property 1=Disable, Property 1=Filled, Property 1=Note, Property 1=Note P, Property 1=Pressing
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.border` → #D2D2D7
+  - `color.border-strong` → #B3BBBF
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
+  - `radius.lg` → 12px
 
 ## History
 
@@ -353,6 +544,14 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.foreground-strong` → #000000
+  - `color.input` → #E3E6E8
+  - `color.primary` → #F9A11B
+  - `primitive.neutral-500` → #A0A0A0
+  - `radius.lg` → 12px
+  - `radius.md` → 8px
 
 ## Icons
 
@@ -363,6 +562,9 @@ Figma COMPONENT_SET · props: Property 1(Accessories,Cleaning,Health,Insurance,L
 - **Variants:** Property 1=Accessories, Property 1=Clb, Property 1=Cleaning, Property 1=Health, Property 1=Insurance, Property 1=Legal, Property 1=Maintance, Property 1=Mechanic, Property 1=Mua xe cũ, Property 1=Parking, Property 1=Purchase, Property 1=Travel, Property 1=Đầu tư
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.primary` → #F9A11B
+  - `color.secondary` → #47118D
 
 ## Nav
 
@@ -373,6 +575,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.background-subtle` → #F4F4F4
 
 ### Nav/Bottom Customer
 
@@ -381,6 +586,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.background-subtle` → #F4F4F4
 
 ### Nav/Bottom Driver
 
@@ -389,6 +597,9 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.background` → #FFFFFF
+  - `color.background-subtle` → #F4F4F4
 
 ## News
 
@@ -399,6 +610,10 @@ Figma COMPONENT
 - **Variants:** —
 - **States:** —
 - **Consider adding:** focus, disabled, loading, error, empty (common states this component does not declare)
+- **Tokens used:**
+  - `color.foreground-strong` → #000000
+  - `primitive.neutral-500` → #A0A0A0
+  - `radius.lg` → 12px
 
 ## System
 

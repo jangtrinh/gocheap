@@ -4,5 +4,7 @@
   "markup": "",
   "name": "Compliance/Verified Driver Badge",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "radius.pill"
+  ]
 }

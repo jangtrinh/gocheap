@@ -4,7 +4,16 @@
   "markup": "",
   "name": "Package",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "color.input",
+    "color.primary",
+    "color.primary-foreground",
+    "color.service-promo"
+  ],
   "variants": [
     "Property 1=1",
     "Property 1=2",

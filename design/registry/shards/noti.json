@@ -4,7 +4,11 @@
   "markup": "",
   "name": "Noti",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border-strong",
+    "color.foreground-strong",
+    "primitive.neutral-650"
+  ],
   "variants": [
     "Property 1=Read",
     "Property 1=Unread"

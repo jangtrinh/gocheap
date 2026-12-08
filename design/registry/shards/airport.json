@@ -4,5 +4,10 @@
   "markup": "",
   "name": "Airport",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.border",
+    "color.border-subtle",
+    "color.foreground-strong",
+    "primitive.neutral-650"
+  ]
 }

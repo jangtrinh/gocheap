@@ -4,7 +4,10 @@
   "markup": "",
   "name": "Pick up location",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border-subtle",
+    "color.foreground-strong"
+  ],
   "variants": [
     "Property 1=Default",
     "Property 1=My Location"

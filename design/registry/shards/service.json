@@ -4,7 +4,11 @@
   "markup": "",
   "name": "Service",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.foreground-strong",
+    "primitive.neutral-500"
+  ],
   "variants": [
     "Property 1=Choose",
     "Property 1=Default"

@@ -4,7 +4,10 @@
   "markup": "",
   "name": "Icons / T3.2025",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.primary",
+    "color.secondary"
+  ],
   "variants": [
     "Property 1=Accessories",
     "Property 1=Clb",

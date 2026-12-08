@@ -4,7 +4,13 @@
   "markup": "",
   "name": "Loại dịch vụ",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.accent",
+    "color.background",
+    "color.foreground-strong",
+    "primitive.neutral-650",
+    "radius.md"
+  ],
   "variants": [
     "Property 1=Choose",
     "Property 1=Default"

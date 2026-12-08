@@ -4,5 +4,9 @@
   "markup": "",
   "name": "News",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.background",
+    "color.foreground-strong",
+    "radius.md"
+  ]
 }

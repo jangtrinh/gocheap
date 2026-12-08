@@ -7,13 +7,13 @@ convention rules and ground new generation in the product's house style.
 
 ## Layout
 
-- **DO** — auto-layout frames: **1922** (59%). Auto-layout is the house default.
+- **DO** — auto-layout frames: **1904** (59%). Auto-layout is the house default.
 - **DON'T** — raw / absolute (NONE-layout) frames: **1341** (41%). Prefer auto-layout unless a deliberate overlay.
 
 ## Color token binding
 
-- **DO** — token-bound solid fills: **249** (2%).
-- **DON'T** — raw / unbound solid fills: **15586** (98%) — real deviation: bind to a color token.
+- **DO** — token-bound solid fills: **3564** (23%).
+- **DON'T** — raw / unbound solid fills: **12233** (77%) — real deviation: bind to a color token.
 
 ## Spacing (grid)
 
@@ -21,10 +21,10 @@ convention rules and ground new generation in the product's house style.
 
 | Value | Uses |
 |---|---|
-| 8px | 570 |
-| 4px | 301 |
-| 16px | 208 |
-| 12px | 74 |
+| 8px | 569 |
+| 4px | 300 |
+| 16px | 207 |
+| 12px | 69 |
 | 32px | 36 |
 | 24px | 20 |
 
@@ -33,9 +33,9 @@ convention rules and ground new generation in the product's house style.
 | Value | Uses |
 |---|---|
 | 10px | 267 |
-| 0px | 41 |
 | 15px | 39 |
 | 158px | 39 |
+| 0px | 36 |
 | 145px | 30 |
 | 14px | 21 |
 | 11px | 17 |
@@ -47,7 +47,6 @@ convention rules and ground new generation in the product's house style.
 | 109px | 9 |
 | 5px | 8 |
 | 37px | 8 |
-| 2px | 7 |
 | 208px | 7 |
 | 42px | 5 |
 | 61px | 5 |
@@ -57,6 +56,7 @@ convention rules and ground new generation in the product's house style.
 | 176px | 4 |
 | 1px | 3 |
 | 224px | 3 |
+| 2px | 2 |
 | 26px | 2 |
 | 36px | 2 |
 | 25px | 1 |
@@ -68,29 +68,28 @@ convention rules and ground new generation in the product's house style.
 
 | Value | Uses |
 |---|---|
-| 8px | 286 |
+| 8px | 281 |
 | 4px | 110 |
 | 12px | 74 |
+| 9999px | 58 |
 
 **DON'T — off-scale values (real deviations):**
 
 | Value | Uses |
 |---|---|
-| 0px | 16514 |
+| 0px | 16504 |
 | 5px | 526 |
-| 16px | 141 |
+| 16px | 139 |
 | 100px | 123 |
 | 3px | 95 |
-| 80px | 84 |
-| 60px | 41 |
+| 80px | 60 |
 | 36px | 18 |
 | 1px | 14 |
 | 24px | 9 |
-| 10px | 1 |
+| 60px | 8 |
 | 18px | 1 |
 | 20px | 1 |
 | 26px | 1 |
-| 690px | 1 |
 
 ## Typography
 
@@ -103,11 +102,8 @@ convention rules and ground new generation in the product's house style.
 
 | Family | Uses |
 |---|---|
-| Be Vietnam Pro | 1402 |
-| Plus Jakarta Sans | 214 |
+| Be Vietnam Pro | 1633 |
 | SF Pro | 81 |
-| Gopher Display | 20 |
-| DM Serif Display | 8 |
 
 ## Component grammar
 
@@ -127,7 +123,7 @@ convention rules and ground new generation in the product's house style.
 | Driver | 31 |
 | Iconly/Bulk/Show | 31 |
 | Complete info | 30 |
-| Dịch vụ  | 30 |
+| Dịch vụ | 30 |
 | Pick up location | 30 |
 | Icon fill | 27 |
 | GOCheap Point | 24 |
@@ -157,26 +153,25 @@ convention rules and ground new generation in the product's house style.
 
 | Section | Screens | Nodes walked | Truncated | Token-bound fills | Auto-layout |
 |---|---|---|---|---|---|
-| Lái xe hộ | 19 | 5929 | no | 1% | 66% |
-| Xe sân bay | 11 | 2166 | no | 1% | 64% |
-| Xe hợp đồng | 10 | 1777 | no | 1% | 67% |
-| Đăng nhập | 7 | 1381 | no | 0% | 55% |
-| Trang chủ | 4 | 1573 | no | 3% | 43% |
-| Chuyến đi | 3 | 1172 | no | 0% | 74% |
-| Thông báo | 3 | 818 | no | 0% | 58% |
-| Tài khoản | 10 | 1461 | no | 1% | 66% |
-| Nhập địa điểm/Chung cho 3 dịch vụ | 6 | 1675 | no | 0% | 37% |
-| Khuyến mãi | 7 | 5929 | no | 6% | 42% |
-| Gói Hội viên | 15 | 4170 | no | 3% | 69% |
-| 00. Brand 3.0 & Compliance UI Kit | 2 | 38 | no | 0% | 100% |
+| Lái xe hộ | 19 | 5929 | no | 20% | 66% |
+| Xe sân bay | 11 | 2166 | no | 24% | 64% |
+| Xe hợp đồng | 10 | 1777 | no | 28% | 67% |
+| Đăng nhập | 7 | 1381 | no | 26% | 55% |
+| Trang chủ | 4 | 1573 | no | 17% | 43% |
+| Chuyến đi | 3 | 1172 | no | 14% | 74% |
+| Thông báo | 3 | 818 | no | 10% | 58% |
+| Tài khoản | 10 | 1461 | no | 38% | 66% |
+| Nhập địa điểm/Chung cho 3 dịch vụ | 6 | 1675 | no | 16% | 37% |
+| Khuyến mãi | 7 | 5929 | no | 24% | 42% |
+| Gói Hội viên | 15 | 4170 | no | 27% | 69% |
 
 ## Provenance
 
 - **Source:** usage-dna.json (`figma-agent scan-conventions` usage-dna)
 - **Design system:** cross-referenced (spacing 9 · radius 4 · fonts 2 token values)
-- **Sections:** 12 walked · 0 missing (none)
-- **Screens:** 97 · **nodes walked:** 28089
+- **Sections:** 11 walked · 0 missing (none)
+- **Screens:** 95 · **nodes walked:** 28051
 - **Truncated sections:** none (a truncated walk hit the node budget — re-scan with a higher --budget for full coverage)
-- **Real deviations:** 35466 (off-scale values + raw fills, counted only when --ds is given)
+- **Real deviations:** 32021 (off-scale values + raw fills, counted only when --ds is given)
 
 _Generated deterministically by `ui synthesize-conventions` — no model, no network._

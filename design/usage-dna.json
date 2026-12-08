@@ -5,9 +5,9 @@
     "nodesWalked": 5929,
     "truncated": false,
     "fills": {
-      "bound": 33,
-      "raw": 3452,
-      "tokenizedPct": 1
+      "bound": 700,
+      "raw": 2785,
+      "tokenizedPct": 20
     },
     "layout": {
       "autolayoutFrames": 381,
@@ -18,7 +18,7 @@
       "System": 20,
       "Finding-Driver": 20,
       "Loại dịch vụ": 20,
-      "Dịch vụ ": 20,
+      "Dịch vụ": 20,
       "System / iOS / Status Bar": 19,
       "Button": 15,
       "Driver": 11,
@@ -37,9 +37,10 @@
       "16": 27,
       "24": 2,
       "36": 3,
-      "60": 15,
+      "60": 2,
       "80": 13,
-      "100": 22
+      "100": 22,
+      "9999": 13
     },
     "spacingHist": {
       "0": 10,
@@ -56,8 +57,7 @@
       "161": 6
     },
     "fonts": {
-      "Be Vietnam Pro": 263,
-      "Plus Jakarta Sans": 31,
+      "Be Vietnam Pro": 294,
       "SF Pro": 19
     },
     "sampleScreens": [
@@ -99,9 +99,9 @@
     "nodesWalked": 2166,
     "truncated": false,
     "fills": {
-      "bound": 14,
-      "raw": 1550,
-      "tokenizedPct": 1
+      "bound": 376,
+      "raw": 1188,
+      "tokenizedPct": 24
     },
     "layout": {
       "autolayoutFrames": 245,
@@ -130,9 +130,10 @@
       "8": 23,
       "12": 10,
       "16": 12,
-      "60": 4,
+      "60": 2,
       "80": 5,
-      "100": 13
+      "100": 13,
+      "9999": 2
     },
     "spacingHist": {
       "0": 2,
@@ -149,8 +150,7 @@
       "161": 4
     },
     "fonts": {
-      "Be Vietnam Pro": 169,
-      "Plus Jakarta Sans": 17,
+      "Be Vietnam Pro": 186,
       "SF Pro": 9
     },
     "sampleScreens": [
@@ -192,9 +192,9 @@
     "nodesWalked": 1777,
     "truncated": false,
     "fills": {
-      "bound": 10,
-      "raw": 1243,
-      "tokenizedPct": 1
+      "bound": 347,
+      "raw": 906,
+      "tokenizedPct": 28
     },
     "layout": {
       "autolayoutFrames": 195,
@@ -223,9 +223,10 @@
       "8": 14,
       "12": 8,
       "16": 12,
-      "60": 4,
+      "60": 2,
       "80": 5,
-      "100": 11
+      "100": 11,
+      "9999": 2
     },
     "spacingHist": {
       "4": 22,
@@ -242,8 +243,7 @@
       "224": 3
     },
     "fonts": {
-      "Be Vietnam Pro": 138,
-      "Plus Jakarta Sans": 16,
+      "Be Vietnam Pro": 154,
       "SF Pro": 9
     },
     "sampleScreens": [
@@ -285,9 +285,9 @@
     "nodesWalked": 1381,
     "truncated": false,
     "fills": {
-      "bound": 0,
-      "raw": 1029,
-      "tokenizedPct": 0
+      "bound": 272,
+      "raw": 757,
+      "tokenizedPct": 26
     },
     "layout": {
       "autolayoutFrames": 92,
@@ -316,10 +316,10 @@
       "16": 1,
       "18": 1,
       "26": 1,
-      "60": 7,
+      "60": 1,
       "80": 6,
       "100": 10,
-      "690": 1
+      "9999": 7
     },
     "spacingHist": {
       "4": 2,
@@ -331,8 +331,7 @@
       "26": 2
     },
     "fonts": {
-      "Be Vietnam Pro": 39,
-      "Plus Jakarta Sans": 7,
+      "Be Vietnam Pro": 48,
       "SF Pro": 7
     },
     "sampleScreens": [
@@ -374,9 +373,9 @@
     "nodesWalked": 1573,
     "truncated": false,
     "fills": {
-      "bound": 32,
-      "raw": 1122,
-      "tokenizedPct": 3
+      "bound": 201,
+      "raw": 953,
+      "tokenizedPct": 17
     },
     "layout": {
       "autolayoutFrames": 35,
@@ -387,7 +386,7 @@
       "Icons": 10,
       "trang chủ DG": 4,
       "System": 4,
-      "Dịch vụ ": 3,
+      "Dịch vụ": 3,
       "Back": 3,
       "Icon": 2,
       "GOCheap Point": 1,
@@ -402,9 +401,8 @@
       "8": 48,
       "16": 3,
       "20": 1,
-      "60": 2,
-      "80": 1,
-      "100": 4
+      "100": 4,
+      "9999": 3
     },
     "spacingHist": {
       "0": 1,
@@ -419,8 +417,7 @@
       "134": 1
     },
     "fonts": {
-      "Be Vietnam Pro": 41,
-      "Plus Jakarta Sans": 23
+      "Be Vietnam Pro": 64
     },
     "sampleScreens": [
       {
@@ -451,9 +448,9 @@
     "nodesWalked": 1172,
     "truncated": false,
     "fills": {
-      "bound": 3,
-      "raw": 808,
-      "tokenizedPct": 0
+      "bound": 112,
+      "raw": 699,
+      "tokenizedPct": 14
     },
     "layout": {
       "autolayoutFrames": 93,
@@ -462,7 +459,7 @@
     "topComponents": {
       "Icons": 16,
       "GOCheap Point": 7,
-      "Dịch vụ ": 7,
+      "Dịch vụ": 7,
       "Status": 5,
       "Complete info": 4,
       "History": 4,
@@ -478,8 +475,9 @@
       "4": 3,
       "8": 16,
       "16": 4,
-      "60": 5,
-      "100": 3
+      "60": 1,
+      "100": 3,
+      "9999": 4
     },
     "spacingHist": {
       "0": 2,
@@ -496,8 +494,7 @@
       "176": 4
     },
     "fonts": {
-      "Be Vietnam Pro": 65,
-      "Plus Jakarta Sans": 11,
+      "Be Vietnam Pro": 76,
       "SF Pro": 3
     },
     "sampleScreens": [
@@ -524,9 +521,9 @@
     "nodesWalked": 818,
     "truncated": false,
     "fills": {
-      "bound": 0,
-      "raw": 620,
-      "tokenizedPct": 0
+      "bound": 62,
+      "raw": 558,
+      "tokenizedPct": 10
     },
     "layout": {
       "autolayoutFrames": 32,
@@ -558,8 +555,7 @@
       "61": 2
     },
     "fonts": {
-      "Be Vietnam Pro": 28,
-      "Plus Jakarta Sans": 7,
+      "Be Vietnam Pro": 35,
       "SF Pro": 3
     },
     "sampleScreens": [
@@ -586,9 +582,9 @@
     "nodesWalked": 1461,
     "truncated": false,
     "fills": {
-      "bound": 8,
-      "raw": 956,
-      "tokenizedPct": 1
+      "bound": 370,
+      "raw": 594,
+      "tokenizedPct": 38
     },
     "layout": {
       "autolayoutFrames": 199,
@@ -616,9 +612,9 @@
       "8": 26,
       "12": 6,
       "16": 18,
-      "60": 2,
-      "80": 11,
-      "100": 12
+      "80": 5,
+      "100": 12,
+      "9999": 8
     },
     "spacingHist": {
       "0": 2,
@@ -635,10 +631,8 @@
       "134": 3
     },
     "fonts": {
-      "Be Vietnam Pro": 137,
-      "Plus Jakarta Sans": 23,
-      "SF Pro": 10,
-      "DM Serif Display": 5
+      "Be Vietnam Pro": 165,
+      "SF Pro": 10
     },
     "sampleScreens": [
       {
@@ -679,9 +673,9 @@
     "nodesWalked": 1675,
     "truncated": false,
     "fills": {
-      "bound": 0,
-      "raw": 1353,
-      "tokenizedPct": 0
+      "bound": 210,
+      "raw": 1143,
+      "tokenizedPct": 16
     },
     "layout": {
       "autolayoutFrames": 151,
@@ -718,8 +712,7 @@
       "158": 25
     },
     "fonts": {
-      "Be Vietnam Pro": 90,
-      "Plus Jakarta Sans": 6
+      "Be Vietnam Pro": 96
     },
     "sampleScreens": [
       {
@@ -760,9 +753,9 @@
     "nodesWalked": 5929,
     "truncated": false,
     "fills": {
-      "bound": 69,
-      "raw": 1148,
-      "tokenizedPct": 6
+      "bound": 287,
+      "raw": 930,
+      "tokenizedPct": 24
     },
     "layout": {
       "autolayoutFrames": 170,
@@ -790,8 +783,9 @@
       "8": 27,
       "16": 35,
       "24": 7,
-      "80": 21,
-      "100": 18
+      "80": 7,
+      "100": 18,
+      "9999": 14
     },
     "spacingHist": {
       "0": 14,
@@ -805,8 +799,7 @@
       "208": 7
     },
     "fonts": {
-      "Be Vietnam Pro": 160,
-      "Plus Jakarta Sans": 29,
+      "Be Vietnam Pro": 196,
       "SF Pro": 7
     },
     "sampleScreens": [
@@ -848,9 +841,9 @@
     "nodesWalked": 4170,
     "truncated": false,
     "fills": {
-      "bound": 80,
-      "raw": 2267,
-      "tokenizedPct": 3
+      "bound": 627,
+      "raw": 1720,
+      "tokenizedPct": 27
     },
     "layout": {
       "autolayoutFrames": 311,
@@ -878,9 +871,9 @@
       "8": 34,
       "16": 27,
       "36": 15,
-      "60": 2,
-      "80": 22,
-      "100": 15
+      "80": 19,
+      "100": 15,
+      "9999": 5
     },
     "spacingHist": {
       "4": 64,
@@ -897,11 +890,8 @@
       "64": 10
     },
     "fonts": {
-      "Be Vietnam Pro": 252,
-      "Plus Jakarta Sans": 44,
-      "Gopher Display": 20,
-      "SF Pro": 14,
-      "DM Serif Display": 3
+      "Be Vietnam Pro": 319,
+      "SF Pro": 14
     },
     "sampleScreens": [
       {
@@ -933,51 +923,6 @@
         "name": "Chi tiết",
         "layout": "NONE",
         "gap": 0
-      }
-    ]
-  },
-  {
-    "section": "00. Brand 3.0 & Compliance UI Kit",
-    "screens": 2,
-    "nodesWalked": 38,
-    "truncated": false,
-    "fills": {
-      "bound": 0,
-      "raw": 38,
-      "tokenizedPct": 0
-    },
-    "layout": {
-      "autolayoutFrames": 18,
-      "rawFrames": 0
-    },
-    "topComponents": {},
-    "radiusHist": {
-      "0": 10,
-      "8": 5,
-      "10": 1,
-      "16": 2
-    },
-    "spacingHist": {
-      "0": 5,
-      "2": 5,
-      "4": 1,
-      "8": 1,
-      "12": 5,
-      "16": 1
-    },
-    "fonts": {
-      "Be Vietnam Pro": 20
-    },
-    "sampleScreens": [
-      {
-        "name": "Kit Header",
-        "layout": "VERTICAL",
-        "gap": 8
-      },
-      {
-        "name": "Brand 3.0 Tokens & Contrast Rules",
-        "layout": "VERTICAL",
-        "gap": 16
       }
     ]
   }

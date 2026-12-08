@@ -7,9 +7,29 @@
   "files": [
     {
       "blocks": [],
-      "bytes": 1243,
+      "bytes": 1569,
       "path": "anti-patterns.md",
-      "sha": "936b3ab938b8b7293814db802b5e4a76ede7e3f1f8abb7686457a4e6d625736b"
+      "sha": "9a611e936fcaba398b6dff31ae2f04deda87cd47d103c7186b2bc872ca68c82e"
+    },
+    {
+      "blocks": [
+        "rulings.forms-inputs",
+        "rulings.screen-composition",
+        "rulings.shell-chrome",
+        "rulings.status-vocabulary"
+      ],
+      "bytes": 2289,
+      "path": "apps/customer.md",
+      "sha": "ad741fece4533bfb76268cb3b88fef1b7b6762a8126f42c39eaf3992a0acd333"
+    },
+    {
+      "blocks": [
+        "rulings.screen-composition",
+        "rulings.shell-chrome"
+      ],
+      "bytes": 1031,
+      "path": "apps/driver.md",
+      "sha": "2f74f545a07ad6275590c9b725113c2f3ee716db8c0e5aeab6acb476d70f95da"
     },
     {
       "blocks": [
@@ -40,9 +60,9 @@
         "grammar.typography",
         "grammar.component-grammar"
       ],
-      "bytes": 3362,
+      "bytes": 3274,
       "path": "grammar.md",
-      "sha": "7df69eca05a053bbcd751d60185c2366287a3eb42908c824f14be1394398ba46"
+      "sha": "ce423f665aaff695be7303dc53da0d11be911ff4c4e4b226d06ff5f7a56c110b"
     },
     {
       "blocks": [
@@ -50,9 +70,19 @@
         "overview.soul",
         "overview.how-to-read"
       ],
-      "bytes": 5647,
+      "bytes": 5839,
       "path": "overview.md",
-      "sha": "ab625c3112ad792fd862ddec19213bb8d6da02d9d2315a694bd53ce56253973f"
+      "sha": "a4a8d5727f48dfece6ce7c73396d65fb2b9c22a11b64a27999ebb938755d8b51"
+    },
+    {
+      "blocks": [
+        "rulings.component-reuse",
+        "rulings.naming-language",
+        "rulings.section-layout"
+      ],
+      "bytes": 1782,
+      "path": "rulings.md",
+      "sha": "d327f54d51b2243812c7de32deb20b0ca180ed2f73ae83fe6659c043ffbed7e5"
     },
     {
       "blocks": [
@@ -73,11 +103,71 @@
     }
   ],
   "gaps": [],
-  "generatedAt": "2026-12-08T13:02:31.751Z",
-  "openQuestions": 7,
+  "generatedAt": "2026-12-08T13:20:58.755Z",
+  "openQuestions": 9,
   "orphanedAnswers": 0,
-  "ruleCount": 125,
+  "ruleCount": 134,
   "rules": [
+    {
+      "file": "apps/customer.md",
+      "id": "apps.customer.r-005",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-005"
+        }
+      ]
+    },
+    {
+      "file": "apps/customer.md",
+      "id": "apps.customer.r-006",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-006"
+        }
+      ]
+    },
+    {
+      "file": "apps/customer.md",
+      "id": "apps.customer.r-003",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-003"
+        }
+      ]
+    },
+    {
+      "file": "apps/customer.md",
+      "id": "apps.customer.r-007",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-007"
+        }
+      ]
+    },
+    {
+      "file": "apps/driver.md",
+      "id": "apps.driver.r-009",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-009"
+        }
+      ]
+    },
+    {
+      "file": "apps/driver.md",
+      "id": "apps.driver.r-004",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-004"
+        }
+      ]
+    },
     {
       "file": "components.md",
       "id": "components.brand-logo-gocheap",
@@ -693,6 +783,36 @@
         {
           "path": "CONVENTIONS.md",
           "section": "Component grammar"
+        }
+      ]
+    },
+    {
+      "file": "rulings.md",
+      "id": "rulings.r-002",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-002"
+        }
+      ]
+    },
+    {
+      "file": "rulings.md",
+      "id": "rulings.r-001",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-001"
+        }
+      ]
+    },
+    {
+      "file": "rulings.md",
+      "id": "rulings.r-008",
+      "sources": [
+        {
+          "path": "design/knowledge/rulings.json",
+          "ruling": "R-008"
         }
       ]
     },
@@ -1449,17 +1569,31 @@
       ]
     }
   ],
+  "rulings": {
+    "byCategory": {
+      "component-reuse": 1,
+      "forms-inputs": 1,
+      "naming-language": 1,
+      "screen-composition": 2,
+      "section-layout": 1,
+      "shell-chrome": 2,
+      "status-vocabulary": 1
+    },
+    "excludedSource": "design/knowledge/rulings.json",
+    "superseded": 0,
+    "tierA": 3,
+    "tierAOther": 0,
+    "tierB": 6,
+    "tierC": 0,
+    "total": 9
+  },
   "seal": {
     "status": "verified"
   },
   "skippedSources": [
     {
       "path": "CONTEXT.md",
-      "reason": "file not found — product glossary terms omitted"
-    },
-    {
-      "path": "design/knowledge/rulings.json",
-      "reason": "file not found — rulings.md and apps/ omitted"
+      "reason": "no '**Term**:' entries found in the Language section"
     },
     {
       "path": "ontology/glossary.yaml",
@@ -1467,6 +1601,14 @@
     }
   ],
   "slots": [
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-ruling-r-001-08078d45"
+    },
+    {
+      "file": "anti-patterns.md",
+      "id": "ap-ruling-r-002-b256d355"
+    },
     {
       "file": "anti-patterns.md",
       "id": "ap-conv-layout-d81ae9ee"
@@ -1499,19 +1641,23 @@
   "sources": [
     {
       "path": "CONVENTIONS.md",
-      "sha": "c6d7d53c799ba3ccdba0fc2c1aed74ff57ee954cff3f2db51b4726adbcb12801"
+      "sha": "a4040c6c66cda41f095725f5182ef730746301c566953a767fbac1f9a62b4d23"
     },
     {
       "path": "design/component-registry.json",
-      "sha": "sha256-D5pVThbuiQzQIeJKUQTERlTrZz9SnEbnQVELnXGlD10"
+      "sha": "sha256-7d1TbSuPIkRfz_HdUr-eWwBTPXtzMZMqLZiAdKzli8Q"
     },
     {
       "path": "design/design.tokens.json",
       "sha": "sha256-3LUdR9bgie5KlvQKcyI_0rVrMJm2s21QzCfXFhxuMAk"
     },
     {
+      "path": "design/knowledge/rulings.json",
+      "sha": "d86a63285d16f9935692a0972ba0441884b9ce8ea8476c94078398795713002e"
+    },
+    {
       "path": "design/soul.md",
-      "sha": "41e1e998447f1561730b9eb26cf29c91304d5cebe8a4dec49a7497be7320571f"
+      "sha": "bf6e7913c1eac48b20fd0d943db859274bcf3061b7ca22564fc1bcb1556686c1"
     }
   ],
   "staleFiles": [],

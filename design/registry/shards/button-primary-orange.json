@@ -4,5 +4,8 @@
   "markup": "",
   "name": "Button/Primary Orange",
   "scope": "local",
-  "tokensUsed": []
+  "tokensUsed": [
+    "color.primary",
+    "radius.lg"
+  ]
 }

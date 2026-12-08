@@ -4,7 +4,11 @@
   "markup": "",
   "name": "Action",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.background",
+    "color.border-subtle",
+    "color.secondary"
+  ],
   "variants": [
     "Property 1=Choose",
     "Property 1=Icon"

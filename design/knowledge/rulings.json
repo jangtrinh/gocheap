@@ -1,0 +1,213 @@
+{
+  "schema": "rulings/1",
+  "rulings": [
+    {
+      "id": "R-001",
+      "category": "naming-language",
+      "scope": "global",
+      "text": "Expose only the three official GOCheap services (`Lái xe hộ`, `Xe sân bay`, `Xe hợp đồng`) and standard lead time `Đặt trước 30–60 phút` using `component:Dịch vụ`, `component:Loại dịch vụ`, `component:Service`, and `pattern:service-selector-card`; never use unapproved ride-hailing or rideshare terminology prohibited in `design/soul.md`.",
+      "source": [
+        "design/soul.md",
+        "design/component-registry.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P5"
+      ]
+    },
+    {
+      "id": "R-002",
+      "category": "component-reuse",
+      "scope": "global",
+      "text": "Replace legacy button variants (`component:Button`, `component:Button/Primary Orange`, `component:Button/Secondary Indigo`) with `component:Brand 3.0 / Button`, pairing `token:color.primary` (`#F9A11B`) with `token:color.primary-foreground` (`#000000`, never `#FFFFFF`) and `token:color.secondary` (`#47118D`) with `token:color.secondary-foreground` (`#FFFFFF`).",
+      "source": [
+        "design/soul.md",
+        "design/design.tokens.json",
+        "design/component-registry.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P1"
+      ]
+    },
+    {
+      "id": "R-003",
+      "category": "shell-chrome",
+      "scope": {
+        "apps": [
+          "customer"
+        ]
+      },
+      "text": "Customer app top-level destinations use `component:System/StatusBar iOS`, `component:Nav/App Header`, `component:Brand/Logo GOCheap`, and `component:Nav/Bottom Customer` over `token:color.background`, replacing unstandardized `component:Bottom navigation` instances.",
+      "source": [
+        "design/component-registry.json",
+        "design/flow.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P6"
+      ]
+    },
+    {
+      "id": "R-004",
+      "category": "shell-chrome",
+      "scope": {
+        "apps": [
+          "driver"
+        ]
+      },
+      "text": "Driver app screens (`Tài xế - Trang chủ`, `Tài xế - Nhận chuyến`, `Tài xế - Xe & Cài đặt`) must standardize chrome on `component:System/StatusBar iOS`, `component:Nav/App Header`, and `component:Nav/Bottom Driver` with `token:color.secondary` trust accents.",
+      "source": [
+        "design/component-registry.json",
+        "design/flow.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "id": "R-005",
+      "category": "forms-inputs",
+      "scope": {
+        "apps": [
+          "customer"
+        ],
+        "features": [
+          "Đăng nhập",
+          "Tài khoản"
+        ]
+      },
+      "text": "Data-collection and authentication forms require `component:Brand 3.0 / Consent Checkbox` (`Checked=False` default) or `component:Compliance/Consent Checkbox (Unchecked)` alongside `component:Compliance/Sensitive Data Banner` (`token:color.info-surface`, `token:color.info`) and `component:Text Fields` / `component:Input`, following `pattern:compliance-consent-notice` under BCA PDPL (`Luật BVDLCN 91/2025`, `NĐ 356/2025`).",
+      "source": [
+        "design/soul.md",
+        "design/component-registry.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P3"
+      ]
+    },
+    {
+      "id": "R-006",
+      "category": "screen-composition",
+      "scope": {
+        "apps": [
+          "customer"
+        ],
+        "features": [
+          "Lái xe hộ",
+          "Xe sân bay",
+          "Xe hợp đồng"
+        ]
+      },
+      "text": "Service booking flows follow `pattern:booking-flow` and `pattern:service-selector-card`, composing `component:Pick up location`, `component:Airport`, `component:Finding-Driver`, `component:Driver`, `component:Compliance/Verified Driver Badge`, and masked phone numbers (`09xx xxx 141`), with `token:color.service-airport` (`#9968D8`) reserved for `Xe sân bay`.",
+      "source": [
+        "design/soul.md",
+        "design/design.tokens.json",
+        "design/component-registry.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P1",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "R-007",
+      "category": "status-vocabulary",
+      "scope": {
+        "apps": [
+          "customer"
+        ],
+        "features": [
+          "Lái xe hộ",
+          "Xe sân bay",
+          "Xe hợp đồng",
+          "Chuyến đi",
+          "Thanh toán"
+        ]
+      },
+      "text": "Checkout, receipts, and trip history use `component:Status`, `component:History`, `component:Complete info`, `component:Method`, `component:Method logo`, and `pattern:payment-method-picker` with semantic feedback (`token:color.success`, `token:color.warning`, `token:color.destructive`), free cancellation label `Hủy chuyến (Miễn phí)`, and `component:Compliance/Legal Entity Strip`.",
+      "source": [
+        "design/soul.md",
+        "design/design.tokens.json",
+        "design/component-registry.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P4",
+        "P7"
+      ]
+    },
+    {
+      "id": "R-008",
+      "category": "section-layout",
+      "scope": "global",
+      "text": "Every screen frame uses Auto Layout on the 4px spacing scale (`token:spacing.1`, `token:spacing.2`, `token:spacing.3`, `token:spacing.4`, `token:spacing.6`), `token:font.sans` (`Be Vietnam Pro`), `token:color.muted-foreground` (`#5E5E5E` instead of `#7F7F7F`), and the four declared radii (`token:radius.sm`, `token:radius.md`, `token:radius.lg`, `token:radius.pill`).",
+      "source": [
+        "design/soul.md",
+        "design/design.tokens.json",
+        "CONVENTIONS.md"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P2",
+        "P6"
+      ]
+    },
+    {
+      "id": "R-009",
+      "category": "screen-composition",
+      "scope": {
+        "apps": [
+          "driver"
+        ],
+        "features": [
+          "Tài xế - Trang chủ",
+          "Tài xế - Nhận chuyến"
+        ]
+      },
+      "text": "Driver availability and trip acceptance follow `pattern:driver-trip-lifecycle` with `component:Driver`, `component:Finding-Driver`, `component:Status`, `component:Switch`, and `component:Action`, displaying masked passenger phones (`09xx xxx 141`) and full `loading`/`error`/`success` feedback.",
+      "source": [
+        "design/soul.md",
+        "design/component-registry.json",
+        "design/flow.json"
+      ],
+      "since": "2026-12-08",
+      "verified_by": "Ontology & Flow Architect",
+      "status": "active",
+      "verified_at": "2026-12-08",
+      "principle": [
+        "P3",
+        "P7"
+      ]
+    }
+  ]
+}

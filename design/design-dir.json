@@ -54,6 +54,23 @@
         },
         "actor": "owner",
         "at": "2026-12-08T12:59:24.144Z"
+      },
+      {
+        "kind": "screen-pages",
+        "fingerprint": "db733e6189dccff4ab57153e50bb1f9a759ab4a2ebb962e6b50c7ad13b4a04c8",
+        "choice": [
+          "keep:recommended"
+        ],
+        "covers": [
+          "0:1",
+          "410:16684"
+        ],
+        "members": {
+          "0:1": "keep",
+          "410:16684": "keep"
+        },
+        "actor": "owner",
+        "at": "2026-12-08T13:17:20.446Z"
       }
     ]
   }

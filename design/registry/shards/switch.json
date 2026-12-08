@@ -4,7 +4,13 @@
   "markup": "",
   "name": "Switch",
   "scope": "local",
-  "tokensUsed": [],
+  "tokensUsed": [
+    "color.border",
+    "color.border-strong",
+    "color.service-promo",
+    "primitive.neutral-650",
+    "radius.pill"
+  ],
   "variants": [
     "Property 1=Off",
     "Property 1=On"
