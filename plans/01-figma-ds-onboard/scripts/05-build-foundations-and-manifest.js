@@ -161,7 +161,7 @@ heroTitle.layoutSizingHorizontal = "FILL";
 heroTitle.textAutoResize = "HEIGHT";
 
 const heroSub = mkText(
-  "Figma File: GOCheap - Audit by JANG (QarTNDdfB5mXzRYE4JfKbY) · Local Store: /Users/jangtrinh/Products/gocheap/design · Font: 100% Be Vietnam Pro",
+  "Figma File: GOCheap - Audit by JANG (QarTNDdfB5mXzRYE4JfKbY) · Local Store: ./design · Font: 100% Be Vietnam Pro",
   14,
   "Regular",
   "color/surface-indigo-tint",
@@ -227,7 +227,7 @@ const manifestBody = mkText(
     `styles: ${localTextStyles.length} Text Styles (100% Be Vietnam Pro), ${localPaintStyles.length} Paint Styles`,
     "sections: 00 Manifest | 01 Foundations | 02 Brand 3.0 & Compliance | 03 Icons | 04 Core | 05 Legacy",
     "guard: figma.root.name === 'GOCheap - Audit by JANG'",
-    "local_ssot: /Users/jangtrinh/Products/gocheap/design/"
+    "local_ssot: ./design/"
   ].join("\n"),
   13,
   "Medium",

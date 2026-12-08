@@ -11,7 +11,7 @@ category: project
 ## File identity
 - File: `GOCheap - Audit by JANG` · key `QarTNDdfB5mXzRYE4JfKbY` — THE source of truth for design.
 - Mutation guard for every script: `if (figma.root.name !== "GOCheap - Audit by JANG") throw new Error("Wrong file: " + figma.root.name);`
-- Bridge: `figma-agent` CLI (`--file "GOCheap - Audit by JANG"` required because `VSF - PCP` may share the broker).
+- Bridge: `figma-agent` CLI (`--file "GOCheap - Audit by JANG"` required whenever multiple Figma files share the local broker).
 - Status precheck: `figma-agent status --peek`
 
 ## Page layout

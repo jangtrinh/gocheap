@@ -1,27 +1,66 @@
-# GOCheap Design System (`design:os`)
+# GOCheap Design System & Ontology (`design:os`)
 
-Unified design system workspace onboarded from Figma [`GOCheap - Audit by JANG`](https://www.figma.com/design/QarTNDdfB5mXzRYE4JfKbY/GOCheap---Audit-by-JANG) (`QarTNDdfB5mXzRYE4JfKbY`).
+Kho lưu trữ chuẩn hóa Design System, kiến trúc luồng ứng dụng và đồ thị Ontology của **GOCheap** (`CÔNG TY CỔ PHẦN GOCHEAP` · MSDN `0110738576`), đồng bộ hai chiều với file Figma [`GOCheap - Audit by JANG`](https://www.figma.com/design/QarTNDdfB5mXzRYE4JfKbY/GOCheap---Audit-by-JANG) (`QarTNDdfB5mXzRYE4JfKbY`).
 
-## Structure
-- `design/design.tokens.json` — Sealed W3C DTCG tokens (117 tokens: Brand 3.0 colors, WCAG AA semantic pairs, 100% `Be Vietnam Pro` typography, 4px spacing grid, 4 radius steps).
-- `design/component-registry.json` — Sealed component registry (48 components + 2 icon sets).
-- `design/soul.md` — Ratified Brand 3.0 & BCT/BCA compliance rules.
-- `design/flow.json` & `design/knowledge/flow-screen-map.json` — Customer & Driver IA flow graph (12 flow screens, 1:1 mapping for all 111 Figma screens).
-- `design/knowledge/ontology.json` — Connected project design ontology (`352` nodes, `797` links, `0` unresolved edges; documented in `docs/ontology-map.md`).
-- `design/knowledge/screens.meta.json`, `design/patterns/`, `design/principles.md`, `design/knowledge/rulings.json`, `CONTEXT.md` — Domain ontology sources (2 apps, 15 features, 5 patterns, 7 principles, 9 rulings, 14 domain terms).
-- `design/patch-bridge/` — `es:figma-patch-bridge` catalog & conventions for programmatic Figma updates.
-- `CONVENTIONS.md` — Measured canvas conventions (`usage-dna.json`, `23%` tokenized fills across 11 Design sections).
-- `scripts/build_gocheap_ds.mjs` & `scripts/enrich_ds_ontology.mjs` — Deterministic token source generator and Figma-to-ontology enrichment script.
-- `plans/01-figma-ds-onboard/` — Idempotent Figma Plugin-API DS onboard scripts (`01..09`) and before/after PNG proofs.
-- `plans/02-screen-migration/` — Full 111-screen migration scripts (`10..19`, `T3.2025` 13 + `Design` 98) and before/after PNG proofs.
+## Bắt đầu nhanh theo vai trò (Start Here)
 
-## Quick Verification
+| Vai trò | Bắt đầu tại đâu | Mục tiêu |
+|---|---|---|
+| **Owner · PM · Designer · Dev** | [`docs/OWNER-WALKTHROUGH.md`](docs/OWNER-WALKTHROUGH.md) | Walkthrough từng bước từ **Step 0 → Step 8**: cài đặt, đọc Figma, tra cứu Ontology, sửa token/màn hình, kiểm định và giao việc cho AI |
+| **AI Agents (Claude · Codex · Cursor · Antigravity)** | [`CLAUDE.md`](CLAUDE.md) & [`docs/AI-AGENT-GUIDE.md`](docs/AI-AGENT-GUIDE.md) | Boot sequence bắt buộc, thứ tự ưu tiên luật Brand 3.0 + BCT/BCA, bảng Source vs Derived, Playbooks A–E và gates |
+| **Kiến trúc sư Hệ thống** | [`docs/ontology-map.md`](docs/ontology-map.md) | Sơ đồ Mermaid & ảnh chụp đồ thị tri thức `352` nodes · `797` links (`0` unresolved) |
+| **Danh mục Thành phần UI** | [`docs/components.md`](docs/components.md) & [`docs/figma-component-registry.md`](docs/figma-component-registry.md) | Đặc tả `48` Figma components đã niêm phong & đối chiếu token sử dụng |
+
+## Chỉ số hệ thống đã niêm phong
+
+- **Figma SSOT:** Trang `Design System` (`42:31292`, 6 section `00..05`), `43` Primitives + `39` Semantic Variables, `14` Text Styles `100% Be Vietnam Pro`, `32` Paint Styles.
+- **Màn hình đã migrate Brand 3.0:** `111` screens (`T3.2025`: `13` · `Design`: `98`) thuộc `2` apps (`customer`: `103` · `driver`: `8`) và `15` features.
+- **Tokens & Registry:** `117` DTCG tokens (`44` roles, `0` gaps; `11` cặp + `1` hover WCAG PASS) · `48` registered components + `2` icon masters (`Icon`, `Icon fill`).
+- **Ontology (`design/knowledge/ontology.json`):** `352` nodes · `797` links (`uses-component: 346`, `consumes-token: 175`, `governs: 132`, `belongs-to: 128`, `constrains: 16` — `0` unresolved).
+- **Tuân thủ Brand 3.0 & Pháp lý (BCT · BCA):** Chỉ 3 dịch vụ (`Lái xe hộ`, `Xe sân bay`, `Xe hợp đồng`), `Đặt trước 30–60 phút`, checkbox DLCN mặc định `Checked=False`, che SĐT `09xx xxx 141`, nhắc xóa GPS thô sau 90 ngày, `Hủy chuyến (Miễn phí)`, hotline `024 7300 0636` / `hotro@gocheap.vn`.
+
+## Cài đặt & Kiểm tra trong 60 giây
+
 ```bash
+git clone https://github.com/jangtrinh/gocheap.git && cd gocheap
+npm install -g ease-design   # cung cấp CLI `ui` (tham chiếu 0.8.0)
+ui init --all                # đồng bộ adapter AI theo máy hiện tại
+
 ui onboard --cwd .
 ui ds status --dir .
 ui ds a11y --dir .
-ui ds soul check --dir .
-ui flow lint design/flow.json
 ui ontology lint --dir .
-figma-agent status --peek
+ui ontology query "Lái xe hộ" --dir .
+```
+
+## Cấu trúc thư mục chính
+
+```text
+├── CLAUDE.md                        # Entry point ngắn gọn cho AI Agents
+├── AGENTS.md                        # Adapter & template hashes của ease-design (`ui init`)
+├── .project-agent.md                # Guard vận hành Figma & luật dự án GOCheap
+├── CONTEXT.md                       # 14 thuật ngữ miền GOCheap (Domain Glossary)
+├── CONVENTIONS.md                   # Quy ước đo từ Figma canvas (23% tokenized, 59% auto-layout)
+├── docs/
+│   ├── OWNER-WALKTHROUGH.md         # Hướng dẫn toàn tập Step 0 -> Step 8 cho người & team
+│   ├── AI-AGENT-GUIDE.md            # Runbook kỹ thuật & Playbooks cho AI của Owner
+│   ├── ontology-map.md              # Bản đồ kiến trúc Ontology (Mermaid + bảng số liệu)
+│   ├── components.md                # Tài liệu 48 components (từ `ui ds docs`)
+│   └── figma-component-registry.md  # Quy chuẩn phân loại master trên Figma
+├── design/
+│   ├── tokens.source.json           # Nguồn sinh tokens (`scripts/build_gocheap_ds.mjs`)
+│   ├── design.tokens.json           # 117 DTCG tokens đã niêm phong (DERIVED)
+│   ├── component-registry.json      # 48 components đã niêm phong (DERIVED)
+│   ├── soul.md                      # 10 quy tắc Brand 3.0 & BCT/BCA đã phê chuẩn
+│   ├── principles.md / .json        # 7 nguyên tắc kiểm định (`P1..P7`)
+│   ├── flow.json                    # Đồ thị luồng 12 flow screens, 3 entry points
+│   ├── patterns/                    # 5 UX patterns tái sử dụng
+│   ├── guidelines/                  # Hướng dẫn chia file (còn 9 slot OPEN_QUESTION chờ Owner chốt)
+│   └── knowledge/                   # `ontology.json`, `screens.meta.json`, `flow-screen-map.json`, `rulings.json`
+├── scripts/
+│   ├── build_gocheap_ds.mjs         # Generator DTCG token source
+│   └── enrich_ds_ontology.mjs       # Bridge gắn VariableIDs & frames sạch vào `ds.json`
+└── plans/
+    ├── 01-figma-ds-onboard/         # Script `01..09` & PNG trước/sau gom DS về 1 trang
+    └── 02-screen-migration/         # Script `10..19` & PNG trước/sau migrate 111 màn hình
 ```
